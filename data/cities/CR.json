@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3623486/",
+      "name": "Heredia",
+      "latitude": 9.99872,
+      "longitude": -84.11587,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q502192"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q800"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3623486",
+          "url": "https://www.geonames.org/3623486"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30616",
+          "url": "https://www.wikidata.org/wiki/Q30616"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30616"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3621849/",
+      "name": "San José",
+      "latitude": 9.93388,
+      "longitude": -84.08489,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q647808"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q800"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3621849",
+          "url": "https://www.geonames.org/3621849"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3070",
+          "url": "https://www.wikidata.org/wiki/Q3070"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3070"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3621717/",
+      "name": "San Pedro",
+      "latitude": 9.92829,
+      "longitude": -84.05074,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q647808"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q800"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3621717",
+          "url": "https://www.geonames.org/3621717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1815110",
+          "url": "https://www.wikidata.org/wiki/Q1815110"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1815110"
+      }
+    }
+  ]
+}

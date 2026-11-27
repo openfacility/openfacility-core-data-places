@@ -1,0 +1,1125 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q28",
+      "name": "Hungary",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:719819",
+          "url": "https://www.geonames.org/719819"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "HU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "HUN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28",
+          "url": "https://www.wikidata.org/wiki/Q28"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/719819/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q186195",
+      "name": "Baranya County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3055399",
+          "url": "https://www.geonames.org/3055399"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q186195",
+          "url": "https://www.wikidata.org/wiki/Q186195"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3055399/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q178878",
+      "name": "Békéscsaba",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-BC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178878",
+          "url": "https://www.wikidata.org/wiki/Q178878"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191616",
+      "name": "Békés County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:722433",
+          "url": "https://www.geonames.org/722433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191616",
+          "url": "https://www.wikidata.org/wiki/Q191616"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/722433/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181018",
+      "name": "Bács-Kiskun County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3055744",
+          "url": "https://www.geonames.org/3055744"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-BK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181018",
+          "url": "https://www.wikidata.org/wiki/Q181018"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3055744/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1781",
+      "name": "Budapest",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3054638",
+          "url": "https://www.geonames.org/3054638"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-BU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1781",
+          "url": "https://www.wikidata.org/wiki/Q1781"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3054638/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188895",
+      "name": "Borsod-Abaúj-Zemplén County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:722064",
+          "url": "https://www.geonames.org/722064"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-BZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188895",
+          "url": "https://www.wikidata.org/wiki/Q188895"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/722064/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193031",
+      "name": "Csongrád-Csanád County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:721589",
+          "url": "https://www.geonames.org/721589"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-CS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193031",
+          "url": "https://www.wikidata.org/wiki/Q193031"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/721589/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79880",
+      "name": "Debrecen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-DE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79880",
+          "url": "https://www.wikidata.org/wiki/Q79880"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187812",
+      "name": "Dunaújváros",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-DU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187812",
+          "url": "https://www.wikidata.org/wiki/Q187812"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167109",
+      "name": "Eger",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-EG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167109",
+          "url": "https://www.wikidata.org/wiki/Q167109"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193050",
+      "name": "Érd",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-ER"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193050",
+          "url": "https://www.wikidata.org/wiki/Q193050"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187693",
+      "name": "Fejér County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3053028",
+          "url": "https://www.geonames.org/3053028"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-FE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187693",
+          "url": "https://www.wikidata.org/wiki/Q187693"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3053028/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187753",
+      "name": "Győr-Moson-Sopron County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3051977",
+          "url": "https://www.geonames.org/3051977"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-GS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187753",
+          "url": "https://www.wikidata.org/wiki/Q187753"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3051977/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134494",
+      "name": "Győr",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-GY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134494",
+          "url": "https://www.wikidata.org/wiki/Q134494"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185368",
+      "name": "Hajdú-Bihar County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:720293",
+          "url": "https://www.geonames.org/720293"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-HB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185368",
+          "url": "https://www.wikidata.org/wiki/Q185368"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/720293/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191604",
+      "name": "Heves County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:720002",
+          "url": "https://www.geonames.org/720002"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-HE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191604",
+          "url": "https://www.wikidata.org/wiki/Q191604"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/720002/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q124375",
+      "name": "Hódmezővásárhely",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-HV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q124375",
+          "url": "https://www.wikidata.org/wiki/Q124375"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189655",
+      "name": "Jász-Nagykun-Szolnok County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:719637",
+          "url": "https://www.geonames.org/719637"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-JN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189655",
+          "url": "https://www.wikidata.org/wiki/Q189655"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/719637/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190018",
+      "name": "Komárom-Esztergom County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3049518",
+          "url": "https://www.geonames.org/3049518"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-KE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190018",
+          "url": "https://www.wikidata.org/wiki/Q190018"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3049518/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171357",
+      "name": "Kecskemét",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-KM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171357",
+          "url": "https://www.wikidata.org/wiki/Q171357"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q184998",
+      "name": "Kaposvár",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-KV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184998",
+          "url": "https://www.wikidata.org/wiki/Q184998"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q102397",
+      "name": "Miskolc",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-MI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q102397",
+          "url": "https://www.wikidata.org/wiki/Q102397"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q14424",
+      "name": "Nagykanizsa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-NK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14424",
+          "url": "https://www.wikidata.org/wiki/Q14424"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q194273",
+      "name": "Nógrád County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3047348",
+          "url": "https://www.geonames.org/3047348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-NO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194273",
+          "url": "https://www.wikidata.org/wiki/Q194273"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3047348/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171223",
+      "name": "Nyíregyháza",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-NY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171223",
+          "url": "https://www.wikidata.org/wiki/Q171223"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188612",
+      "name": "Pest County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3046431",
+          "url": "https://www.geonames.org/3046431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-PE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188612",
+          "url": "https://www.wikidata.org/wiki/Q188612"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3046431/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45779",
+      "name": "Pécs",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-PS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45779",
+          "url": "https://www.wikidata.org/wiki/Q45779"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q81581",
+      "name": "Szeged",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q81581",
+          "url": "https://www.wikidata.org/wiki/Q81581"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130212",
+      "name": "Székesfehérvár",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130212",
+          "url": "https://www.wikidata.org/wiki/Q130212"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42007",
+      "name": "Szombathely",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42007",
+          "url": "https://www.wikidata.org/wiki/Q42007"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181276",
+      "name": "Szolnok",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181276",
+          "url": "https://www.wikidata.org/wiki/Q181276"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q168648",
+      "name": "Sopron",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168648",
+          "url": "https://www.wikidata.org/wiki/Q168648"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190522",
+      "name": "Somogy County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3045226",
+          "url": "https://www.geonames.org/3045226"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190522",
+          "url": "https://www.wikidata.org/wiki/Q190522"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3045226/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189761",
+      "name": "Szekszárd",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189761",
+          "url": "https://www.wikidata.org/wiki/Q189761"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189769",
+      "name": "Salgótarján",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-ST"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189769",
+          "url": "https://www.wikidata.org/wiki/Q189769"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190518",
+      "name": "Szabolcs-Szatmár-Bereg County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:715593",
+          "url": "https://www.geonames.org/715593"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-SZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190518",
+          "url": "https://www.wikidata.org/wiki/Q190518"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/715593/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187821",
+      "name": "Tatabánya",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-TB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187821",
+          "url": "https://www.wikidata.org/wiki/Q187821"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191625",
+      "name": "Tolna County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3043845",
+          "url": "https://www.geonames.org/3043845"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-TO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191625",
+          "url": "https://www.wikidata.org/wiki/Q191625"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3043845/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187677",
+      "name": "Vas County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3043047",
+          "url": "https://www.geonames.org/3043047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-VA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187677",
+          "url": "https://www.wikidata.org/wiki/Q187677"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3043047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188890",
+      "name": "Veszprém County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042925",
+          "url": "https://www.geonames.org/3042925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-VE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188890",
+          "url": "https://www.wikidata.org/wiki/Q188890"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042925/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q146317",
+      "name": "Veszprém",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-VM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q146317",
+          "url": "https://www.wikidata.org/wiki/Q146317"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185374",
+      "name": "Zala County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042613",
+          "url": "https://www.geonames.org/3042613"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-ZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185374",
+          "url": "https://www.wikidata.org/wiki/Q185374"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042613/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60037",
+      "name": "Zalaegerszeg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q28"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HU-ZE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60037",
+          "url": "https://www.wikidata.org/wiki/Q60037"
+        }
+      ]
+    }
+  ]
+}

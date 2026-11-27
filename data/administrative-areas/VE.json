@@ -1,0 +1,792 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q717",
+      "name": "Venezuela",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3625428",
+          "url": "https://www.geonames.org/3625428"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "VE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "VEN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "862"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q717",
+          "url": "https://www.wikidata.org/wiki/Q717"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3625428/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q492791",
+      "name": "Capital District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3640847",
+          "url": "https://www.geonames.org/3640847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q492791",
+          "url": "https://www.wikidata.org/wiki/Q492791"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3640847/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190922",
+      "name": "Anzoátegui",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3649198",
+          "url": "https://www.geonames.org/3649198"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190922",
+          "url": "https://www.wikidata.org/wiki/Q190922"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3649198/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41146",
+      "name": "Apure",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3649151",
+          "url": "https://www.geonames.org/3649151"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41146",
+          "url": "https://www.wikidata.org/wiki/Q41146"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3649151/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190687",
+      "name": "Aragua",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3649110",
+          "url": "https://www.geonames.org/3649110"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190687",
+          "url": "https://www.wikidata.org/wiki/Q190687"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3649110/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43271",
+      "name": "Barinas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3648544",
+          "url": "https://www.geonames.org/3648544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43271",
+          "url": "https://www.wikidata.org/wiki/Q43271"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3648544/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191164",
+      "name": "Bolívar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3648106",
+          "url": "https://www.geonames.org/3648106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191164",
+          "url": "https://www.wikidata.org/wiki/Q191164"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3648106/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191186",
+      "name": "Carabobo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3646751",
+          "url": "https://www.geonames.org/3646751"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191186",
+          "url": "https://www.wikidata.org/wiki/Q191186"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3646751/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205460",
+      "name": "Cojedes",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3645386",
+          "url": "https://www.geonames.org/3645386"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205460",
+          "url": "https://www.wikidata.org/wiki/Q205460"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3645386/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202071",
+      "name": "Falcón",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3640873",
+          "url": "https://www.geonames.org/3640873"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-I"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202071",
+          "url": "https://www.wikidata.org/wiki/Q202071"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3640873/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202075",
+      "name": "Guárico",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3640017",
+          "url": "https://www.geonames.org/3640017"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-J"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202075",
+          "url": "https://www.wikidata.org/wiki/Q202075"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3640017/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205796",
+      "name": "Lara",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3636539",
+          "url": "https://www.geonames.org/3636539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205796",
+          "url": "https://www.wikidata.org/wiki/Q205796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3636539/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165582",
+      "name": "Mérida",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3632306",
+          "url": "https://www.geonames.org/3632306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165582",
+          "url": "https://www.wikidata.org/wiki/Q165582"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3632306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191174",
+      "name": "Miranda",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3632191",
+          "url": "https://www.geonames.org/3632191"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191174",
+          "url": "https://www.wikidata.org/wiki/Q191174"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3632191/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205776",
+      "name": "Monagas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3632100",
+          "url": "https://www.geonames.org/3632100"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205776",
+          "url": "https://www.wikidata.org/wiki/Q205776"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3632100/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q204876",
+      "name": "Nueva Esparta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3631462",
+          "url": "https://www.geonames.org/3631462"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-O"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q204876",
+          "url": "https://www.wikidata.org/wiki/Q204876"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3631462/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205784",
+      "name": "Portuguesa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3629941",
+          "url": "https://www.geonames.org/3629941"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205784",
+          "url": "https://www.wikidata.org/wiki/Q205784"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3629941/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205824",
+      "name": "Sucre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3626655",
+          "url": "https://www.geonames.org/3626655"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-R"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205824",
+          "url": "https://www.wikidata.org/wiki/Q205824"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3626655/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41144",
+      "name": "Táchira",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3626553",
+          "url": "https://www.geonames.org/3626553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41144",
+          "url": "https://www.wikidata.org/wiki/Q41144"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3626553/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202068",
+      "name": "Trujillo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3625974",
+          "url": "https://www.geonames.org/3625974"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202068",
+          "url": "https://www.wikidata.org/wiki/Q202068"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3625974/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201121",
+      "name": "Yaracuy",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3625210",
+          "url": "https://www.geonames.org/3625210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-U"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201121",
+          "url": "https://www.wikidata.org/wiki/Q201121"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3625210/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43269",
+      "name": "Zulia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3625035",
+          "url": "https://www.geonames.org/3625035"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-V"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43269",
+          "url": "https://www.wikidata.org/wiki/Q43269"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3625035/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130343",
+      "name": "Federal Dependencies",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3640846",
+          "url": "https://www.geonames.org/3640846"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-W"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130343",
+          "url": "https://www.wikidata.org/wiki/Q130343"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3640846/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205843",
+      "name": "La Guaira state",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3830309",
+          "url": "https://www.geonames.org/3830309"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-X"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205843",
+          "url": "https://www.wikidata.org/wiki/Q205843"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3830309/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201137",
+      "name": "Delta Amacuro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3644541",
+          "url": "https://www.geonames.org/3644541"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-Y"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201137",
+          "url": "https://www.wikidata.org/wiki/Q201137"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3644541/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170453",
+      "name": "Amazonas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q717"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3649302",
+          "url": "https://www.geonames.org/3649302"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VE-Z"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170453",
+          "url": "https://www.wikidata.org/wiki/Q170453"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3649302/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q31",
+      "name": "Belgium",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2802361",
+          "url": "https://www.geonames.org/2802361"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BEL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "056"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31",
+          "url": "https://www.wikidata.org/wiki/Q31"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2802361/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q240",
+      "name": "Brussels-Capital Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q31"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2800867",
+          "url": "https://www.geonames.org/2800867"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BE-BRU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q240",
+          "url": "https://www.wikidata.org/wiki/Q240"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2800867/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q9337",
+      "name": "Flemish Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q31"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337388",
+          "url": "https://www.geonames.org/3337388"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BE-VLG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9337",
+          "url": "https://www.wikidata.org/wiki/Q9337"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337388/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q231",
+      "name": "Wallonia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q31"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337387",
+          "url": "https://www.geonames.org/3337387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BE-WAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q231",
+          "url": "https://www.wikidata.org/wiki/Q231"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337387/"
+      }
+    }
+  ]
+}

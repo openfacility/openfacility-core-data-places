@@ -1,0 +1,1152 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q217",
+      "name": "Moldova",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617790",
+          "url": "https://www.geonames.org/617790"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "498"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q217",
+          "url": "https://www.wikidata.org/wiki/Q217"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617790/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q769224",
+      "name": "Anenii Noi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617715",
+          "url": "https://www.geonames.org/617715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q769224",
+          "url": "https://www.wikidata.org/wiki/Q769224"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617715/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29017181",
+      "name": "Bălți Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:873909",
+          "url": "https://www.geonames.org/873909"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29017181",
+          "url": "https://www.wikidata.org/wiki/Q29017181"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/873909/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18088065",
+      "name": "Bender Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:861487",
+          "url": "https://www.geonames.org/861487"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-BD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18088065",
+          "url": "https://www.wikidata.org/wiki/Q18088065"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/861487/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q753795",
+      "name": "Briceni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618511",
+          "url": "https://www.geonames.org/618511"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-BR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q753795",
+          "url": "https://www.wikidata.org/wiki/Q753795"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618511/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1980044",
+      "name": "Basarabeasca District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618565",
+          "url": "https://www.geonames.org/618565"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-BS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1980044",
+          "url": "https://www.wikidata.org/wiki/Q1980044"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618565/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2128882",
+      "name": "Cahul District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618164",
+          "url": "https://www.geonames.org/618164"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2128882",
+          "url": "https://www.wikidata.org/wiki/Q2128882"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618164/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2128868",
+      "name": "Călărași District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618162",
+          "url": "https://www.geonames.org/618162"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2128868",
+          "url": "https://www.wikidata.org/wiki/Q2128868"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618162/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q286646",
+      "name": "Cimișlia District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618430",
+          "url": "https://www.geonames.org/618430"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q286646",
+          "url": "https://www.wikidata.org/wiki/Q286646"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618430/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2128862",
+      "name": "Criuleni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617962",
+          "url": "https://www.geonames.org/617962"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2128862",
+          "url": "https://www.wikidata.org/wiki/Q2128862"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617962/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2128869",
+      "name": "Căușeni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618119",
+          "url": "https://www.geonames.org/618119"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2128869",
+          "url": "https://www.wikidata.org/wiki/Q2128869"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618119/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q684183",
+      "name": "Cantemir District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618142",
+          "url": "https://www.geonames.org/618142"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q684183",
+          "url": "https://www.wikidata.org/wiki/Q684183"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618142/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q17176229",
+      "name": "Chișinău Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618069",
+          "url": "https://www.geonames.org/618069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-CU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17176229",
+          "url": "https://www.wikidata.org/wiki/Q17176229"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618069/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1061128",
+      "name": "Dondușeni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618381",
+          "url": "https://www.geonames.org/618381"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-DO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1061128",
+          "url": "https://www.wikidata.org/wiki/Q1061128"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618381/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q865594",
+      "name": "Drochia District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618369",
+          "url": "https://www.geonames.org/618369"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-DR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865594",
+          "url": "https://www.wikidata.org/wiki/Q865594"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618369/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878278",
+      "name": "Dubăsari District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618363",
+          "url": "https://www.geonames.org/618363"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-DU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878278",
+          "url": "https://www.wikidata.org/wiki/Q878278"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618363/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878290",
+      "name": "Edineț District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617077",
+          "url": "https://www.geonames.org/617077"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-ED"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878290",
+          "url": "https://www.wikidata.org/wiki/Q878290"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617077/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878375",
+      "name": "Fălești District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618345",
+          "url": "https://www.geonames.org/618345"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-FA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878375",
+          "url": "https://www.wikidata.org/wiki/Q878375"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618345/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q865726",
+      "name": "Florești District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618331",
+          "url": "https://www.geonames.org/618331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-FL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865726",
+          "url": "https://www.wikidata.org/wiki/Q865726"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618331/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q164819",
+      "name": "Gagauzia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858895",
+          "url": "https://www.geonames.org/858895"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q164819",
+          "url": "https://www.wikidata.org/wiki/Q164819"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858895/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q860716",
+      "name": "Glodeni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618260",
+          "url": "https://www.geonames.org/618260"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-GL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q860716",
+          "url": "https://www.wikidata.org/wiki/Q860716"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/618260/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878297",
+      "name": "Hîncești District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858803",
+          "url": "https://www.geonames.org/858803"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-HI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878297",
+          "url": "https://www.wikidata.org/wiki/Q878297"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858803/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2128964",
+      "name": "Ialoveni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617991",
+          "url": "https://www.geonames.org/617991"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-IA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2128964",
+          "url": "https://www.wikidata.org/wiki/Q2128964"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617991/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1826662",
+      "name": "Leova District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617903",
+          "url": "https://www.geonames.org/617903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-LE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1826662",
+          "url": "https://www.wikidata.org/wiki/Q1826662"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617903/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878266",
+      "name": "Nisporeni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617754",
+          "url": "https://www.geonames.org/617754"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-NI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878266",
+          "url": "https://www.wikidata.org/wiki/Q878266"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617754/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q266444",
+      "name": "Ocnița District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617656",
+          "url": "https://www.geonames.org/617656"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-OC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q266444",
+          "url": "https://www.wikidata.org/wiki/Q266444"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617656/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2112462",
+      "name": "Orhei District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617639",
+          "url": "https://www.geonames.org/617639"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-OR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2112462",
+          "url": "https://www.wikidata.org/wiki/Q2112462"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617639/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878317",
+      "name": "Rezina District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617501",
+          "url": "https://www.geonames.org/617501"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-RE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878317",
+          "url": "https://www.wikidata.org/wiki/Q878317"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617501/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q611656",
+      "name": "Rîșcani District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617483",
+          "url": "https://www.geonames.org/617483"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-RI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q611656",
+          "url": "https://www.wikidata.org/wiki/Q611656"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617483/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q865639",
+      "name": "Șoldănești District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858808",
+          "url": "https://www.geonames.org/858808"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865639",
+          "url": "https://www.wikidata.org/wiki/Q865639"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858808/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1796621",
+      "name": "Sîngerei District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617913",
+          "url": "https://www.geonames.org/617913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-SI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1796621",
+          "url": "https://www.wikidata.org/wiki/Q1796621"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617913/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q648767",
+      "name": "Administrative-Territorial Units of the Left Bank of the Dniester",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858889",
+          "url": "https://www.geonames.org/858889"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q648767",
+          "url": "https://www.wikidata.org/wiki/Q648767"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858889/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2129022",
+      "name": "Soroca District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617366",
+          "url": "https://www.geonames.org/617366"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2129022",
+          "url": "https://www.wikidata.org/wiki/Q2129022"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617366/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878308",
+      "name": "Strășeni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617301",
+          "url": "https://www.geonames.org/617301"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-ST"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878308",
+          "url": "https://www.wikidata.org/wiki/Q878308"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617301/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2129061",
+      "name": "Ștefan Vodă District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617283",
+          "url": "https://www.geonames.org/617283"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-SV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2129061",
+          "url": "https://www.wikidata.org/wiki/Q2129061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617283/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q865884",
+      "name": "Taraclia District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617264",
+          "url": "https://www.geonames.org/617264"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865884",
+          "url": "https://www.wikidata.org/wiki/Q865884"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617264/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2129025",
+      "name": "Telenești District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617255",
+          "url": "https://www.geonames.org/617255"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-TE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2129025",
+          "url": "https://www.wikidata.org/wiki/Q2129025"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617255/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q854443",
+      "name": "Ungheni District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q217"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:617181",
+          "url": "https://www.geonames.org/617181"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MD-UN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q854443",
+          "url": "https://www.wikidata.org/wiki/Q854443"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/617181/"
+      }
+    }
+  ]
+}

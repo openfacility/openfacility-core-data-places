@@ -1,0 +1,762 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q736",
+      "name": "Ecuador",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3658394",
+          "url": "https://www.geonames.org/3658394"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "EC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ECU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "218"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q736",
+          "url": "https://www.wikidata.org/wiki/Q736"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3658394/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q220451",
+      "name": "Azuay Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3660431",
+          "url": "https://www.geonames.org/3660431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220451",
+          "url": "https://www.wikidata.org/wiki/Q220451"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3660431/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q261165",
+      "name": "Bolívar Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3660130",
+          "url": "https://www.geonames.org/3660130"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q261165",
+          "url": "https://www.wikidata.org/wiki/Q261165"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3660130/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q321729",
+      "name": "Carchi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3659718",
+          "url": "https://www.geonames.org/3659718"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q321729",
+          "url": "https://www.wikidata.org/wiki/Q321729"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3659718/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q499475",
+      "name": "Orellana Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3830306",
+          "url": "https://www.geonames.org/3830306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q499475",
+          "url": "https://www.wikidata.org/wiki/Q499475"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3830306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q335526",
+      "name": "Esmeraldas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3657986",
+          "url": "https://www.geonames.org/3657986"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q335526",
+          "url": "https://www.wikidata.org/wiki/Q335526"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3657986/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q335471",
+      "name": "Cañar Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3659849",
+          "url": "https://www.geonames.org/3659849"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q335471",
+          "url": "https://www.wikidata.org/wiki/Q335471"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3659849/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q335464",
+      "name": "Guayas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3657505",
+          "url": "https://www.geonames.org/3657505"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q335464",
+          "url": "https://www.wikidata.org/wiki/Q335464"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3657505/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q238492",
+      "name": "Chimborazo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3659237",
+          "url": "https://www.geonames.org/3659237"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238492",
+          "url": "https://www.wikidata.org/wiki/Q238492"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3659237/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q321863",
+      "name": "Imbabura Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3655635",
+          "url": "https://www.geonames.org/3655635"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-I"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q321863",
+          "url": "https://www.wikidata.org/wiki/Q321863"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3655635/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q504238",
+      "name": "Loja Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3654665",
+          "url": "https://www.geonames.org/3654665"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504238",
+          "url": "https://www.wikidata.org/wiki/Q504238"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3654665/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q504666",
+      "name": "Manabí Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3654451",
+          "url": "https://www.geonames.org/3654451"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504666",
+          "url": "https://www.wikidata.org/wiki/Q504666"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3654451/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q211900",
+      "name": "Napo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3653890",
+          "url": "https://www.geonames.org/3653890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211900",
+          "url": "https://www.wikidata.org/wiki/Q211900"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3653890/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466019",
+      "name": "El Oro Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3658195",
+          "url": "https://www.geonames.org/3658195"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-O"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466019",
+          "url": "https://www.wikidata.org/wiki/Q466019"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3658195/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q272586",
+      "name": "Pichincha Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3653224",
+          "url": "https://www.geonames.org/3653224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q272586",
+          "url": "https://www.wikidata.org/wiki/Q272586"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3653224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q504260",
+      "name": "Los Ríos Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3654592",
+          "url": "https://www.geonames.org/3654592"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-R"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504260",
+          "url": "https://www.wikidata.org/wiki/Q504260"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3654592/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q549522",
+      "name": "Morona-Santiago Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3654005",
+          "url": "https://www.geonames.org/3654005"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q549522",
+          "url": "https://www.wikidata.org/wiki/Q549522"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3654005/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1123208",
+      "name": "Santo Domingo de los Tsáchilas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7062136",
+          "url": "https://www.geonames.org/7062136"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1123208",
+          "url": "https://www.wikidata.org/wiki/Q1123208"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7062136/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1124125",
+      "name": "Santa Elena Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7062138",
+          "url": "https://www.geonames.org/7062138"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-SE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1124125",
+          "url": "https://www.wikidata.org/wiki/Q1124125"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7062138/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q504252",
+      "name": "Tungurahua Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3650445",
+          "url": "https://www.geonames.org/3650445"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504252",
+          "url": "https://www.wikidata.org/wiki/Q504252"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3650445/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q499456",
+      "name": "Sucumbíos Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3830305",
+          "url": "https://www.geonames.org/3830305"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-U"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q499456",
+          "url": "https://www.wikidata.org/wiki/Q499456"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3830305/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q475038",
+      "name": "Galápagos Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3657879",
+          "url": "https://www.geonames.org/3657879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-W"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q475038",
+          "url": "https://www.wikidata.org/wiki/Q475038"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3657879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241140",
+      "name": "Cotopaxi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3658766",
+          "url": "https://www.geonames.org/3658766"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-X"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241140",
+          "url": "https://www.wikidata.org/wiki/Q241140"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3658766/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q214814",
+      "name": "Pastaza Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3653392",
+          "url": "https://www.geonames.org/3653392"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-Y"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214814",
+          "url": "https://www.wikidata.org/wiki/Q214814"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3653392/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q744670",
+      "name": "Zamora Chinchipe",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q736"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3649953",
+          "url": "https://www.geonames.org/3649953"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EC-Z"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q744670",
+          "url": "https://www.wikidata.org/wiki/Q744670"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3649953/"
+      }
+    }
+  ]
+}

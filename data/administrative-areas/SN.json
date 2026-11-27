@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1041",
+      "name": "Senegal",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2245662",
+          "url": "https://www.geonames.org/2245662"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SEN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1041",
+          "url": "https://www.wikidata.org/wiki/Q1041"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2245662/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856261",
+      "name": "Diourbel Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2252308",
+          "url": "https://www.geonames.org/2252308"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-DB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856261",
+          "url": "https://www.wikidata.org/wiki/Q856261"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2252308/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856268",
+      "name": "Dakar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2253350",
+          "url": "https://www.geonames.org/2253350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-DK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856268",
+          "url": "https://www.wikidata.org/wiki/Q856268"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2253350/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856282",
+      "name": "Fatick",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2251910",
+          "url": "https://www.geonames.org/2251910"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-FK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856282",
+          "url": "https://www.wikidata.org/wiki/Q856282"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2251910/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1059694",
+      "name": "Kaffrine",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7303935",
+          "url": "https://www.geonames.org/7303935"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1059694",
+          "url": "https://www.wikidata.org/wiki/Q1059694"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7303935/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q738081",
+      "name": "Kolda",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2249781",
+          "url": "https://www.geonames.org/2249781"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-KD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q738081",
+          "url": "https://www.wikidata.org/wiki/Q738081"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2249781/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1046666",
+      "name": "Kedougou Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7303936",
+          "url": "https://www.geonames.org/7303936"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-KE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1046666",
+          "url": "https://www.wikidata.org/wiki/Q1046666"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7303936/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q847671",
+      "name": "Kaolack",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2250804",
+          "url": "https://www.geonames.org/2250804"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-KL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q847671",
+          "url": "https://www.wikidata.org/wiki/Q847671"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2250804/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q738061",
+      "name": "Louga",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2249221",
+          "url": "https://www.geonames.org/2249221"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-LG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q738061",
+          "url": "https://www.wikidata.org/wiki/Q738061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2249221/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856275",
+      "name": "Matam",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2248753",
+          "url": "https://www.geonames.org/2248753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-MT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856275",
+          "url": "https://www.wikidata.org/wiki/Q856275"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2248753/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q589848",
+      "name": "Sédhiou",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7303937",
+          "url": "https://www.geonames.org/7303937"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-SE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q589848",
+          "url": "https://www.wikidata.org/wiki/Q589848"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7303937/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q178872",
+      "name": "Saint-Louis",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2246451",
+          "url": "https://www.geonames.org/2246451"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-SL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178872",
+          "url": "https://www.wikidata.org/wiki/Q178872"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2246451/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q848554",
+      "name": "Tambacounda Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2244990",
+          "url": "https://www.geonames.org/2244990"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-TC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q848554",
+          "url": "https://www.wikidata.org/wiki/Q848554"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2244990/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q847682",
+      "name": "Thiès Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2244800",
+          "url": "https://www.geonames.org/2244800"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-TH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q847682",
+          "url": "https://www.wikidata.org/wiki/Q847682"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2244800/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q822692",
+      "name": "Ziguinchor Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1041"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2243939",
+          "url": "https://www.geonames.org/2243939"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SN-ZG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q822692",
+          "url": "https://www.wikidata.org/wiki/Q822692"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2243939/"
+      }
+    }
+  ]
+}

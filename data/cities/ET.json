@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/344979/",
+      "name": "Addis Ababa",
+      "latitude": 9.02497,
+      "longitude": 38.74689,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3624"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q115"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:344979",
+          "url": "https://www.geonames.org/344979"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3624",
+          "url": "https://www.wikidata.org/wiki/Q3624"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3624"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/343137/",
+      "name": "Awasa",
+      "latitude": 7.06205,
+      "longitude": 38.47635,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1070673"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q115"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:343137",
+          "url": "https://www.geonames.org/343137"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q755765",
+          "url": "https://www.wikidata.org/wiki/Q755765"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q755765"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/338832/",
+      "name": "Dire Dawa",
+      "latitude": 9.59306,
+      "longitude": 41.86611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193486"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q115"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:338832",
+          "url": "https://www.geonames.org/338832"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24030924",
+          "url": "https://www.wikidata.org/wiki/Q24030924"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q24030924"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/331180/",
+      "name": "Mek'ele",
+      "latitude": 13.49667,
+      "longitude": 39.47528,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q200127"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q115"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:331180",
+          "url": "https://www.geonames.org/331180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q332319",
+          "url": "https://www.wikidata.org/wiki/Q332319"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q332319"
+      }
+    }
+  ]
+}

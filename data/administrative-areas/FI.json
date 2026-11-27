@@ -1,0 +1,582 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q33",
+      "name": "Finland",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:660013",
+          "url": "https://www.geonames.org/660013"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "FI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "FIN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "246"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33",
+          "url": "https://www.wikidata.org/wiki/Q33"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/660013/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5691",
+      "name": "South Karelia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830699",
+          "url": "https://www.geonames.org/830699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5691",
+          "url": "https://www.wikidata.org/wiki/Q5691"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830699/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5692",
+      "name": "South Ostrobothnia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830682",
+          "url": "https://www.geonames.org/830682"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5692",
+          "url": "https://www.wikidata.org/wiki/Q5692"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830682/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5693",
+      "name": "South Savo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830695",
+          "url": "https://www.geonames.org/830695"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5693",
+          "url": "https://www.wikidata.org/wiki/Q5693"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830695/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5694",
+      "name": "Kainuu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830664",
+          "url": "https://www.geonames.org/830664"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5694",
+          "url": "https://www.wikidata.org/wiki/Q5694"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830664/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5695",
+      "name": "Kanta-Häme",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830705",
+          "url": "https://www.geonames.org/830705"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5695",
+          "url": "https://www.wikidata.org/wiki/Q5695"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830705/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5696",
+      "name": "Central Ostrobothnia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830675",
+          "url": "https://www.geonames.org/830675"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5696",
+          "url": "https://www.wikidata.org/wiki/Q5696"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830675/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5697",
+      "name": "Central Finland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830685",
+          "url": "https://www.geonames.org/830685"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5697",
+          "url": "https://www.wikidata.org/wiki/Q5697"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830685/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5698",
+      "name": "Kymenlaakso",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830703",
+          "url": "https://www.geonames.org/830703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5698",
+          "url": "https://www.wikidata.org/wiki/Q5698"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830703/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5700",
+      "name": "Lapland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830603",
+          "url": "https://www.geonames.org/830603"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5700",
+          "url": "https://www.wikidata.org/wiki/Q5700"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830603/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5701",
+      "name": "Pirkanmaa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830704",
+          "url": "https://www.geonames.org/830704"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5701",
+          "url": "https://www.wikidata.org/wiki/Q5701"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830704/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5702",
+      "name": "Ostrobothnia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830676",
+          "url": "https://www.geonames.org/830676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5702",
+          "url": "https://www.wikidata.org/wiki/Q5702"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830676/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5703",
+      "name": "North Karelia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830686",
+          "url": "https://www.geonames.org/830686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5703",
+          "url": "https://www.wikidata.org/wiki/Q5703"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5704",
+      "name": "North Ostrobothnia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830667",
+          "url": "https://www.geonames.org/830667"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5704",
+          "url": "https://www.wikidata.org/wiki/Q5704"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830667/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5706",
+      "name": "North Savo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830690",
+          "url": "https://www.geonames.org/830690"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5706",
+          "url": "https://www.wikidata.org/wiki/Q5706"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830690/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5708",
+      "name": "Päijät-Häme",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:831040",
+          "url": "https://www.geonames.org/831040"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5708",
+          "url": "https://www.wikidata.org/wiki/Q5708"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/831040/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5709",
+      "name": "Satakunta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:831041",
+          "url": "https://www.geonames.org/831041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5709",
+          "url": "https://www.wikidata.org/wiki/Q5709"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/831041/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5711",
+      "name": "Uusimaa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830709",
+          "url": "https://www.geonames.org/830709"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5711",
+          "url": "https://www.wikidata.org/wiki/Q5711"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830709/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5712",
+      "name": "Southwest Finland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q33"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:830708",
+          "url": "https://www.geonames.org/830708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FI-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5712",
+          "url": "https://www.wikidata.org/wiki/Q5712"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/830708/"
+      }
+    }
+  ]
+}

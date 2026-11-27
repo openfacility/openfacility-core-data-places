@@ -1,0 +1,293 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2965768/",
+      "name": "Carlow",
+      "latitude": 52.84083,
+      "longitude": -6.92611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q159736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2965768",
+          "url": "https://www.geonames.org/2965768"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211703",
+          "url": "https://www.wikidata.org/wiki/Q211703"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q211703"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2965727/",
+      "name": "Carrick-on-Shannon",
+      "latitude": 53.94694,
+      "longitude": -8.09,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q164421"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2965727",
+          "url": "https://www.geonames.org/2965727"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q589390",
+          "url": "https://www.wikidata.org/wiki/Q589390"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q589390"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2965140/",
+      "name": "Cork",
+      "latitude": 51.89797,
+      "longitude": -8.47061,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2965140",
+          "url": "https://www.geonames.org/2965140"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36647",
+          "url": "https://www.wikidata.org/wiki/Q36647"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36647"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/",
+      "name": "Dublin",
+      "latitude": 53.33306,
+      "longitude": -6.24889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q159736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2964574",
+          "url": "https://www.geonames.org/2964574"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1761",
+          "url": "https://www.wikidata.org/wiki/Q1761"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1761"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964320/",
+      "name": "Fermoy",
+      "latitude": 52.13583,
+      "longitude": -8.27583,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2964320",
+          "url": "https://www.geonames.org/2964320"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1012470",
+          "url": "https://www.wikidata.org/wiki/Q1012470"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1012470"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964180/",
+      "name": "Galway",
+      "latitude": 53.27245,
+      "longitude": -9.05095,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q164421"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2964180",
+          "url": "https://www.geonames.org/2964180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q129610",
+          "url": "https://www.wikidata.org/wiki/Q129610"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q129610"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2962974/",
+      "name": "Leixlip",
+      "latitude": 53.36583,
+      "longitude": -6.49556,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q159736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2962974",
+          "url": "https://www.geonames.org/2962974"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q987797",
+          "url": "https://www.wikidata.org/wiki/Q987797"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q987797"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2962943/",
+      "name": "Limerick",
+      "latitude": 52.66472,
+      "longitude": -8.62306,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2962943",
+          "url": "https://www.geonames.org/2962943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133315",
+          "url": "https://www.wikidata.org/wiki/Q133315"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q133315"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2962668/",
+      "name": "Maynooth",
+      "latitude": 53.385,
+      "longitude": -6.59361,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q159736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q27"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2962668",
+          "url": "https://www.geonames.org/2962668"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q750265",
+          "url": "https://www.wikidata.org/wiki/Q750265"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q750265"
+      }
+    }
+  ]
+}

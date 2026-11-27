@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q804",
+      "name": "Panama",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3703430",
+          "url": "https://www.geonames.org/3703430"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "PAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "591"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q804",
+          "url": "https://www.wikidata.org/wiki/Q804"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3703430/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q217138",
+      "name": "Bocas del Toro Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3713954",
+          "url": "https://www.geonames.org/3713954"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q217138",
+          "url": "https://www.wikidata.org/wiki/Q217138"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3713954/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16250688",
+      "name": "Panamá Oeste Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11353126",
+          "url": "https://www.geonames.org/11353126"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16250688",
+          "url": "https://www.wikidata.org/wiki/Q16250688"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11353126/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q825799",
+      "name": "Coclé Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3712162",
+          "url": "https://www.geonames.org/3712162"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q825799",
+          "url": "https://www.wikidata.org/wiki/Q825799"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3712162/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q820514",
+      "name": "Colón Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3712073",
+          "url": "https://www.geonames.org/3712073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q820514",
+          "url": "https://www.wikidata.org/wiki/Q820514"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3712073/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q739651",
+      "name": "Chiriquí Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3712410",
+          "url": "https://www.geonames.org/3712410"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q739651",
+          "url": "https://www.wikidata.org/wiki/Q739651"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3712410/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q688660",
+      "name": "Darién Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3711671",
+          "url": "https://www.geonames.org/3711671"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688660",
+          "url": "https://www.wikidata.org/wiki/Q688660"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3711671/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q842886",
+      "name": "Herrera Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3708710",
+          "url": "https://www.geonames.org/3708710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q842886",
+          "url": "https://www.wikidata.org/wiki/Q842886"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3708710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q911278",
+      "name": "Los Santos Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3704961",
+          "url": "https://www.geonames.org/3704961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q911278",
+          "url": "https://www.wikidata.org/wiki/Q911278"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3704961/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q557506",
+      "name": "Panamá Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3703433",
+          "url": "https://www.geonames.org/3703433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q557506",
+          "url": "https://www.wikidata.org/wiki/Q557506"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3703433/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q593137",
+      "name": "Veraguas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3700159",
+          "url": "https://www.geonames.org/3700159"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q593137",
+          "url": "https://www.wikidata.org/wiki/Q593137"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3700159/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1141041",
+      "name": "Emberá-Wounaan Comarca",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7303686",
+          "url": "https://www.geonames.org/7303686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-EM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1141041",
+          "url": "https://www.wikidata.org/wiki/Q1141041"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7303686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q919017",
+      "name": "Guna Yala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3701537",
+          "url": "https://www.geonames.org/3701537"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-KY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q919017",
+          "url": "https://www.wikidata.org/wiki/Q919017"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3701537/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1129783",
+      "name": "Ngöbe-Buglé Comarca",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7303688",
+          "url": "https://www.geonames.org/7303688"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-NB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1129783",
+          "url": "https://www.wikidata.org/wiki/Q1129783"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7303688/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103838707",
+      "name": "Naso Tjër-Di Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q804"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12508964",
+          "url": "https://www.geonames.org/12508964"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PA-NT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103838707",
+          "url": "https://www.wikidata.org/wiki/Q103838707"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12508964/"
+      }
+    }
+  ]
+}

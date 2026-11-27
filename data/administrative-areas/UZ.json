@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q265",
+      "name": "Uzbekistan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1512440",
+          "url": "https://www.geonames.org/1512440"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "UZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "UZB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "860"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q265",
+          "url": "https://www.wikidata.org/wiki/Q265"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1512440/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487384",
+      "name": "Andijan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484846",
+          "url": "https://www.geonames.org/1484846"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487384",
+          "url": "https://www.wikidata.org/wiki/Q487384"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484846/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487372",
+      "name": "Bukhara Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1114929",
+          "url": "https://www.geonames.org/1114929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-BU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487372",
+          "url": "https://www.wikidata.org/wiki/Q487372"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1114929/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487089",
+      "name": "Fergana Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484845",
+          "url": "https://www.geonames.org/1484845"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-FA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487089",
+          "url": "https://www.wikidata.org/wiki/Q487089"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484845/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q488811",
+      "name": "Jizzakh Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484844",
+          "url": "https://www.geonames.org/1484844"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-JI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q488811",
+          "url": "https://www.wikidata.org/wiki/Q488811"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484844/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q474876",
+      "name": "Namangan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484842",
+          "url": "https://www.geonames.org/1484842"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-NG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q474876",
+          "url": "https://www.wikidata.org/wiki/Q474876"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484842/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487570",
+      "name": "Navoiy Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484841",
+          "url": "https://www.geonames.org/1484841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487570",
+          "url": "https://www.wikidata.org/wiki/Q487570"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484841/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487577",
+      "name": "Qashqadaryo Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1114928",
+          "url": "https://www.geonames.org/1114928"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-QA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487577",
+          "url": "https://www.wikidata.org/wiki/Q487577"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1114928/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q484245",
+      "name": "Karakalpakstan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:453752",
+          "url": "https://www.geonames.org/453752"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-QR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q484245",
+          "url": "https://www.wikidata.org/wiki/Q484245"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/453752/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487532",
+      "name": "Samarqand Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1114927",
+          "url": "https://www.geonames.org/1114927"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487532",
+          "url": "https://www.wikidata.org/wiki/Q487532"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1114927/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487547",
+      "name": "Sirdaryo Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484840",
+          "url": "https://www.geonames.org/1484840"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-SI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487547",
+          "url": "https://www.wikidata.org/wiki/Q487547"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484840/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487537",
+      "name": "Surxondaryo Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1114926",
+          "url": "https://www.geonames.org/1114926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-SU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487537",
+          "url": "https://www.wikidata.org/wiki/Q487537"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1114926/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q269",
+      "name": "Tashkent",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484839",
+          "url": "https://www.geonames.org/1484839"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-TK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269",
+          "url": "https://www.wikidata.org/wiki/Q269"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484839/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487585",
+      "name": "Tashkent Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484838",
+          "url": "https://www.geonames.org/1484838"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-TO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487585",
+          "url": "https://www.wikidata.org/wiki/Q487585"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484838/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q487561",
+      "name": "Xorazm Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q265"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1484843",
+          "url": "https://www.geonames.org/1484843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UZ-XO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q487561",
+          "url": "https://www.wikidata.org/wiki/Q487561"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1484843/"
+      }
+    }
+  ]
+}

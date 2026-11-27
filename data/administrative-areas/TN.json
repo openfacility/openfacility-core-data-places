@@ -1,0 +1,762 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q948",
+      "name": "Tunisia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464461",
+          "url": "https://www.geonames.org/2464461"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TUN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q948",
+          "url": "https://www.wikidata.org/wiki/Q948"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2464461/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328109",
+      "name": "Tunis Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464464",
+          "url": "https://www.geonames.org/2464464"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328109",
+          "url": "https://www.wikidata.org/wiki/Q328109"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2464464/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233116",
+      "name": "Ariana Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473245",
+          "url": "https://www.geonames.org/2473245"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233116",
+          "url": "https://www.wikidata.org/wiki/Q233116"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2473245/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q238555",
+      "name": "Ben Arous Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2472477",
+          "url": "https://www.geonames.org/2472477"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238555",
+          "url": "https://www.wikidata.org/wiki/Q238555"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2472477/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q734328",
+      "name": "Manouba Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201192",
+          "url": "https://www.geonames.org/6201192"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q734328",
+          "url": "https://www.wikidata.org/wiki/Q734328"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201192/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328145",
+      "name": "Nabeul Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2468576",
+          "url": "https://www.geonames.org/2468576"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328145",
+          "url": "https://www.wikidata.org/wiki/Q328145"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2468576/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q27916",
+      "name": "Zaghouan Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464038",
+          "url": "https://www.geonames.org/2464038"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27916",
+          "url": "https://www.wikidata.org/wiki/Q27916"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2464038/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241129",
+      "name": "Bizerte Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2472699",
+          "url": "https://www.geonames.org/2472699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241129",
+          "url": "https://www.wikidata.org/wiki/Q241129"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2472699/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q276576",
+      "name": "Béja Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2472770",
+          "url": "https://www.geonames.org/2472770"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q276576",
+          "url": "https://www.wikidata.org/wiki/Q276576"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2472770/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q276580",
+      "name": "Jendouba Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2470085",
+          "url": "https://www.geonames.org/2470085"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q276580",
+          "url": "https://www.wikidata.org/wiki/Q276580"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2470085/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328199",
+      "name": "Kef Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473637",
+          "url": "https://www.geonames.org/2473637"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-33"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328199",
+          "url": "https://www.wikidata.org/wiki/Q328199"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2473637/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328115",
+      "name": "Siliana Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2465027",
+          "url": "https://www.geonames.org/2465027"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328115",
+          "url": "https://www.wikidata.org/wiki/Q328115"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2465027/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q276574",
+      "name": "Kairouan Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473451",
+          "url": "https://www.geonames.org/2473451"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q276574",
+          "url": "https://www.wikidata.org/wiki/Q276574"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2473451/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388047",
+      "name": "Kasserine Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473460",
+          "url": "https://www.geonames.org/2473460"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388047",
+          "url": "https://www.wikidata.org/wiki/Q388047"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2473460/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q327097",
+      "name": "Sidi Bouzid Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2465837",
+          "url": "https://www.geonames.org/2465837"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q327097",
+          "url": "https://www.wikidata.org/wiki/Q327097"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2465837/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q276565",
+      "name": "Sousse Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464912",
+          "url": "https://www.geonames.org/2464912"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-51"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q276565",
+          "url": "https://www.wikidata.org/wiki/Q276565"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2464912/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q318102",
+      "name": "Monastir Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473495",
+          "url": "https://www.geonames.org/2473495"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q318102",
+          "url": "https://www.wikidata.org/wiki/Q318102"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2473495/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328164",
+      "name": "Mahdia Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473574",
+          "url": "https://www.geonames.org/2473574"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-53"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328164",
+          "url": "https://www.wikidata.org/wiki/Q328164"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2473574/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241145",
+      "name": "Sfax Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2467450",
+          "url": "https://www.geonames.org/2467450"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-61"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241145",
+          "url": "https://www.wikidata.org/wiki/Q241145"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2467450/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q269968",
+      "name": "Gafsa Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2468351",
+          "url": "https://www.geonames.org/2468351"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269968",
+          "url": "https://www.wikidata.org/wiki/Q269968"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2468351/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388059",
+      "name": "Tozeur Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464645",
+          "url": "https://www.geonames.org/2464645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-72"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388059",
+          "url": "https://www.wikidata.org/wiki/Q388059"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2464645/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q286063",
+      "name": "Kebili Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2468014",
+          "url": "https://www.geonames.org/2468014"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-73"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q286063",
+          "url": "https://www.wikidata.org/wiki/Q286063"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2468014/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q242263",
+      "name": "Gabès Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2468365",
+          "url": "https://www.geonames.org/2468365"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-81"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q242263",
+          "url": "https://www.wikidata.org/wiki/Q242263"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2468365/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q327087",
+      "name": "Medenine Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2469470",
+          "url": "https://www.geonames.org/2469470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-82"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q327087",
+          "url": "https://www.wikidata.org/wiki/Q327087"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2469470/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q327045",
+      "name": "Tataouine Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q948"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464698",
+          "url": "https://www.geonames.org/2464698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TN-83"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q327045",
+          "url": "https://www.wikidata.org/wiki/Q327045"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2464698/"
+      }
+    }
+  ]
+}

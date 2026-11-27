@@ -1,0 +1,5675 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822148/",
+      "name": "Aizu-Wakamatsu",
+      "latitude": 37.49142,
+      "longitude": 139.94546,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q71707"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822148",
+          "url": "https://www.geonames.org/6822148"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q237699",
+          "url": "https://www.wikidata.org/wiki/Q237699"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q237699"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2113126/",
+      "name": "Akita",
+      "latitude": 39.71667,
+      "longitude": 140.11667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q81863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2113126",
+          "url": "https://www.geonames.org/2113126"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49344041",
+          "url": "https://www.wikidata.org/wiki/Q49344041"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49344041"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611945/",
+      "name": "Ako",
+      "latitude": 34.75967,
+      "longitude": 134.37035,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611945",
+          "url": "https://www.geonames.org/11611945"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1865387/",
+      "name": "Amagasaki",
+      "latitude": 34.71667,
+      "longitude": 135.41667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1865387",
+          "url": "https://www.geonames.org/1865387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213318",
+          "url": "https://www.wikidata.org/wiki/Q213318"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q213318"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1865309/",
+      "name": "Anan",
+      "latitude": 33.91667,
+      "longitude": 134.65,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q160734"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1865309",
+          "url": "https://www.geonames.org/1865309"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485583",
+          "url": "https://www.wikidata.org/wiki/Q485583"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q485583"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2130658/",
+      "name": "Aomori",
+      "latitude": 40.81667,
+      "longitude": 140.73333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q71699"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2130658",
+          "url": "https://www.geonames.org/2130658"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q146790",
+          "url": "https://www.wikidata.org/wiki/Q146790"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q146790"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1847963/",
+      "name": "Atsugi",
+      "latitude": 35.44272,
+      "longitude": 139.36931,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1847963",
+          "url": "https://www.geonames.org/1847963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q389711",
+          "url": "https://www.wikidata.org/wiki/Q389711"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q389711"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1864750/",
+      "name": "Beppu",
+      "latitude": 33.27945,
+      "longitude": 131.49751,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133924"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1864750",
+          "url": "https://www.geonames.org/1864750"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q273880",
+          "url": "https://www.wikidata.org/wiki/Q273880"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q273880"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11790632/",
+      "name": "Bunkyo",
+      "latitude": 35.5331,
+      "longitude": 139.4217,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11790632",
+          "url": "https://www.geonames.org/11790632"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2113015/",
+      "name": "Chiba",
+      "latitude": 35.6,
+      "longitude": 140.11667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2113015",
+          "url": "https://www.geonames.org/2113015"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170616",
+          "url": "https://www.wikidata.org/wiki/Q170616"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170616"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7371146/",
+      "name": "Chuo-ku",
+      "latitude": 34.6902,
+      "longitude": 135.19803,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7371146",
+          "url": "https://www.geonames.org/7371146"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q686802",
+          "url": "https://www.wikidata.org/wiki/Q686802"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q686802"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822128/",
+      "name": "Ebina",
+      "latitude": 35.38121,
+      "longitude": 139.39651,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822128",
+          "url": "https://www.geonames.org/6822128"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q734390",
+          "url": "https://www.wikidata.org/wiki/Q734390"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q734390"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611632/",
+      "name": "Fuchū",
+      "latitude": 35.67452,
+      "longitude": 139.48216,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611632",
+          "url": "https://www.geonames.org/11611632"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1864092/",
+      "name": "Fujisawa",
+      "latitude": 35.34926,
+      "longitude": 139.47666,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1864092",
+          "url": "https://www.geonames.org/1864092"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q386661",
+          "url": "https://www.wikidata.org/wiki/Q386661"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q386661"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611661/",
+      "name": "Fukaya",
+      "latitude": 36.1771,
+      "longitude": 139.26029,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611661",
+          "url": "https://www.geonames.org/11611661"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1864031/",
+      "name": "Fukayachō",
+      "latitude": 36.2,
+      "longitude": 139.28333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1864031",
+          "url": "https://www.geonames.org/1864031"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11560310",
+          "url": "https://www.wikidata.org/wiki/Q11560310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11560310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863985/",
+      "name": "Fukui-shi",
+      "latitude": 36.06443,
+      "longitude": 136.22257,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133879"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863985",
+          "url": "https://www.geonames.org/1863985"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201618",
+          "url": "https://www.wikidata.org/wiki/Q201618"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q201618"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863967/",
+      "name": "Fukuoka",
+      "latitude": 33.6,
+      "longitude": 130.41667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123258"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863967",
+          "url": "https://www.geonames.org/1863967"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26600",
+          "url": "https://www.wikidata.org/wiki/Q26600"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26600"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2112923/",
+      "name": "Fukushima",
+      "latitude": 37.75,
+      "longitude": 140.46667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q71707"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2112923",
+          "url": "https://www.geonames.org/2112923"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q161176",
+          "url": "https://www.wikidata.org/wiki/Q161176"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q161176"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863904/",
+      "name": "Funabashi",
+      "latitude": 36.7053,
+      "longitude": 137.311,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863904",
+          "url": "https://www.geonames.org/1863904"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2112913/",
+      "name": "Funaishikawa",
+      "latitude": 36.46667,
+      "longitude": 140.56667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2112913",
+          "url": "https://www.geonames.org/2112913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49350668",
+          "url": "https://www.wikidata.org/wiki/Q49350668"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49350668"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863713/",
+      "name": "Futtsu",
+      "latitude": 35.3108,
+      "longitude": 139.81877,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863713",
+          "url": "https://www.geonames.org/1863713"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498023",
+          "url": "https://www.wikidata.org/wiki/Q498023"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q498023"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10985971/",
+      "name": "Gamō",
+      "latitude": 35.86514,
+      "longitude": 139.80186,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10985971",
+          "url": "https://www.geonames.org/10985971"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863641/",
+      "name": "Gifu",
+      "latitude": 35.42291,
+      "longitude": 136.76039,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131277"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863641",
+          "url": "https://www.geonames.org/1863641"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45798",
+          "url": "https://www.wikidata.org/wiki/Q45798"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q45798"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2130203/",
+      "name": "Hachinohe",
+      "latitude": 40.5,
+      "longitude": 141.5,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q71699"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2130203",
+          "url": "https://www.geonames.org/2130203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49353204",
+          "url": "https://www.wikidata.org/wiki/Q49353204"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49353204"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863440/",
+      "name": "Hachiōji",
+      "latitude": 35.65583,
+      "longitude": 139.32389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863440",
+          "url": "https://www.geonames.org/1863440"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208863",
+          "url": "https://www.wikidata.org/wiki/Q208863"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208863"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2130188/",
+      "name": "Hakodate",
+      "latitude": 41.77583,
+      "longitude": 140.73667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1037393"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2130188",
+          "url": "https://www.geonames.org/2130188"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26418",
+          "url": "https://www.wikidata.org/wiki/Q26418"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26418"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863310/",
+      "name": "Hamada",
+      "latitude": 34.88333,
+      "longitude": 132.08333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132751"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863310",
+          "url": "https://www.geonames.org/1863310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q432055",
+          "url": "https://www.wikidata.org/wiki/Q432055"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q432055"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863289/",
+      "name": "Hamamatsu",
+      "latitude": 34.7,
+      "longitude": 137.73333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131320"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863289",
+          "url": "https://www.geonames.org/1863289"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13156709/",
+      "name": "Hatoyama",
+      "latitude": 35.98146,
+      "longitude": 139.33411,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13156709",
+          "url": "https://www.geonames.org/13156709"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862992/",
+      "name": "Hayama",
+      "latitude": 35.27651,
+      "longitude": 139.57733,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862992",
+          "url": "https://www.geonames.org/1862992"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49005837",
+          "url": "https://www.wikidata.org/wiki/Q49005837"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49005837"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10878299/",
+      "name": "Hibarigaoka",
+      "latitude": 35.74524,
+      "longitude": 139.53611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10878299",
+          "url": "https://www.geonames.org/10878299"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611627/",
+      "name": "Higashihiroshima",
+      "latitude": 34.40861,
+      "longitude": 132.73682,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q617375"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611627",
+          "url": "https://www.geonames.org/11611627"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862636/",
+      "name": "Hikone",
+      "latitude": 35.25,
+      "longitude": 136.25,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131358"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862636",
+          "url": "https://www.geonames.org/1862636"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q386635",
+          "url": "https://www.wikidata.org/wiki/Q386635"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q386635"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862627/",
+      "name": "Himeji",
+      "latitude": 34.81667,
+      "longitude": 134.7,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862627",
+          "url": "https://www.geonames.org/1862627"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209801",
+          "url": "https://www.wikidata.org/wiki/Q209801"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q209801"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862540/",
+      "name": "Hirakata",
+      "latitude": 34.81352,
+      "longitude": 135.64914,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862540",
+          "url": "https://www.geonames.org/1862540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49353827",
+          "url": "https://www.wikidata.org/wiki/Q49353827"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49353827"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862462/",
+      "name": "Hiratsuka",
+      "latitude": 35.32785,
+      "longitude": 139.33735,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862462",
+          "url": "https://www.geonames.org/1862462"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502199",
+          "url": "https://www.wikidata.org/wiki/Q502199"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q502199"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2130057/",
+      "name": "Hirosaki",
+      "latitude": 40.59306,
+      "longitude": 140.4725,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q71699"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2130057",
+          "url": "https://www.geonames.org/2130057"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194087",
+          "url": "https://www.wikidata.org/wiki/Q194087"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q194087"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862415/",
+      "name": "Hiroshima",
+      "latitude": 34.4,
+      "longitude": 132.45,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q617375"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862415",
+          "url": "https://www.geonames.org/1862415"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34664",
+          "url": "https://www.wikidata.org/wiki/Q34664"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34664"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2112708/",
+      "name": "Hitachi",
+      "latitude": 36.6,
+      "longitude": 140.65,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2112708",
+          "url": "https://www.geonames.org/2112708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49353842",
+          "url": "https://www.wikidata.org/wiki/Q49353842"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49353842"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11524139/",
+      "name": "Hokuto",
+      "latitude": 35.83458,
+      "longitude": 138.39606,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132720"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11524139",
+          "url": "https://www.geonames.org/11524139"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2129003/",
+      "name": "Honchō",
+      "latitude": 41.8944,
+      "longitude": 140.69386,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1037393"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2129003",
+          "url": "https://www.geonames.org/2129003"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1354276",
+          "url": "https://www.wikidata.org/wiki/Q1354276"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1354276"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611625/",
+      "name": "Hyūga",
+      "latitude": 32.42272,
+      "longitude": 131.64093,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130300"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611625",
+          "url": "https://www.geonames.org/11611625"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862033/",
+      "name": "Ibaraki",
+      "latitude": 34.81641,
+      "longitude": 135.56828,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862033",
+          "url": "https://www.geonames.org/1862033"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1861795/",
+      "name": "Ikeda",
+      "latitude": 34.82208,
+      "longitude": 135.4298,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861795",
+          "url": "https://www.geonames.org/1861795"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49354360",
+          "url": "https://www.wikidata.org/wiki/Q49354360"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49354360"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1861749/",
+      "name": "Ikoma",
+      "latitude": 34.68333,
+      "longitude": 135.7,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131287"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861749",
+          "url": "https://www.geonames.org/1861749"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328610",
+          "url": "https://www.wikidata.org/wiki/Q328610"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q328610"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822125/",
+      "name": "Imizu",
+      "latitude": 36.76835,
+      "longitude": 137.12572,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822125",
+          "url": "https://www.geonames.org/6822125"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q851411",
+          "url": "https://www.wikidata.org/wiki/Q851411"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q851411"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1861393/",
+      "name": "Ishikawa",
+      "latitude": 26.42333,
+      "longitude": 127.82139,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q766445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861393",
+          "url": "https://www.geonames.org/1861393"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1044032",
+          "url": "https://www.wikidata.org/wiki/Q1044032"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1044032"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1861341/",
+      "name": "Isogo",
+      "latitude": 35.4082,
+      "longitude": 139.61906,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861341",
+          "url": "https://www.geonames.org/1861341"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1861107/",
+      "name": "Izumi",
+      "latitude": 34.48333,
+      "longitude": 135.43333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861107",
+          "url": "https://www.geonames.org/1861107"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49354663",
+          "url": "https://www.wikidata.org/wiki/Q49354663"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49354663"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1861091/",
+      "name": "Izumisano",
+      "latitude": 34.41667,
+      "longitude": 135.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861091",
+          "url": "https://www.geonames.org/1861091"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860871/",
+      "name": "Kadoma",
+      "latitude": 34.7381,
+      "longitude": 135.57442,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860871",
+          "url": "https://www.geonames.org/1860871"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q496080",
+          "url": "https://www.wikidata.org/wiki/Q496080"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q496080"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860827/",
+      "name": "Kagoshima",
+      "latitude": 31.56667,
+      "longitude": 130.55,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860827",
+          "url": "https://www.geonames.org/1860827"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15674",
+          "url": "https://www.wikidata.org/wiki/Q15674"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15674"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860728/",
+      "name": "Kakegawa",
+      "latitude": 34.76667,
+      "longitude": 138.01667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131320"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860728",
+          "url": "https://www.geonames.org/1860728"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823988",
+          "url": "https://www.wikidata.org/wiki/Q823988"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q823988"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860704/",
+      "name": "Kakogawa",
+      "latitude": 34.76943,
+      "longitude": 134.82905,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860704",
+          "url": "https://www.geonames.org/1860704"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q750569",
+          "url": "https://www.wikidata.org/wiki/Q750569"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q750569"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860635/",
+      "name": "Kameoka",
+      "latitude": 35.0,
+      "longitude": 135.58333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120730"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860635",
+          "url": "https://www.geonames.org/1860635"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49355872",
+          "url": "https://www.wikidata.org/wiki/Q49355872"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49355872"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860588/",
+      "name": "Kamigōri",
+      "latitude": 34.8748,
+      "longitude": 134.36191,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860588",
+          "url": "https://www.geonames.org/1860588"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1155179",
+          "url": "https://www.wikidata.org/wiki/Q1155179"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1155179"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860243/",
+      "name": "Kanazawa",
+      "latitude": 36.6,
+      "longitude": 136.61667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131281"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860243",
+          "url": "https://www.geonames.org/1860243"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191130",
+          "url": "https://www.wikidata.org/wiki/Q191130"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q191130"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860034/",
+      "name": "Kariya",
+      "latitude": 34.98333,
+      "longitude": 136.98333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860034",
+          "url": "https://www.geonames.org/1860034"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q389515",
+          "url": "https://www.wikidata.org/wiki/Q389515"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q389515"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859924/",
+      "name": "Kashiwa",
+      "latitude": 35.86224,
+      "longitude": 139.97732,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859924",
+          "url": "https://www.geonames.org/1859924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q319743",
+          "url": "https://www.wikidata.org/wiki/Q319743"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q319743"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822147/",
+      "name": "Kasuga",
+      "latitude": 33.52594,
+      "longitude": 130.4611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123258"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822147",
+          "url": "https://www.geonames.org/6822147"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47084",
+          "url": "https://www.wikidata.org/wiki/Q47084"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q47084"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859730/",
+      "name": "Kawaguchi",
+      "latitude": 35.80521,
+      "longitude": 139.71072,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859730",
+          "url": "https://www.geonames.org/1859730"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q387136",
+          "url": "https://www.wikidata.org/wiki/Q387136"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q387136"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859642/",
+      "name": "Kawasaki",
+      "latitude": 35.52056,
+      "longitude": 139.71722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859642",
+          "url": "https://www.geonames.org/1859642"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822171/",
+      "name": "Kinokawa",
+      "latitude": 34.26973,
+      "longitude": 135.41045,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131314"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822171",
+          "url": "https://www.geonames.org/6822171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q697002",
+          "url": "https://www.wikidata.org/wiki/Q697002"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q697002"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859405/",
+      "name": "Kiryū",
+      "latitude": 36.4,
+      "longitude": 139.33333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q129499"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859405",
+          "url": "https://www.geonames.org/1859405"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q634022",
+          "url": "https://www.wikidata.org/wiki/Q634022"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q634022"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8469285/",
+      "name": "Kita",
+      "latitude": 35.75264,
+      "longitude": 139.73348,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8469285",
+          "url": "https://www.geonames.org/8469285"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859307/",
+      "name": "Kitakyushu",
+      "latitude": 33.85181,
+      "longitude": 130.85034,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123258"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859307",
+          "url": "https://www.geonames.org/1859307"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188806",
+          "url": "https://www.wikidata.org/wiki/Q188806"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q188806"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611622/",
+      "name": "Kizugawa",
+      "latitude": 34.73668,
+      "longitude": 135.83994,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120730"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611622",
+          "url": "https://www.geonames.org/11611622"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859202/",
+      "name": "Kizugawa-shi",
+      "latitude": 34.73781,
+      "longitude": 135.82128,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120730"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859202",
+          "url": "https://www.geonames.org/1859202"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q990352",
+          "url": "https://www.wikidata.org/wiki/Q990352"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q990352"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859171/",
+      "name": "Kobe",
+      "latitude": 34.6913,
+      "longitude": 135.183,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859171",
+          "url": "https://www.geonames.org/1859171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48320",
+          "url": "https://www.wikidata.org/wiki/Q48320"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q48320"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859146/",
+      "name": "Kochi",
+      "latitude": 33.55,
+      "longitude": 133.53333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q134093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859146",
+          "url": "https://www.geonames.org/1859146"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295278",
+          "url": "https://www.wikidata.org/wiki/Q49295278"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295278"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859100/",
+      "name": "Kofu",
+      "latitude": 35.66667,
+      "longitude": 138.56667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132720"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859100",
+          "url": "https://www.geonames.org/1859100"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11612579/",
+      "name": "Koganei",
+      "latitude": 35.70014,
+      "longitude": 139.51109,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11612579",
+          "url": "https://www.geonames.org/11612579"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11209896/",
+      "name": "Kotō",
+      "latitude": 32.77856,
+      "longitude": 130.74537,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130308"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11209896",
+          "url": "https://www.geonames.org/11209896"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1858421/",
+      "name": "Kumamoto",
+      "latitude": 32.80589,
+      "longitude": 130.69181,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130308"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1858421",
+          "url": "https://www.geonames.org/1858421"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199889",
+          "url": "https://www.wikidata.org/wiki/Q199889"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q199889"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1858311/",
+      "name": "Kurashiki",
+      "latitude": 34.58333,
+      "longitude": 133.76667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132936"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1858311",
+          "url": "https://www.geonames.org/1858311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q467487",
+          "url": "https://www.wikidata.org/wiki/Q467487"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q467487"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1858296/",
+      "name": "Kure",
+      "latitude": 34.23222,
+      "longitude": 132.56658,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q617375"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1858296",
+          "url": "https://www.geonames.org/1858296"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q223439",
+          "url": "https://www.wikidata.org/wiki/Q223439"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q223439"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1858088/",
+      "name": "Kurume",
+      "latitude": 33.31667,
+      "longitude": 130.51667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123258"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1858088",
+          "url": "https://www.geonames.org/1858088"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q320934",
+          "url": "https://www.wikidata.org/wiki/Q320934"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q320934"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1858067/",
+      "name": "Kusatsu",
+      "latitude": 35.01667,
+      "longitude": 135.96667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131358"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1858067",
+          "url": "https://www.geonames.org/1858067"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q386677",
+          "url": "https://www.wikidata.org/wiki/Q386677"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q386677"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857910/",
+      "name": "Kyoto",
+      "latitude": 35.02107,
+      "longitude": 135.75385,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120730"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857910",
+          "url": "https://www.geonames.org/1857910"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34600",
+          "url": "https://www.wikidata.org/wiki/Q34600"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34600"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857843/",
+      "name": "Maebashi",
+      "latitude": 36.4,
+      "longitude": 139.08333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q129499"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857843",
+          "url": "https://www.geonames.org/1857843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295288",
+          "url": "https://www.wikidata.org/wiki/Q49295288"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295288"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857553/",
+      "name": "Matsudo",
+      "latitude": 35.77995,
+      "longitude": 139.90144,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857553",
+          "url": "https://www.geonames.org/1857553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q320943",
+          "url": "https://www.wikidata.org/wiki/Q320943"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q320943"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857550/",
+      "name": "Matsue",
+      "latitude": 35.48333,
+      "longitude": 133.05,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132751"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857550",
+          "url": "https://www.geonames.org/1857550"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295290",
+          "url": "https://www.wikidata.org/wiki/Q49295290"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295290"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857519/",
+      "name": "Matsumoto",
+      "latitude": 36.23333,
+      "longitude": 137.96667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127877"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857519",
+          "url": "https://www.geonames.org/1857519"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213324",
+          "url": "https://www.wikidata.org/wiki/Q213324"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q213324"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1926099/",
+      "name": "Matsuyama",
+      "latitude": 33.83916,
+      "longitude": 132.76574,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123376"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1926099",
+          "url": "https://www.geonames.org/1926099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200022",
+          "url": "https://www.wikidata.org/wiki/Q200022"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200022"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11790374/",
+      "name": "Meguro",
+      "latitude": 35.6322,
+      "longitude": 139.70174,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11790374",
+          "url": "https://www.geonames.org/11790374"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857357/",
+      "name": "Mie",
+      "latitude": 32.96667,
+      "longitude": 131.58333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133924"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857357",
+          "url": "https://www.geonames.org/1857357"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857334/",
+      "name": "Mihara",
+      "latitude": 34.4,
+      "longitude": 133.08333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q617375"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857334",
+          "url": "https://www.geonames.org/1857334"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q820760",
+          "url": "https://www.wikidata.org/wiki/Q820760"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q820760"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8604581/",
+      "name": "Misasa",
+      "latitude": 35.41,
+      "longitude": 133.89472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133935"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8604581",
+          "url": "https://www.geonames.org/8604581"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856977/",
+      "name": "Mishima",
+      "latitude": 35.11667,
+      "longitude": 138.91667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131320"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856977",
+          "url": "https://www.geonames.org/1856977"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q653478",
+          "url": "https://www.wikidata.org/wiki/Q653478"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q653478"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111901/",
+      "name": "Mito",
+      "latitude": 36.35,
+      "longitude": 140.45,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111901",
+          "url": "https://www.geonames.org/2111901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295294",
+          "url": "https://www.wikidata.org/wiki/Q49295294"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295294"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856717/",
+      "name": "Miyazaki",
+      "latitude": 31.91667,
+      "longitude": 131.41667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130300"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856717",
+          "url": "https://www.geonames.org/1856717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295295",
+          "url": "https://www.wikidata.org/wiki/Q49295295"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295295"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111834/",
+      "name": "Morioka",
+      "latitude": 39.7,
+      "longitude": 141.15,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q48326"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111834",
+          "url": "https://www.geonames.org/2111834"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200077",
+          "url": "https://www.wikidata.org/wiki/Q200077"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200077"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856426/",
+      "name": "Muramatsu",
+      "latitude": 37.69257,
+      "longitude": 139.17127,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856426",
+          "url": "https://www.geonames.org/1856426"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4307831",
+          "url": "https://www.wikidata.org/wiki/Q4307831"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4307831"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2129101/",
+      "name": "Muroran",
+      "latitude": 42.31722,
+      "longitude": 140.98806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1037393"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2129101",
+          "url": "https://www.geonames.org/2129101"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q496667",
+          "url": "https://www.wikidata.org/wiki/Q496667"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q496667"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856367/",
+      "name": "Musashino",
+      "latitude": 35.70611,
+      "longitude": 139.55944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856367",
+          "url": "https://www.geonames.org/1856367"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210661",
+          "url": "https://www.wikidata.org/wiki/Q210661"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210661"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856243/",
+      "name": "Nagahama",
+      "latitude": 35.38333,
+      "longitude": 136.26667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131358"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856243",
+          "url": "https://www.geonames.org/1856243"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q844130",
+          "url": "https://www.wikidata.org/wiki/Q844130"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q844130"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611613/",
+      "name": "Nagakute",
+      "latitude": 35.17325,
+      "longitude": 137.05667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611613",
+          "url": "https://www.geonames.org/11611613"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856225/",
+      "name": "Nagakute-shi",
+      "latitude": 35.18335,
+      "longitude": 137.04895,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856225",
+          "url": "https://www.geonames.org/1856225"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q930396",
+          "url": "https://www.wikidata.org/wiki/Q930396"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q930396"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856215/",
+      "name": "Nagano",
+      "latitude": 36.65,
+      "longitude": 138.18333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127877"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856215",
+          "url": "https://www.geonames.org/1856215"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295298",
+          "url": "https://www.wikidata.org/wiki/Q49295298"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295298"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856199/",
+      "name": "Nagaoka",
+      "latitude": 37.45,
+      "longitude": 138.85,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856199",
+          "url": "https://www.geonames.org/1856199"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856177/",
+      "name": "Nagasaki",
+      "latitude": 32.75,
+      "longitude": 129.88333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q169376"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856177",
+          "url": "https://www.geonames.org/1856177"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295299",
+          "url": "https://www.wikidata.org/wiki/Q49295299"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295299"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856057/",
+      "name": "Nagoya",
+      "latitude": 35.18147,
+      "longitude": 136.90641,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856057",
+          "url": "https://www.geonames.org/1856057"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11751",
+          "url": "https://www.wikidata.org/wiki/Q11751"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11751"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111749/",
+      "name": "Naka",
+      "latitude": 36.05,
+      "longitude": 140.16667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111749",
+          "url": "https://www.geonames.org/2111749"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11362758",
+          "url": "https://www.wikidata.org/wiki/Q11362758"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11362758"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1855612/",
+      "name": "Nara-shi",
+      "latitude": 34.68505,
+      "longitude": 135.80485,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131287"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1855612",
+          "url": "https://www.geonames.org/1855612"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295303",
+          "url": "https://www.wikidata.org/wiki/Q49295303"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295303"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11612347/",
+      "name": "Narashino",
+      "latitude": 35.68184,
+      "longitude": 140.04152,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11612347",
+          "url": "https://www.geonames.org/11612347"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111669/",
+      "name": "Natori-shi",
+      "latitude": 38.16667,
+      "longitude": 140.88333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47896"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111669",
+          "url": "https://www.geonames.org/2111669"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1855431/",
+      "name": "Niigata",
+      "latitude": 37.92259,
+      "longitude": 139.04125,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1855431",
+          "url": "https://www.geonames.org/1855431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295304",
+          "url": "https://www.wikidata.org/wiki/Q49295304"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295304"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850692/",
+      "name": "Nishi-Tokyo-shi",
+      "latitude": 35.72526,
+      "longitude": 139.5383,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850692",
+          "url": "https://www.geonames.org/1850692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q242882",
+          "url": "https://www.wikidata.org/wiki/Q242882"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q242882"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1855207/",
+      "name": "Nishinomiya",
+      "latitude": 34.71562,
+      "longitude": 135.33199,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1855207",
+          "url": "https://www.geonames.org/1855207"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11627660",
+          "url": "https://www.wikidata.org/wiki/Q11627660"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11627660"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1855078/",
+      "name": "Noda",
+      "latitude": 35.94897,
+      "longitude": 139.86793,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1855078",
+          "url": "https://www.geonames.org/1855078"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49358038",
+          "url": "https://www.wikidata.org/wiki/Q49358038"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49358038"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7467882/",
+      "name": "Nomi Shi",
+      "latitude": 36.43593,
+      "longitude": 136.54456,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131281"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7467882",
+          "url": "https://www.geonames.org/7467882"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q658912",
+          "url": "https://www.wikidata.org/wiki/Q658912"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q658912"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854979/",
+      "name": "Nonoichi",
+      "latitude": 36.53333,
+      "longitude": 136.61667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131281"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854979",
+          "url": "https://www.geonames.org/1854979"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49358064",
+          "url": "https://www.wikidata.org/wiki/Q49358064"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49358064"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2128867/",
+      "name": "Noshiro",
+      "latitude": 40.20838,
+      "longitude": 140.0274,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q81863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2128867",
+          "url": "https://www.geonames.org/2128867"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q819587",
+          "url": "https://www.wikidata.org/wiki/Q819587"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q819587"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111574/",
+      "name": "Numakunai",
+      "latitude": 39.96667,
+      "longitude": 141.21667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q48326"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111574",
+          "url": "https://www.geonames.org/2111574"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2128815/",
+      "name": "Obihiro",
+      "latitude": 42.91722,
+      "longitude": 143.20444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1037393"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2128815",
+          "url": "https://www.geonames.org/2128815"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q177149",
+          "url": "https://www.wikidata.org/wiki/Q177149"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q177149"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2128802/",
+      "name": "Obuchi",
+      "latitude": 40.96667,
+      "longitude": 141.37333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q71699"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2128802",
+          "url": "https://www.geonames.org/2128802"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854747/",
+      "name": "Odawara",
+      "latitude": 35.25556,
+      "longitude": 139.15972,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854747",
+          "url": "https://www.geonames.org/1854747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q267258",
+          "url": "https://www.wikidata.org/wiki/Q267258"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q267258"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854383/",
+      "name": "Okayama",
+      "latitude": 34.65,
+      "longitude": 133.93333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132936"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854383",
+          "url": "https://www.geonames.org/1854383"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295308",
+          "url": "https://www.wikidata.org/wiki/Q49295308"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295308"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854376/",
+      "name": "Okazaki",
+      "latitude": 34.95,
+      "longitude": 137.16667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854376",
+          "url": "https://www.geonames.org/1854376"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q242783",
+          "url": "https://www.wikidata.org/wiki/Q242783"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q242783"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1894616/",
+      "name": "Okinawa",
+      "latitude": 26.33583,
+      "longitude": 127.80139,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q766445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1894616",
+          "url": "https://www.geonames.org/1894616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49358857",
+          "url": "https://www.wikidata.org/wiki/Q49358857"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49358857"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854034/",
+      "name": "Onna",
+      "latitude": 26.47595,
+      "longitude": 127.85278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q766445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854034",
+          "url": "https://www.geonames.org/1854034"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1202976",
+          "url": "https://www.wikidata.org/wiki/Q1202976"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1202976"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853909/",
+      "name": "Osaka",
+      "latitude": 34.69379,
+      "longitude": 135.50107,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853909",
+          "url": "https://www.geonames.org/1853909"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35765",
+          "url": "https://www.wikidata.org/wiki/Q35765"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35765"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853354/",
+      "name": "Ryūō",
+      "latitude": 35.65,
+      "longitude": 138.5,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132720"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853354",
+          "url": "https://www.geonames.org/1853354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7385659",
+          "url": "https://www.wikidata.org/wiki/Q7385659"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7385659"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853303/",
+      "name": "Saga",
+      "latitude": 33.23333,
+      "longitude": 130.3,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q160420"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853303",
+          "url": "https://www.geonames.org/1853303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295328",
+          "url": "https://www.wikidata.org/wiki/Q49295328"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295328"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611609/",
+      "name": "Sagamihara",
+      "latitude": 35.56707,
+      "longitude": 139.24167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611609",
+          "url": "https://www.geonames.org/11611609"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6940394/",
+      "name": "Saitama",
+      "latitude": 35.90807,
+      "longitude": 139.65657,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6940394",
+          "url": "https://www.geonames.org/6940394"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295329",
+          "url": "https://www.wikidata.org/wiki/Q49295329"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295329"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853195/",
+      "name": "Sakai",
+      "latitude": 34.58216,
+      "longitude": 135.46653,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853195",
+          "url": "https://www.geonames.org/1853195"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49366730",
+          "url": "https://www.wikidata.org/wiki/Q49366730"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49366730"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853051/",
+      "name": "Sakyō Ku",
+      "latitude": 35.16563,
+      "longitude": 135.79625,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120730"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853051",
+          "url": "https://www.geonames.org/1853051"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1321832",
+          "url": "https://www.wikidata.org/wiki/Q1321832"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1321832"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11612480/",
+      "name": "Sanda",
+      "latitude": 34.94716,
+      "longitude": 135.21389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11612480",
+          "url": "https://www.geonames.org/11612480"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2128295/",
+      "name": "Sapporo",
+      "latitude": 43.06667,
+      "longitude": 141.35,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1037393"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2128295",
+          "url": "https://www.geonames.org/2128295"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q37951",
+          "url": "https://www.wikidata.org/wiki/Q37951"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q37951"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1852831/",
+      "name": "Sayō",
+      "latitude": 35.00268,
+      "longitude": 134.35896,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1852831",
+          "url": "https://www.geonames.org/1852831"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1184480",
+          "url": "https://www.wikidata.org/wiki/Q1184480"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1184480"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111149/",
+      "name": "Sendai",
+      "latitude": 38.26667,
+      "longitude": 140.86667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47896"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111149",
+          "url": "https://www.geonames.org/2111149"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46747",
+          "url": "https://www.wikidata.org/wiki/Q46747"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q46747"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1852663/",
+      "name": "Seto",
+      "latitude": 35.23333,
+      "longitude": 137.1,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1852663",
+          "url": "https://www.geonames.org/1852663"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q499493",
+          "url": "https://www.wikidata.org/wiki/Q499493"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q499493"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1852225/",
+      "name": "Shimonoseki",
+      "latitude": 33.95548,
+      "longitude": 130.93713,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127264"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1852225",
+          "url": "https://www.geonames.org/1852225"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203308",
+          "url": "https://www.wikidata.org/wiki/Q203308"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q203308"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1852139/",
+      "name": "Shinagawa",
+      "latitude": 33.63627,
+      "longitude": 133.00572,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123376"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1852139",
+          "url": "https://www.geonames.org/1852139"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851717/",
+      "name": "Shizuoka",
+      "latitude": 34.98333,
+      "longitude": 138.38333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131320"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851717",
+          "url": "https://www.geonames.org/1851717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295336",
+          "url": "https://www.wikidata.org/wiki/Q49295336"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295336"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851532/",
+      "name": "Sugahama",
+      "latitude": 35.65604,
+      "longitude": 135.97298,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133879"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851532",
+          "url": "https://www.geonames.org/1851532"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851483/",
+      "name": "Suita",
+      "latitude": 34.76143,
+      "longitude": 135.51567,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851483",
+          "url": "https://www.geonames.org/1851483"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49368443",
+          "url": "https://www.wikidata.org/wiki/Q49368443"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49368443"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822195/",
+      "name": "Susono",
+      "latitude": 35.17388,
+      "longitude": 138.90691,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131320"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822195",
+          "url": "https://www.geonames.org/6822195"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q847577",
+          "url": "https://www.wikidata.org/wiki/Q847577"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q847577"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611487/",
+      "name": "Tachikawa",
+      "latitude": 35.7091,
+      "longitude": 139.41891,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611487",
+          "url": "https://www.geonames.org/11611487"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269634",
+          "url": "https://www.wikidata.org/wiki/Q269634"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q269634"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110927/",
+      "name": "Tagajō-shi",
+      "latitude": 38.3,
+      "longitude": 141.0,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47896"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110927",
+          "url": "https://www.geonames.org/2110927"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851230/",
+      "name": "Taira",
+      "latitude": 26.63149,
+      "longitude": 128.15117,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q766445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851230",
+          "url": "https://www.geonames.org/1851230"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851100/",
+      "name": "Takamatsu",
+      "latitude": 34.33333,
+      "longitude": 134.05,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q161454"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851100",
+          "url": "https://www.geonames.org/1851100"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295343",
+          "url": "https://www.wikidata.org/wiki/Q49295343"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295343"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851002/",
+      "name": "Takasaki",
+      "latitude": 36.33333,
+      "longitude": 139.01667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q129499"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851002",
+          "url": "https://www.geonames.org/1851002"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q336438",
+          "url": "https://www.wikidata.org/wiki/Q336438"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q336438"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850910/",
+      "name": "Takatsuki",
+      "latitude": 34.84833,
+      "longitude": 135.61678,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850910",
+          "url": "https://www.geonames.org/1850910"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q335423",
+          "url": "https://www.wikidata.org/wiki/Q335423"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q335423"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11612326/",
+      "name": "Tatsuno",
+      "latitude": 34.83184,
+      "longitude": 134.54338,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q130290"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11612326",
+          "url": "https://www.geonames.org/11612326"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850498/",
+      "name": "Tatsuno",
+      "latitude": 35.98426,
+      "longitude": 137.99721,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127877"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850498",
+          "url": "https://www.geonames.org/1850498"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1347504",
+          "url": "https://www.wikidata.org/wiki/Q1347504"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1347504"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850311/",
+      "name": "Tochigi",
+      "latitude": 36.38333,
+      "longitude": 139.73333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q44843"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850311",
+          "url": "https://www.geonames.org/1850311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44830",
+          "url": "https://www.wikidata.org/wiki/Q44830"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q44830"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850207/",
+      "name": "Toki",
+      "latitude": 35.35,
+      "longitude": 137.18333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131277"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850207",
+          "url": "https://www.geonames.org/1850207"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q847332",
+          "url": "https://www.wikidata.org/wiki/Q847332"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q847332"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850158/",
+      "name": "Tokushima",
+      "latitude": 34.06667,
+      "longitude": 134.56667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q160734"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850158",
+          "url": "https://www.geonames.org/1850158"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295344",
+          "url": "https://www.wikidata.org/wiki/Q49295344"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295344"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/",
+      "name": "Tokyo",
+      "latitude": 35.6895,
+      "longitude": 139.69171,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850147",
+          "url": "https://www.geonames.org/1850147"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1490",
+          "url": "https://www.wikidata.org/wiki/Q1490"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1490"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110729/",
+      "name": "Toride",
+      "latitude": 35.9,
+      "longitude": 140.08333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110729",
+          "url": "https://www.geonames.org/2110729"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11410649",
+          "url": "https://www.wikidata.org/wiki/Q11410649"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11410649"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849904/",
+      "name": "Tosu",
+      "latitude": 33.36667,
+      "longitude": 130.51667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q160420"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849904",
+          "url": "https://www.geonames.org/1849904"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q860674",
+          "url": "https://www.wikidata.org/wiki/Q860674"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q860674"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849892/",
+      "name": "Tottori-shi",
+      "latitude": 35.5,
+      "longitude": 134.23333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133935"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849892",
+          "url": "https://www.geonames.org/1849892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200731",
+          "url": "https://www.wikidata.org/wiki/Q200731"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200731"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849876/",
+      "name": "Toyama",
+      "latitude": 36.7,
+      "longitude": 137.21667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849876",
+          "url": "https://www.geonames.org/1849876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q204266",
+          "url": "https://www.wikidata.org/wiki/Q204266"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q204266"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822210/",
+      "name": "Toyoake",
+      "latitude": 35.038,
+      "longitude": 136.99931,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6822210",
+          "url": "https://www.geonames.org/6822210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q817280",
+          "url": "https://www.wikidata.org/wiki/Q817280"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q817280"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849846/",
+      "name": "Toyohashi",
+      "latitude": 34.76667,
+      "longitude": 137.38333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849846",
+          "url": "https://www.geonames.org/1849846"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q336431",
+          "url": "https://www.wikidata.org/wiki/Q336431"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q336431"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849837/",
+      "name": "Toyonaka",
+      "latitude": 34.78244,
+      "longitude": 135.46932,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849837",
+          "url": "https://www.geonames.org/1849837"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49369300",
+          "url": "https://www.wikidata.org/wiki/Q49369300"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49369300"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849814/",
+      "name": "Toyota",
+      "latitude": 35.08333,
+      "longitude": 137.15,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849814",
+          "url": "https://www.geonames.org/1849814"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201117",
+          "url": "https://www.wikidata.org/wiki/Q201117"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q201117"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849796/",
+      "name": "Tsu",
+      "latitude": 34.73333,
+      "longitude": 136.51667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128196"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849796",
+          "url": "https://www.geonames.org/1849796"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203027",
+          "url": "https://www.wikidata.org/wiki/Q203027"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q203027"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110681/",
+      "name": "Tsukuba",
+      "latitude": 36.08333,
+      "longitude": 140.11667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110681",
+          "url": "https://www.geonames.org/2110681"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110683/",
+      "name": "Tsukuba",
+      "latitude": 36.2,
+      "longitude": 140.1,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110683",
+          "url": "https://www.geonames.org/2110683"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49369526",
+          "url": "https://www.wikidata.org/wiki/Q49369526"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49369526"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849592/",
+      "name": "Tsuruga",
+      "latitude": 35.653,
+      "longitude": 136.06331,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133879"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849592",
+          "url": "https://www.geonames.org/1849592"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49369529",
+          "url": "https://www.wikidata.org/wiki/Q49369529"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49369529"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849563/",
+      "name": "Tsuruoka",
+      "latitude": 38.72167,
+      "longitude": 139.82167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q125863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849563",
+          "url": "https://www.geonames.org/1849563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q734416",
+          "url": "https://www.wikidata.org/wiki/Q734416"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q734416"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110774/",
+      "name": "Tōgane",
+      "latitude": 35.55,
+      "longitude": 140.36667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80011"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110774",
+          "url": "https://www.geonames.org/2110774"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q637913",
+          "url": "https://www.wikidata.org/wiki/Q637913"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q637913"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11612537/",
+      "name": "Tōkai",
+      "latitude": 35.02269,
+      "longitude": 136.90887,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11612537",
+          "url": "https://www.geonames.org/11612537"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110767/",
+      "name": "Tōkai Mura",
+      "latitude": 36.46078,
+      "longitude": 140.58058,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110767",
+          "url": "https://www.geonames.org/2110767"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1023784",
+          "url": "https://www.wikidata.org/wiki/Q1023784"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1023784"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849429/",
+      "name": "Ueda",
+      "latitude": 36.40265,
+      "longitude": 138.28161,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127877"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849429",
+          "url": "https://www.geonames.org/1849429"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q844852",
+          "url": "https://www.wikidata.org/wiki/Q844852"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q844852"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849372/",
+      "name": "Uji",
+      "latitude": 34.89044,
+      "longitude": 135.80325,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120730"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849372",
+          "url": "https://www.geonames.org/1849372"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49369643",
+          "url": "https://www.wikidata.org/wiki/Q49369643"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49369643"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849053/",
+      "name": "Utsunomiya",
+      "latitude": 36.56667,
+      "longitude": 139.88333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q44843"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849053",
+          "url": "https://www.geonames.org/1849053"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295349",
+          "url": "https://www.wikidata.org/wiki/Q49295349"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295349"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1926004/",
+      "name": "Wakayama",
+      "latitude": 34.23333,
+      "longitude": 135.16667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131314"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1926004",
+          "url": "https://www.geonames.org/1926004"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295350",
+          "url": "https://www.wikidata.org/wiki/Q49295350"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295350"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848932/",
+      "name": "Waki",
+      "latitude": 34.2,
+      "longitude": 132.21667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127264"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848932",
+          "url": "https://www.geonames.org/1848932"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1354919",
+          "url": "https://www.wikidata.org/wiki/Q1354919"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1354919"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1907300/",
+      "name": "Wako",
+      "latitude": 35.78944,
+      "longitude": 139.62333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1907300",
+          "url": "https://www.geonames.org/1907300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49370392",
+          "url": "https://www.wikidata.org/wiki/Q49370392"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49370392"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110556/",
+      "name": "Yamagata",
+      "latitude": 38.23333,
+      "longitude": 140.36667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q125863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110556",
+          "url": "https://www.geonames.org/2110556"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295369",
+          "url": "https://www.wikidata.org/wiki/Q49295369"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295369"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848689/",
+      "name": "Yamaguchi",
+      "latitude": 34.18333,
+      "longitude": 131.46667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127264"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848689",
+          "url": "https://www.geonames.org/1848689"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207876",
+          "url": "https://www.wikidata.org/wiki/Q207876"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207876"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11611479/",
+      "name": "Yamanashi",
+      "latitude": 35.67152,
+      "longitude": 138.69827,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q132720"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11611479",
+          "url": "https://www.geonames.org/11611479"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848373/",
+      "name": "Yokkaichi",
+      "latitude": 34.96667,
+      "longitude": 136.61667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q128196"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848373",
+          "url": "https://www.geonames.org/1848373"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26410",
+          "url": "https://www.wikidata.org/wiki/Q26410"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26410"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848354/",
+      "name": "Yokohama",
+      "latitude": 35.43333,
+      "longitude": 139.65,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848354",
+          "url": "https://www.geonames.org/1848354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38283",
+          "url": "https://www.wikidata.org/wiki/Q38283"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q38283"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848313/",
+      "name": "Yokosuka",
+      "latitude": 35.28361,
+      "longitude": 139.66722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848313",
+          "url": "https://www.geonames.org/1848313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200578",
+          "url": "https://www.wikidata.org/wiki/Q200578"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200578"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110498/",
+      "name": "Yonezawa",
+      "latitude": 37.91,
+      "longitude": 140.11667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q125863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110498",
+          "url": "https://www.geonames.org/2110498"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49371458",
+          "url": "https://www.wikidata.org/wiki/Q49371458"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49371458"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848004/",
+      "name": "Zama",
+      "latitude": 35.4879,
+      "longitude": 139.39101,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q127513"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848004",
+          "url": "https://www.geonames.org/1848004"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q145333",
+          "url": "https://www.wikidata.org/wiki/Q145333"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q145333"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111567/",
+      "name": "Ōarai",
+      "latitude": 36.31409,
+      "longitude": 140.58389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111567",
+          "url": "https://www.geonames.org/2111567"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1349185",
+          "url": "https://www.wikidata.org/wiki/Q1349185"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1349185"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854703/",
+      "name": "Ōgaki",
+      "latitude": 35.35,
+      "longitude": 136.61667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131277"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854703",
+          "url": "https://www.geonames.org/1854703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q384926",
+          "url": "https://www.wikidata.org/wiki/Q384926"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q384926"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854487/",
+      "name": "Ōita",
+      "latitude": 33.23333,
+      "longitude": 131.6,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q133924"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854487",
+          "url": "https://www.geonames.org/1854487"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199609",
+          "url": "https://www.wikidata.org/wiki/Q199609"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q199609"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854255/",
+      "name": "Ōkubo-naka",
+      "latitude": 34.4045,
+      "longitude": 135.34087,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122723"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854255",
+          "url": "https://www.geonames.org/1854255"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863451/",
+      "name": "Ōmihachiman",
+      "latitude": 35.12861,
+      "longitude": 136.0976,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131358"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863451",
+          "url": "https://www.geonames.org/1863451"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q385461",
+          "url": "https://www.wikidata.org/wiki/Q385461"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q385461"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8469289/",
+      "name": "Ōta",
+      "latitude": 35.56126,
+      "longitude": 139.71605,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8469289",
+          "url": "https://www.geonames.org/8469289"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853574/",
+      "name": "Ōtsu",
+      "latitude": 35.0,
+      "longitude": 135.86667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131358"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q17"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853574",
+          "url": "https://www.geonames.org/1853574"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202907",
+          "url": "https://www.wikidata.org/wiki/Q202907"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q202907"
+      }
+    }
+  ]
+}

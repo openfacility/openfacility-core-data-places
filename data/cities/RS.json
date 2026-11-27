@@ -1,0 +1,269 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/792680/",
+      "name": "Belgrade",
+      "latitude": 44.80401,
+      "longitude": 20.46513,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:792680",
+          "url": "https://www.geonames.org/792680"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3711",
+          "url": "https://www.wikidata.org/wiki/Q3711"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3711"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/789923/",
+      "name": "Jagodina",
+      "latitude": 43.97713,
+      "longitude": 21.26121,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:789923",
+          "url": "https://www.geonames.org/789923"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q390358",
+          "url": "https://www.wikidata.org/wiki/Q390358"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q390358"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/789128/",
+      "name": "Kragujevac",
+      "latitude": 44.01667,
+      "longitude": 20.91667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:789128",
+          "url": "https://www.geonames.org/789128"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167394",
+          "url": "https://www.wikidata.org/wiki/Q167394"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q167394"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/789107/",
+      "name": "Kraljevo",
+      "latitude": 43.72583,
+      "longitude": 20.68944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:789107",
+          "url": "https://www.geonames.org/789107"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206317",
+          "url": "https://www.wikidata.org/wiki/Q206317"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q206317"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3194360/",
+      "name": "Novi Sad",
+      "latitude": 45.25167,
+      "longitude": 19.83694,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q44749"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3194360",
+          "url": "https://www.geonames.org/3194360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q55630",
+          "url": "https://www.wikidata.org/wiki/Q55630"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q55630"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3188434/",
+      "name": "Užice",
+      "latitude": 43.85861,
+      "longitude": 19.84878,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3188434",
+          "url": "https://www.geonames.org/3188434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59473",
+          "url": "https://www.wikidata.org/wiki/Q59473"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q59473"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/784427/",
+      "name": "Vinča",
+      "latitude": 44.75907,
+      "longitude": 20.61747,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:784427",
+          "url": "https://www.geonames.org/784427"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1638676",
+          "url": "https://www.wikidata.org/wiki/Q1638676"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1638676"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/783920/",
+      "name": "Zemun",
+      "latitude": 44.8458,
+      "longitude": 20.40116,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:783920",
+          "url": "https://www.geonames.org/783920"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189419",
+          "url": "https://www.wikidata.org/wiki/Q189419"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q189419"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/792078/",
+      "name": "Čačak",
+      "latitude": 43.89139,
+      "longitude": 20.34972,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q403"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:792078",
+          "url": "https://www.geonames.org/792078"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208038",
+          "url": "https://www.wikidata.org/wiki/Q208038"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208038"
+      }
+    }
+  ]
+}

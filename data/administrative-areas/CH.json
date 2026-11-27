@@ -1,0 +1,822 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q39",
+      "name": "Switzerland",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658434",
+          "url": "https://www.geonames.org/2658434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CHE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "756"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39",
+          "url": "https://www.wikidata.org/wiki/Q39"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658434/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11972",
+      "name": "Canton of Aargau",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661876",
+          "url": "https://www.geonames.org/2661876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-AG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11972",
+          "url": "https://www.wikidata.org/wiki/Q11972"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661876/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12094",
+      "name": "Canton of Appenzell Innerrhoden",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661741",
+          "url": "https://www.geonames.org/2661741"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-AI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12094",
+          "url": "https://www.wikidata.org/wiki/Q12094"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661741/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12079",
+      "name": "Canton of Appenzell Ausserrhoden",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661739",
+          "url": "https://www.geonames.org/2661739"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12079",
+          "url": "https://www.wikidata.org/wiki/Q12079"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661739/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11911",
+      "name": "Canton of Berne",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661551",
+          "url": "https://www.geonames.org/2661551"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11911",
+          "url": "https://www.wikidata.org/wiki/Q11911"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661551/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12146",
+      "name": "Canton of Basel-Landschaft",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661603",
+          "url": "https://www.geonames.org/2661603"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-BL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12146",
+          "url": "https://www.wikidata.org/wiki/Q12146"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661603/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12172",
+      "name": "Canton of Basel-Stadt",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661602",
+          "url": "https://www.geonames.org/2661602"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-BS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12172",
+          "url": "https://www.wikidata.org/wiki/Q12172"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661602/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12640",
+      "name": "Canton of Fribourg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660717",
+          "url": "https://www.geonames.org/2660717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-FR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12640",
+          "url": "https://www.wikidata.org/wiki/Q12640"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2660717/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11917",
+      "name": "Canton of Geneva",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660645",
+          "url": "https://www.geonames.org/2660645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-GE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11917",
+          "url": "https://www.wikidata.org/wiki/Q11917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2660645/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11922",
+      "name": "Canton of Glarus",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660593",
+          "url": "https://www.geonames.org/2660593"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-GL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11922",
+          "url": "https://www.wikidata.org/wiki/Q11922"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2660593/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11925",
+      "name": "Canton of the Grisons",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660522",
+          "url": "https://www.geonames.org/2660522"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11925",
+          "url": "https://www.wikidata.org/wiki/Q11925"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2660522/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12755",
+      "name": "Canton of Jura",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660207",
+          "url": "https://www.geonames.org/2660207"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-JU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12755",
+          "url": "https://www.wikidata.org/wiki/Q12755"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2660207/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12121",
+      "name": "Canton of Lucerne",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659810",
+          "url": "https://www.geonames.org/2659810"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-LU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12121",
+          "url": "https://www.wikidata.org/wiki/Q12121"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2659810/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12738",
+      "name": "Canton of Neuchâtel",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659495",
+          "url": "https://www.geonames.org/2659495"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-NE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12738",
+          "url": "https://www.wikidata.org/wiki/Q12738"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2659495/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12592",
+      "name": "Canton of Nidwalden",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659471",
+          "url": "https://www.geonames.org/2659471"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12592",
+          "url": "https://www.wikidata.org/wiki/Q12592"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2659471/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12573",
+      "name": "Canton of Obwalden",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659315",
+          "url": "https://www.geonames.org/2659315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-OW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12573",
+          "url": "https://www.wikidata.org/wiki/Q12573"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2659315/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12746",
+      "name": "Canton of St. Gallen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658821",
+          "url": "https://www.geonames.org/2658821"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-SG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12746",
+          "url": "https://www.wikidata.org/wiki/Q12746"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658821/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12697",
+      "name": "Canton of Schaffhausen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658760",
+          "url": "https://www.geonames.org/2658760"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12697",
+          "url": "https://www.wikidata.org/wiki/Q12697"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658760/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11929",
+      "name": "Canton of Solothurn",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658563",
+          "url": "https://www.geonames.org/2658563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11929",
+          "url": "https://www.wikidata.org/wiki/Q11929"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658563/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12433",
+      "name": "Canton of Schwyz",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658664",
+          "url": "https://www.geonames.org/2658664"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-SZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12433",
+          "url": "https://www.wikidata.org/wiki/Q12433"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658664/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12713",
+      "name": "Canton of Thurgau",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658372",
+          "url": "https://www.geonames.org/2658372"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-TG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12713",
+          "url": "https://www.wikidata.org/wiki/Q12713"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658372/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12724",
+      "name": "Canton of Ticino",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658370",
+          "url": "https://www.geonames.org/2658370"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-TI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12724",
+          "url": "https://www.wikidata.org/wiki/Q12724"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658370/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12404",
+      "name": "Canton of Uri",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658226",
+          "url": "https://www.geonames.org/2658226"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-UR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12404",
+          "url": "https://www.wikidata.org/wiki/Q12404"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658226/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12771",
+      "name": "Canton of Vaud",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658182",
+          "url": "https://www.geonames.org/2658182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-VD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12771",
+          "url": "https://www.wikidata.org/wiki/Q12771"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658182/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q834",
+      "name": "Canton of Valais",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658205",
+          "url": "https://www.geonames.org/2658205"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-VS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q834",
+          "url": "https://www.wikidata.org/wiki/Q834"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2658205/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11933",
+      "name": "Canton of Zug",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657907",
+          "url": "https://www.geonames.org/2657907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-ZG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11933",
+          "url": "https://www.wikidata.org/wiki/Q11933"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2657907/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11943",
+      "name": "Canton of Zurich",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657895",
+          "url": "https://www.geonames.org/2657895"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CH-ZH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11943",
+          "url": "https://www.wikidata.org/wiki/Q11943"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2657895/"
+      }
+    }
+  ]
+}

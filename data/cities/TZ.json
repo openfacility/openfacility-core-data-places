@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/161325/",
+      "name": "Arusha",
+      "latitude": -3.36667,
+      "longitude": 36.68333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q329261"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q924"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:161325",
+          "url": "https://www.geonames.org/161325"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4301",
+          "url": "https://www.wikidata.org/wiki/Q4301"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4301"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/160263/",
+      "name": "Dar es Salaam",
+      "latitude": -6.82349,
+      "longitude": 39.26951,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q557539"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q924"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:160263",
+          "url": "https://www.geonames.org/160263"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1960",
+          "url": "https://www.wikidata.org/wiki/Q1960"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1960"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/158324/",
+      "name": "Kiratu",
+      "latitude": -3.33333,
+      "longitude": 35.66667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q329261"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q924"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:158324",
+          "url": "https://www.geonames.org/158324"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35696494",
+          "url": "https://www.wikidata.org/wiki/Q35696494"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35696494"
+      }
+    }
+  ]
+}

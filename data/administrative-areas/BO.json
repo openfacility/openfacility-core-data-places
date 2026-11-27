@@ -1,0 +1,312 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q750",
+      "name": "Bolivia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3923057",
+          "url": "https://www.geonames.org/3923057"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BOL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q750",
+          "url": "https://www.wikidata.org/wiki/Q750"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3923057/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233169",
+      "name": "Beni Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3923172",
+          "url": "https://www.geonames.org/3923172"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233169",
+          "url": "https://www.wikidata.org/wiki/Q233169"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3923172/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233917",
+      "name": "Cochabamba Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3919966",
+          "url": "https://www.geonames.org/3919966"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233917",
+          "url": "https://www.wikidata.org/wiki/Q233917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3919966/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235110",
+      "name": "Chuquisaca Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3920177",
+          "url": "https://www.geonames.org/3920177"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235110",
+          "url": "https://www.wikidata.org/wiki/Q235110"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3920177/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q272784",
+      "name": "La Paz Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3911924",
+          "url": "https://www.geonames.org/3911924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q272784",
+          "url": "https://www.wikidata.org/wiki/Q272784"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3911924/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235362",
+      "name": "Pando Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3908600",
+          "url": "https://www.geonames.org/3908600"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235362",
+          "url": "https://www.wikidata.org/wiki/Q235362"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3908600/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1061368",
+      "name": "Oruro Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3909233",
+          "url": "https://www.geonames.org/3909233"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-O"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1061368",
+          "url": "https://www.wikidata.org/wiki/Q1061368"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3909233/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q238079",
+      "name": "Potosí Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3907580",
+          "url": "https://www.geonames.org/3907580"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238079",
+          "url": "https://www.wikidata.org/wiki/Q238079"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3907580/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235106",
+      "name": "Santa Cruz Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3904907",
+          "url": "https://www.geonames.org/3904907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235106",
+          "url": "https://www.wikidata.org/wiki/Q235106"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3904907/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233933",
+      "name": "Tarija Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q750"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3903319",
+          "url": "https://www.geonames.org/3903319"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BO-T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233933",
+          "url": "https://www.wikidata.org/wiki/Q233933"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3903319/"
+      }
+    }
+  ]
+}

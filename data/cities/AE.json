@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/292968/",
+      "name": "Abu Dhabi",
+      "latitude": 24.45118,
+      "longitude": 54.39696,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187712"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q878"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292968",
+          "url": "https://www.geonames.org/292968"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1519",
+          "url": "https://www.wikidata.org/wiki/Q1519"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1519"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/292913/",
+      "name": "Al Ain City",
+      "latitude": 24.19167,
+      "longitude": 55.76056,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187712"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q878"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292913",
+          "url": "https://www.geonames.org/292913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234600",
+          "url": "https://www.wikidata.org/wiki/Q234600"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q234600"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/292223/",
+      "name": "Dubai",
+      "latitude": 25.07725,
+      "longitude": 55.30927,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q613"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q878"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292223",
+          "url": "https://www.geonames.org/292223"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q612",
+          "url": "https://www.wikidata.org/wiki/Q612"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q612"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/292672/",
+      "name": "Sharjah",
+      "latitude": 25.3342,
+      "longitude": 55.41221,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188810"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q878"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292672",
+          "url": "https://www.geonames.org/292672"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q289693",
+          "url": "https://www.wikidata.org/wiki/Q289693"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q289693"
+      }
+    }
+  ]
+}

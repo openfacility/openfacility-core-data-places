@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4034561/",
+      "name": "Faaa",
+      "latitude": -17.55933,
+      "longitude": -149.60352,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q30971"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q142"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4034561",
+          "url": "https://www.geonames.org/4034561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1022934",
+          "url": "https://www.wikidata.org/wiki/Q1022934"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1022934"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4033936/",
+      "name": "Papeete",
+      "latitude": -17.5347,
+      "longitude": -149.56843,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q30971"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q142"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4033936",
+          "url": "https://www.geonames.org/4033936"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130800",
+          "url": "https://www.wikidata.org/wiki/Q130800"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q130800"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4033910/",
+      "name": "Papetoai",
+      "latitude": -17.49538,
+      "longitude": -149.87437,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q30971"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q142"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4033910",
+          "url": "https://www.geonames.org/4033910"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31930313",
+          "url": "https://www.wikidata.org/wiki/Q31930313"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31930313"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4033094/",
+      "name": "Vairao",
+      "latitude": -17.78333,
+      "longitude": -149.28333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q30971"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q142"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4033094",
+          "url": "https://www.geonames.org/4033094"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7908841",
+          "url": "https://www.wikidata.org/wiki/Q7908841"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7908841"
+      }
+    }
+  ]
+}

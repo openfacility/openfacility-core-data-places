@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/290030/",
+      "name": "Doha",
+      "latitude": 25.28545,
+      "longitude": 51.53096,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3861"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q846"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:290030",
+          "url": "https://www.geonames.org/290030"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3861",
+          "url": "https://www.wikidata.org/wiki/Q3861"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3861"
+      }
+    }
+  ]
+}

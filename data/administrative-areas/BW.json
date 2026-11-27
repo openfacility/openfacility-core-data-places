@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q963",
+      "name": "Botswana",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933860",
+          "url": "https://www.geonames.org/933860"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BWA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "072"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q963",
+          "url": "https://www.wikidata.org/wiki/Q963"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933860/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57525",
+      "name": "Central District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933851",
+          "url": "https://www.geonames.org/933851"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-CE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57525",
+          "url": "https://www.wikidata.org/wiki/Q57525"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933851/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165536",
+      "name": "Chobe District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933840",
+          "url": "https://www.geonames.org/933840"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-CH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165536",
+          "url": "https://www.wikidata.org/wiki/Q165536"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933840/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165422",
+      "name": "Francistown",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11778168",
+          "url": "https://www.geonames.org/11778168"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-FR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165422",
+          "url": "https://www.wikidata.org/wiki/Q165422"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11778168/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3919",
+      "name": "Gaborone",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11778169",
+          "url": "https://www.geonames.org/11778169"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3919",
+          "url": "https://www.wikidata.org/wiki/Q3919"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11778169/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57571",
+      "name": "Ghanzi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933758",
+          "url": "https://www.geonames.org/933758"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-GH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57571",
+          "url": "https://www.wikidata.org/wiki/Q57571"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933758/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165954",
+      "name": "Jwaneng",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11778170",
+          "url": "https://www.geonames.org/11778170"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-JW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165954",
+          "url": "https://www.wikidata.org/wiki/Q165954"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11778170/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57581",
+      "name": "Kgalagadi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933657",
+          "url": "https://www.geonames.org/933657"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-KG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57581",
+          "url": "https://www.wikidata.org/wiki/Q57581"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933657/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57593",
+      "name": "Kgatleng District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933654",
+          "url": "https://www.geonames.org/933654"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-KL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57593",
+          "url": "https://www.wikidata.org/wiki/Q57593"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933654/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57599",
+      "name": "Kweneng District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933562",
+          "url": "https://www.geonames.org/933562"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-KW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57599",
+          "url": "https://www.wikidata.org/wiki/Q57599"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933562/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165768",
+      "name": "Lobatse",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11778171",
+          "url": "https://www.geonames.org/11778171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-LO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165768",
+          "url": "https://www.wikidata.org/wiki/Q165768"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11778171/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57636",
+      "name": "North-East District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933210",
+          "url": "https://www.geonames.org/933210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-NE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57636",
+          "url": "https://www.wikidata.org/wiki/Q57636"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933210/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57617",
+      "name": "North-West District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933230",
+          "url": "https://www.geonames.org/933230"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57617",
+          "url": "https://www.wikidata.org/wiki/Q57617"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933230/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57695",
+      "name": "South-East District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933044",
+          "url": "https://www.geonames.org/933044"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-SE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57695",
+          "url": "https://www.wikidata.org/wiki/Q57695"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933044/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57609",
+      "name": "Southern District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933043",
+          "url": "https://www.geonames.org/933043"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57609",
+          "url": "https://www.wikidata.org/wiki/Q57609"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/933043/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141263",
+      "name": "Selebi-Phikwe",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11778172",
+          "url": "https://www.geonames.org/11778172"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-SP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141263",
+          "url": "https://www.wikidata.org/wiki/Q141263"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11778172/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141310",
+      "name": "Sowa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q963"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11778173",
+          "url": "https://www.geonames.org/11778173"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BW-ST"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141310",
+          "url": "https://www.wikidata.org/wiki/Q141310"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11778173/"
+      }
+    }
+  ]
+}

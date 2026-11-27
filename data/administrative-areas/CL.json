@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q298",
+      "name": "Chile",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3895114",
+          "url": "https://www.geonames.org/3895114"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CHL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "152"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q298",
+          "url": "https://www.wikidata.org/wiki/Q298"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3895114/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2181",
+      "name": "Aysén Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3900333",
+          "url": "https://www.geonames.org/3900333"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-AI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2181",
+          "url": "https://www.wikidata.org/wiki/Q2181"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3900333/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2118",
+      "name": "Antofagasta Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3899537",
+          "url": "https://www.geonames.org/3899537"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2118",
+          "url": "https://www.wikidata.org/wiki/Q2118"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3899537/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2109",
+      "name": "Arica y Parinacota Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6693562",
+          "url": "https://www.geonames.org/6693562"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-AP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2109",
+          "url": "https://www.wikidata.org/wiki/Q2109"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6693562/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2176",
+      "name": "Araucanía Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3899463",
+          "url": "https://www.geonames.org/3899463"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2176",
+          "url": "https://www.wikidata.org/wiki/Q2176"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3899463/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2120",
+      "name": "Atacama Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3899191",
+          "url": "https://www.geonames.org/3899191"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-AT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2120",
+          "url": "https://www.wikidata.org/wiki/Q2120"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3899191/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2170",
+      "name": "Biobío Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3898380",
+          "url": "https://www.geonames.org/3898380"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-BI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2170",
+          "url": "https://www.wikidata.org/wiki/Q2170"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3898380/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2121",
+      "name": "Coquimbo Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3893623",
+          "url": "https://www.geonames.org/3893623"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-CO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2121",
+          "url": "https://www.wikidata.org/wiki/Q2121"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3893623/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2133",
+      "name": "O'Higgins Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3883281",
+          "url": "https://www.geonames.org/3883281"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-LI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2133",
+          "url": "https://www.wikidata.org/wiki/Q2133"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3883281/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2178",
+      "name": "Los Lagos Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3881974",
+          "url": "https://www.geonames.org/3881974"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-LL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2178",
+          "url": "https://www.wikidata.org/wiki/Q2178"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3881974/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2177",
+      "name": "Los Ríos Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6693563",
+          "url": "https://www.geonames.org/6693563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-LR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2177",
+          "url": "https://www.wikidata.org/wiki/Q2177"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6693563/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2189",
+      "name": "Magellan and the Chilean Antarctic Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4036650",
+          "url": "https://www.geonames.org/4036650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2189",
+          "url": "https://www.wikidata.org/wiki/Q2189"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4036650/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2166",
+      "name": "Maule Región",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3880306",
+          "url": "https://www.geonames.org/3880306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-ML"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2166",
+          "url": "https://www.wikidata.org/wiki/Q2166"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3880306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24076693",
+      "name": "Ñuble Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11979367",
+          "url": "https://www.geonames.org/11979367"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-NB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24076693",
+          "url": "https://www.wikidata.org/wiki/Q24076693"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11979367/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2131",
+      "name": "Santiago Metropolitan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3873544",
+          "url": "https://www.geonames.org/3873544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-RM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2131",
+          "url": "https://www.wikidata.org/wiki/Q2131"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3873544/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2114",
+      "name": "Tarapacá Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3870116",
+          "url": "https://www.geonames.org/3870116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2114",
+          "url": "https://www.wikidata.org/wiki/Q2114"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3870116/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q219458",
+      "name": "Valparaíso Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q298"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3868621",
+          "url": "https://www.geonames.org/3868621"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CL-VS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q219458",
+          "url": "https://www.wikidata.org/wiki/Q219458"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3868621/"
+      }
+    }
+  ]
+}

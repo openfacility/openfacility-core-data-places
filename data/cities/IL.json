@@ -1,0 +1,761 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8199394/",
+      "name": "Ariel",
+      "latitude": 32.1065,
+      "longitude": 35.18449,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8199394",
+          "url": "https://www.geonames.org/8199394"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q169310",
+          "url": "https://www.wikidata.org/wiki/Q169310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q169310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295629/",
+      "name": "Ashdod",
+      "latitude": 31.79213,
+      "longitude": 34.64966,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:295629",
+          "url": "https://www.geonames.org/295629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171639",
+          "url": "https://www.wikidata.org/wiki/Q171639"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q171639"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295620/",
+      "name": "Ashqelon",
+      "latitude": 31.66926,
+      "longitude": 34.57149,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:295620",
+          "url": "https://www.geonames.org/295620"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60956",
+          "url": "https://www.wikidata.org/wiki/Q60956"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q60956"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295530/",
+      "name": "Beersheba",
+      "latitude": 31.25181,
+      "longitude": 34.7913,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:295530",
+          "url": "https://www.geonames.org/295530"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41843",
+          "url": "https://www.wikidata.org/wiki/Q41843"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41843"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295504/",
+      "name": "Ben Zakkay",
+      "latitude": 31.85612,
+      "longitude": 34.72747,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:295504",
+          "url": "https://www.geonames.org/295504"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q587948",
+          "url": "https://www.wikidata.org/wiki/Q587948"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q587948"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295475/",
+      "name": "Bet Dagan",
+      "latitude": 32.00191,
+      "longitude": 34.82977,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:295475",
+          "url": "https://www.geonames.org/295475"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2905719",
+          "url": "https://www.wikidata.org/wiki/Q2905719"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2905719"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7117228/",
+      "name": "Caesarea",
+      "latitude": 32.51888,
+      "longitude": 34.90459,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q185845"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7117228",
+          "url": "https://www.geonames.org/7117228"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1615560",
+          "url": "https://www.wikidata.org/wiki/Q1615560"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1615560"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295277/",
+      "name": "Eilat",
+      "latitude": 29.55805,
+      "longitude": 34.94821,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:295277",
+          "url": "https://www.geonames.org/295277"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134762",
+          "url": "https://www.wikidata.org/wiki/Q134762"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134762"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294801/",
+      "name": "Haifa",
+      "latitude": 32.81303,
+      "longitude": 34.99928,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q185845"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294801",
+          "url": "https://www.geonames.org/294801"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41621",
+          "url": "https://www.wikidata.org/wiki/Q41621"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41621"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/281184/",
+      "name": "Jerusalem",
+      "latitude": 31.76904,
+      "longitude": 35.21633,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192232"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:281184",
+          "url": "https://www.geonames.org/281184"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1218",
+          "url": "https://www.wikidata.org/wiki/Q1218"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1218"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294577/",
+      "name": "Karmi’el",
+      "latitude": 32.90951,
+      "longitude": 35.29768,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189942"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294577",
+          "url": "https://www.geonames.org/294577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q152418",
+          "url": "https://www.wikidata.org/wiki/Q152418"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q152418"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6929924/",
+      "name": "Midreshet Ben-Gurion",
+      "latitude": 30.85154,
+      "longitude": 34.7834,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6929924",
+          "url": "https://www.geonames.org/6929924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2776759",
+          "url": "https://www.wikidata.org/wiki/Q2776759"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2776759"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294210/",
+      "name": "Migdal HaEmeq",
+      "latitude": 32.67597,
+      "longitude": 35.23986,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189942"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294210",
+          "url": "https://www.geonames.org/294210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168337",
+          "url": "https://www.wikidata.org/wiki/Q168337"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168337"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294886/",
+      "name": "Negev",
+      "latitude": 30.5,
+      "longitude": 34.91667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294886",
+          "url": "https://www.geonames.org/294886"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q162843",
+          "url": "https://www.wikidata.org/wiki/Q162843"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q162843"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294074/",
+      "name": "Ness Ziona",
+      "latitude": 31.92933,
+      "longitude": 34.79868,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294074",
+          "url": "https://www.geonames.org/294074"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168162",
+          "url": "https://www.wikidata.org/wiki/Q168162"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168162"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294071/",
+      "name": "Netanya",
+      "latitude": 32.33294,
+      "longitude": 34.85917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294071",
+          "url": "https://www.geonames.org/294071"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192225",
+          "url": "https://www.wikidata.org/wiki/Q192225"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q192225"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293825/",
+      "name": "Qiryat Shmona",
+      "latitude": 33.21204,
+      "longitude": 35.57044,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189942"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293825",
+          "url": "https://www.geonames.org/293825"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q327413",
+          "url": "https://www.wikidata.org/wiki/Q327413"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q327413"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293788/",
+      "name": "Ramat Gan",
+      "latitude": 32.08227,
+      "longitude": 34.81065,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192811"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293788",
+          "url": "https://www.geonames.org/293788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192807",
+          "url": "https://www.wikidata.org/wiki/Q192807"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q192807"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293725/",
+      "name": "Rehovot",
+      "latitude": 31.89421,
+      "longitude": 34.81199,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293725",
+          "url": "https://www.geonames.org/293725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207350",
+          "url": "https://www.wikidata.org/wiki/Q207350"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207350"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293703/",
+      "name": "Rishon LeZiyyon",
+      "latitude": 31.97102,
+      "longitude": 34.78939,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293703",
+          "url": "https://www.geonames.org/293703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201051",
+          "url": "https://www.wikidata.org/wiki/Q201051"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q201051"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293100/",
+      "name": "Safed",
+      "latitude": 32.96465,
+      "longitude": 35.496,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189942"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293100",
+          "url": "https://www.geonames.org/293100"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188336",
+          "url": "https://www.wikidata.org/wiki/Q188336"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q188336"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293397/",
+      "name": "Tel Aviv",
+      "latitude": 32.08088,
+      "longitude": 34.78057,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192811"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293397",
+          "url": "https://www.geonames.org/293397"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33935",
+          "url": "https://www.wikidata.org/wiki/Q33935"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33935"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293222/",
+      "name": "Yavné",
+      "latitude": 31.87808,
+      "longitude": 34.73983,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188785"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293222",
+          "url": "https://www.geonames.org/293222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167677",
+          "url": "https://www.wikidata.org/wiki/Q167677"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q167677"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293982/",
+      "name": "‘Omer",
+      "latitude": 31.26489,
+      "longitude": 34.84766,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q801"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293982",
+          "url": "https://www.geonames.org/293982"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3489854/",
+      "name": "Kingston",
+      "latitude": 17.99702,
+      "longitude": -76.79358,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1473680"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q766"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3489854",
+          "url": "https://www.geonames.org/3489854"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34692",
+          "url": "https://www.wikidata.org/wiki/Q34692"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34692"
+      }
+    }
+  ]
+}

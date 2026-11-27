@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1037",
+      "name": "Rwanda",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:49518",
+          "url": "https://www.geonames.org/49518"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "RW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "RWA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "646"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1037",
+          "url": "https://www.wikidata.org/wiki/Q1037"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/49518/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3859",
+      "name": "Kigali",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1037"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6413338",
+          "url": "https://www.geonames.org/6413338"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RW-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3859",
+          "url": "https://www.wikidata.org/wiki/Q3859"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6413338/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q853152",
+      "name": "Eastern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1037"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6413337",
+          "url": "https://www.geonames.org/6413337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RW-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q853152",
+          "url": "https://www.wikidata.org/wiki/Q853152"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6413337/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q845807",
+      "name": "Northern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1037"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6413339",
+          "url": "https://www.geonames.org/6413339"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RW-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q845807",
+          "url": "https://www.wikidata.org/wiki/Q845807"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6413339/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q737354",
+      "name": "Western Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1037"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6413340",
+          "url": "https://www.geonames.org/6413340"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RW-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q737354",
+          "url": "https://www.wikidata.org/wiki/Q737354"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6413340/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q853162",
+      "name": "Southern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1037"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6413341",
+          "url": "https://www.geonames.org/6413341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RW-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q853162",
+          "url": "https://www.wikidata.org/wiki/Q853162"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6413341/"
+      }
+    }
+  ]
+}

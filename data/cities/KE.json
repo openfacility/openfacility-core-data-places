@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/184745/",
+      "name": "Nairobi",
+      "latitude": -1.28333,
+      "longitude": 36.81667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3335223"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q114"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:184745",
+          "url": "https://www.geonames.org/184745"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3870",
+          "url": "https://www.wikidata.org/wiki/Q3870"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3870"
+      }
+    }
+  ]
+}

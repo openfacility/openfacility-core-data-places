@@ -1,0 +1,972 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q924",
+      "name": "Tanzania",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:149590",
+          "url": "https://www.geonames.org/149590"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "834"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q924",
+          "url": "https://www.wikidata.org/wiki/Q924"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/149590/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q329261",
+      "name": "Arusha Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:161322",
+          "url": "https://www.geonames.org/161322"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q329261",
+          "url": "https://www.wikidata.org/wiki/Q329261"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/161322/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q557539",
+      "name": "Dar es Salaam Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:160260",
+          "url": "https://www.geonames.org/160260"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q557539",
+          "url": "https://www.wikidata.org/wiki/Q557539"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/160260/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213268",
+      "name": "Dodoma Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:160192",
+          "url": "https://www.geonames.org/160192"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213268",
+          "url": "https://www.wikidata.org/wiki/Q213268"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/160192/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q309352",
+      "name": "Iringa Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:159067",
+          "url": "https://www.geonames.org/159067"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309352",
+          "url": "https://www.wikidata.org/wiki/Q309352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/159067/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q309190",
+      "name": "Kagera Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148679",
+          "url": "https://www.geonames.org/148679"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309190",
+          "url": "https://www.wikidata.org/wiki/Q309190"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148679/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q498073",
+      "name": "North Pemba Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:150733",
+          "url": "https://www.geonames.org/150733"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498073",
+          "url": "https://www.wikidata.org/wiki/Q498073"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/150733/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q147116",
+      "name": "Unguja North Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148725",
+          "url": "https://www.geonames.org/148725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q147116",
+          "url": "https://www.wikidata.org/wiki/Q147116"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q747943",
+      "name": "Kigoma Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:157732",
+          "url": "https://www.geonames.org/157732"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q747943",
+          "url": "https://www.wikidata.org/wiki/Q747943"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/157732/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328922",
+      "name": "Kilimanjaro Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:157449",
+          "url": "https://www.geonames.org/157449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328922",
+          "url": "https://www.wikidata.org/wiki/Q328922"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/157449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q498067",
+      "name": "South Pemba Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:150732",
+          "url": "https://www.geonames.org/150732"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498067",
+          "url": "https://www.wikidata.org/wiki/Q498067"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/150732/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q643120",
+      "name": "Unguja South Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148728",
+          "url": "https://www.geonames.org/148728"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q643120",
+          "url": "https://www.wikidata.org/wiki/Q643120"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148728/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q309339",
+      "name": "Lindi Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:155946",
+          "url": "https://www.geonames.org/155946"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309339",
+          "url": "https://www.wikidata.org/wiki/Q309339"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/155946/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458406",
+      "name": "Mara Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:154775",
+          "url": "https://www.geonames.org/154775"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458406",
+          "url": "https://www.wikidata.org/wiki/Q458406"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/154775/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458382",
+      "name": "Mbeya Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:154375",
+          "url": "https://www.geonames.org/154375"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458382",
+          "url": "https://www.wikidata.org/wiki/Q458382"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/154375/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180822",
+      "name": "Mjini Magharibi Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148724",
+          "url": "https://www.geonames.org/148724"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180822",
+          "url": "https://www.wikidata.org/wiki/Q180822"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148724/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458388",
+      "name": "Morogoro Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:153214",
+          "url": "https://www.geonames.org/153214"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458388",
+          "url": "https://www.wikidata.org/wiki/Q458388"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/153214/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q499465",
+      "name": "Mtwara Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:877744",
+          "url": "https://www.geonames.org/877744"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q499465",
+          "url": "https://www.wikidata.org/wiki/Q499465"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/877744/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q331153",
+      "name": "Mwanza Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:152219",
+          "url": "https://www.geonames.org/152219"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q331153",
+          "url": "https://www.wikidata.org/wiki/Q331153"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/152219/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458412",
+      "name": "Pwani Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:150602",
+          "url": "https://www.geonames.org/150602"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458412",
+          "url": "https://www.wikidata.org/wiki/Q458412"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/150602/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q153329",
+      "name": "Rukwa Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:150442",
+          "url": "https://www.geonames.org/150442"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q153329",
+          "url": "https://www.wikidata.org/wiki/Q153329"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/150442/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115318",
+      "name": "Ruvuma Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:877416",
+          "url": "https://www.geonames.org/877416"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115318",
+          "url": "https://www.wikidata.org/wiki/Q115318"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/877416/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q153339",
+      "name": "Shinyanga Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:150004",
+          "url": "https://www.geonames.org/150004"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q153339",
+          "url": "https://www.wikidata.org/wiki/Q153339"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/150004/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q153326",
+      "name": "Singida Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:149876",
+          "url": "https://www.geonames.org/149876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q153326",
+          "url": "https://www.wikidata.org/wiki/Q153326"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/149876/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q153335",
+      "name": "Tabora Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:149653",
+          "url": "https://www.geonames.org/149653"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q153335",
+          "url": "https://www.wikidata.org/wiki/Q153335"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/149653/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q389737",
+      "name": "Tanga Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:149595",
+          "url": "https://www.geonames.org/149595"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q389737",
+          "url": "https://www.wikidata.org/wiki/Q389737"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/149595/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q331117",
+      "name": "Manyara Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:435764",
+          "url": "https://www.geonames.org/435764"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q331117",
+          "url": "https://www.wikidata.org/wiki/Q331117"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/435764/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1848521",
+      "name": "Geita Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8469239",
+          "url": "https://www.geonames.org/8469239"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1848521",
+          "url": "https://www.wikidata.org/wiki/Q1848521"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8469239/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2682731",
+      "name": "Katavi Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8469240",
+          "url": "https://www.geonames.org/8469240"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2682731",
+          "url": "https://www.wikidata.org/wiki/Q2682731"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8469240/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2086273",
+      "name": "Njombe Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8469241",
+          "url": "https://www.geonames.org/8469241"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2086273",
+          "url": "https://www.wikidata.org/wiki/Q2086273"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8469241/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2787568",
+      "name": "Simiyu Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8469238",
+          "url": "https://www.geonames.org/8469238"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2787568",
+          "url": "https://www.wikidata.org/wiki/Q2787568"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8469238/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25618976",
+      "name": "Songwe Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q924"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11124984",
+          "url": "https://www.geonames.org/11124984"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TZ-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25618976",
+          "url": "https://www.wikidata.org/wiki/Q25618976"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11124984/"
+      }
+    }
+  ]
+}

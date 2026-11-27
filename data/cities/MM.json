@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1325211/",
+      "name": "Hinthada",
+      "latitude": 17.64944,
+      "longitude": 95.45705,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47047"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q836"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1325211",
+          "url": "https://www.geonames.org/1325211"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1185131",
+          "url": "https://www.wikidata.org/wiki/Q1185131"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1185131"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1302849/",
+      "name": "Hpa-An",
+      "latitude": 16.88953,
+      "longitude": 97.63482,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q495342"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q836"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1302849",
+          "url": "https://www.geonames.org/1302849"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1209404",
+          "url": "https://www.wikidata.org/wiki/Q1209404"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1209404"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1311874/",
+      "name": "Mandalay",
+      "latitude": 21.97473,
+      "longitude": 96.08359,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q119494"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q836"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1311874",
+          "url": "https://www.geonames.org/1311874"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185518",
+          "url": "https://www.wikidata.org/wiki/Q185518"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q185518"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1298824/",
+      "name": "Yangon",
+      "latitude": 16.80528,
+      "longitude": 96.15611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q856781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q836"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1298824",
+          "url": "https://www.geonames.org/1298824"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q37995",
+          "url": "https://www.wikidata.org/wiki/Q37995"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q37995"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2394819/",
+      "name": "Cotonou",
+      "latitude": 6.36536,
+      "longitude": 2.41833,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q29158"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q962"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2394819",
+          "url": "https://www.geonames.org/2394819"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43595",
+          "url": "https://www.wikidata.org/wiki/Q43595"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q43595"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2392601/",
+      "name": "Natitingou",
+      "latitude": 10.30416,
+      "longitude": 1.37962,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q29154"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q962"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2392601",
+          "url": "https://www.geonames.org/2392601"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q994125",
+          "url": "https://www.wikidata.org/wiki/Q994125"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q994125"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2392087/",
+      "name": "Porto-Novo",
+      "latitude": 6.49646,
+      "longitude": 2.60359,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q29169"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q962"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2392087",
+          "url": "https://www.geonames.org/2392087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3799",
+          "url": "https://www.wikidata.org/wiki/Q3799"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3799"
+      }
+    }
+  ]
+}

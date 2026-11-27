@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q117",
+      "name": "Ghana",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2300660",
+          "url": "https://www.geonames.org/2300660"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GHA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "288"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q117",
+          "url": "https://www.wikidata.org/wiki/Q117"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2300660/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q431729",
+      "name": "Greater Accra Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2300569",
+          "url": "https://www.geonames.org/2300569"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-AA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q431729",
+          "url": "https://www.wikidata.org/wiki/Q431729"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2300569/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48804007",
+      "name": "Ahafo Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105072",
+          "url": "https://www.geonames.org/12105072"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-AF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48804007",
+          "url": "https://www.wikidata.org/wiki/Q48804007"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105072/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q398417",
+      "name": "Ashanti Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2304116",
+          "url": "https://www.geonames.org/2304116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-AH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q398417",
+          "url": "https://www.wikidata.org/wiki/Q398417"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2304116/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60764358",
+      "name": "Bono East Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105073",
+          "url": "https://www.geonames.org/12105073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60764358",
+          "url": "https://www.wikidata.org/wiki/Q60764358"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105073/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q64685186",
+      "name": "Bono Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105069",
+          "url": "https://www.geonames.org/12105069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-BO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q64685186",
+          "url": "https://www.wikidata.org/wiki/Q64685186"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105069/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q846323",
+      "name": "Central Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2302353",
+          "url": "https://www.geonames.org/2302353"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-CP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q846323",
+          "url": "https://www.wikidata.org/wiki/Q846323"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2302353/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q405670",
+      "name": "Eastern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2301360",
+          "url": "https://www.geonames.org/2301360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-EP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q405670",
+          "url": "https://www.wikidata.org/wiki/Q405670"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2301360/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60764359",
+      "name": "North East Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105071",
+          "url": "https://www.geonames.org/12105071"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-NE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60764359",
+          "url": "https://www.wikidata.org/wiki/Q60764359"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105071/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502215",
+      "name": "Northern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2297169",
+          "url": "https://www.geonames.org/2297169"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-NP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502215",
+          "url": "https://www.wikidata.org/wiki/Q502215"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2297169/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48804004",
+      "name": "Oti Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105070",
+          "url": "https://www.geonames.org/12105070"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-OT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48804004",
+          "url": "https://www.wikidata.org/wiki/Q48804004"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105070/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60764352",
+      "name": "Savannah Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105074",
+          "url": "https://www.geonames.org/12105074"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-SV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60764352",
+          "url": "https://www.wikidata.org/wiki/Q60764352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105074/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q712832",
+      "name": "Volta Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2294234",
+          "url": "https://www.geonames.org/2294234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-TV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q712832",
+          "url": "https://www.wikidata.org/wiki/Q712832"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2294234/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q712828",
+      "name": "Upper East Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2294291",
+          "url": "https://www.geonames.org/2294291"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-UE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q712828",
+          "url": "https://www.wikidata.org/wiki/Q712828"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2294291/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q715805",
+      "name": "Upper West Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2294286",
+          "url": "https://www.geonames.org/2294286"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-UW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q715805",
+          "url": "https://www.wikidata.org/wiki/Q715805"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2294286/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60764360",
+      "name": "Western North Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12105075",
+          "url": "https://www.geonames.org/12105075"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-WN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60764360",
+          "url": "https://www.wikidata.org/wiki/Q60764360"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12105075/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q870155",
+      "name": "Western Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q117"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2294076",
+          "url": "https://www.geonames.org/2294076"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GH-WP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q870155",
+          "url": "https://www.wikidata.org/wiki/Q870155"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2294076/"
+      }
+    }
+  ]
+}

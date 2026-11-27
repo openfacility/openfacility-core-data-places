@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3573796/",
+      "name": "Saint Augustine",
+      "latitude": 10.64196,
+      "longitude": -61.39242,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1899163"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q754"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3573796",
+          "url": "https://www.geonames.org/3573796"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7400994",
+          "url": "https://www.wikidata.org/wiki/Q7400994"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7400994"
+      }
+    }
+  ]
+}

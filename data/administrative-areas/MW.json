@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1020",
+      "name": "Malawi",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:927384",
+          "url": "https://www.geonames.org/927384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MWI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "454"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1020",
+          "url": "https://www.wikidata.org/wiki/Q1020"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/927384/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q860758",
+      "name": "Central Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1020"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:931597",
+          "url": "https://www.geonames.org/931597"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MW-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q860758",
+          "url": "https://www.wikidata.org/wiki/Q860758"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/931597/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q868827",
+      "name": "Northern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1020"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:924591",
+          "url": "https://www.geonames.org/924591"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MW-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q868827",
+          "url": "https://www.wikidata.org/wiki/Q868827"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/924591/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q868784",
+      "name": "Southern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1020"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:923817",
+          "url": "https://www.geonames.org/923817"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MW-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q868784",
+          "url": "https://www.wikidata.org/wiki/Q868784"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/923817/"
+      }
+    }
+  ]
+}

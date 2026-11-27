@@ -1,0 +1,55 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    uses: openfacility/openfacility-core/.github/workflows/openfacility-siblings.yml@master
+    with:
+      needs: openfacility-core-data-organizations
+      run: |
+        python scripts/build_place_catalog.py --check
+        python ../openfacility-core/scripts/validate/validate_schemaorg.py data/administrative-areas data/cities data/catalog
+        python ../openfacility-core/scripts/build/build_nquads.py --source places --input data/administrative-areas data/cities data/catalog --out /tmp/places.nq.gz
+
+  # Publish the source as the file of the release "latest" (a rolling release, replaced at every push to the default
+  # branch): a graph loader loads it with a url source,
+  # https://github.com/${{ github.repository }}/releases/latest/download/places.nq.gz
+  publish:
+    needs: check
+    if: github.event_name == 'push' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ${{ github.event.repository.name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Clone the siblings
+        env:
+          NEEDS: openfacility-core openfacility-core-data-organizations
+          SELF: ${{ github.event.repository.name }}
+        run: |
+          for p in $NEEDS; do
+            if [ "$p" != "$SELF" ] && [ ! -d "$p" ]; then
+              git clone --quiet --depth 1 "https://github.com/${{ github.repository_owner }}/$p" "$p"
+            fi
+          done
+      - run: pip install -q -r openfacility-core/scripts/requirements.txt
+      - name: Build
+        working-directory: ${{ github.event.repository.name }}
+        run: |
+          mkdir -p ../dist
+          python ../openfacility-core/scripts/build/build_nquads.py --source places --input data/administrative-areas data/cities data/catalog --out ../dist/places.nq.gz
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: ${{ github.event.repository.name }}
+        run: |
+          gh release view latest > /dev/null 2>&1 || gh release create latest --title "latest" --notes "Rolling release: the N-Quads of the source places, rebuilt at every push to the default branch."
+          gh release upload latest ../dist/places.nq.gz --clobber

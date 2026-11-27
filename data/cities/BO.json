@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3919968/",
+      "name": "Cochabamba",
+      "latitude": -17.38195,
+      "longitude": -66.15995,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q233917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q750"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3919968",
+          "url": "https://www.geonames.org/3919968"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21803616",
+          "url": "https://www.wikidata.org/wiki/Q21803616"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q21803616"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3911925/",
+      "name": "La Paz",
+      "latitude": -16.5,
+      "longitude": -68.15,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q272784"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q750"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3911925",
+          "url": "https://www.geonames.org/3911925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1491",
+          "url": "https://www.wikidata.org/wiki/Q1491"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1491"
+      }
+    }
+  ]
+}

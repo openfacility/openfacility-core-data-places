@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q408",
+      "name": "Australia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2077456",
+          "url": "https://www.geonames.org/2077456"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "AUS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "036"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q408",
+          "url": "https://www.wikidata.org/wiki/Q408"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2077456/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3258",
+      "name": "Australian Capital Territory",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2177478",
+          "url": "https://www.geonames.org/2177478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-ACT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3258",
+          "url": "https://www.wikidata.org/wiki/Q3258"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2177478/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3224",
+      "name": "New South Wales",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2155400",
+          "url": "https://www.geonames.org/2155400"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-NSW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3224",
+          "url": "https://www.wikidata.org/wiki/Q3224"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2155400/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3235",
+      "name": "Northern Territory",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2064513",
+          "url": "https://www.geonames.org/2064513"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-NT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3235",
+          "url": "https://www.wikidata.org/wiki/Q3235"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2064513/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36074",
+      "name": "Queensland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2152274",
+          "url": "https://www.geonames.org/2152274"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-QLD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36074",
+          "url": "https://www.wikidata.org/wiki/Q36074"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2152274/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q35715",
+      "name": "South Australia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2061327",
+          "url": "https://www.geonames.org/2061327"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35715",
+          "url": "https://www.wikidata.org/wiki/Q35715"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2061327/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q34366",
+      "name": "Tasmania",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2147291",
+          "url": "https://www.geonames.org/2147291"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-TAS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34366",
+          "url": "https://www.wikidata.org/wiki/Q34366"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2147291/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36687",
+      "name": "Victoria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2145234",
+          "url": "https://www.geonames.org/2145234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-VIC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36687",
+          "url": "https://www.wikidata.org/wiki/Q36687"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2145234/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3206",
+      "name": "Western Australia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q408"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2058645",
+          "url": "https://www.geonames.org/2058645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AU-WA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3206",
+          "url": "https://www.wikidata.org/wiki/Q3206"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2058645/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/587084/",
+      "name": "Baku",
+      "latitude": 40.37767,
+      "longitude": 49.89201,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q9248"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q227"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587084",
+          "url": "https://www.geonames.org/587084"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31900267",
+          "url": "https://www.wikidata.org/wiki/Q31900267"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31900267"
+      }
+    }
+  ]
+}

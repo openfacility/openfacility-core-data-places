@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2293538/",
+      "name": "Abidjan",
+      "latitude": 5.35444,
+      "longitude": -4.00167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1515"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1008"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2293538",
+          "url": "https://www.geonames.org/2293538"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1515",
+          "url": "https://www.wikidata.org/wiki/Q1515"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1515"
+      }
+    }
+  ]
+}

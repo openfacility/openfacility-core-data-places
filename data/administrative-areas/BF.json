@@ -1,0 +1,432 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q965",
+      "name": "Burkina Faso",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2361809",
+          "url": "https://www.geonames.org/2361809"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BFA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "854"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q965",
+          "url": "https://www.wikidata.org/wiki/Q965"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2361809/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q527093",
+      "name": "Bankui",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930701",
+          "url": "https://www.geonames.org/6930701"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q527093",
+          "url": "https://www.wikidata.org/wiki/Q527093"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930701/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q850043",
+      "name": "Tannounyan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930703",
+          "url": "https://www.geonames.org/6930703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q850043",
+          "url": "https://www.wikidata.org/wiki/Q850043"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930703/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q515655",
+      "name": "Kadiogo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930704",
+          "url": "https://www.geonames.org/6930704"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q515655",
+          "url": "https://www.wikidata.org/wiki/Q515655"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930704/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q543006",
+      "name": "Nakambé (région)",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930705",
+          "url": "https://www.geonames.org/6930705"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q543006",
+          "url": "https://www.wikidata.org/wiki/Q543006"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930705/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q850064",
+      "name": "Kuilsé",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930706",
+          "url": "https://www.geonames.org/6930706"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q850064",
+          "url": "https://www.wikidata.org/wiki/Q850064"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930706/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q850075",
+      "name": "Nando",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930707",
+          "url": "https://www.geonames.org/6930707"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q850075",
+          "url": "https://www.wikidata.org/wiki/Q850075"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930707/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q853405",
+      "name": "Nazinon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930708",
+          "url": "https://www.geonames.org/6930708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q853405",
+          "url": "https://www.wikidata.org/wiki/Q853405"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930708/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q850088",
+      "name": "Goulmou",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930709",
+          "url": "https://www.geonames.org/6930709"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q850088",
+          "url": "https://www.wikidata.org/wiki/Q850088"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930709/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q845303",
+      "name": "Guiriko",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930710",
+          "url": "https://www.geonames.org/6930710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q845303",
+          "url": "https://www.wikidata.org/wiki/Q845303"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502320",
+      "name": "Yaadga",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930711",
+          "url": "https://www.geonames.org/6930711"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502320",
+          "url": "https://www.wikidata.org/wiki/Q502320"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930711/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q862606",
+      "name": "Oubri",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930712",
+          "url": "https://www.geonames.org/6930712"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q862606",
+          "url": "https://www.wikidata.org/wiki/Q862606"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930712/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q665514",
+      "name": "Liptako",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930713",
+          "url": "https://www.geonames.org/6930713"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q665514",
+          "url": "https://www.wikidata.org/wiki/Q665514"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930713/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q429149",
+      "name": "Djôrô",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q965"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930714",
+          "url": "https://www.geonames.org/6930714"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BF-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q429149",
+          "url": "https://www.wikidata.org/wiki/Q429149"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6930714/"
+      }
+    }
+  ]
+}

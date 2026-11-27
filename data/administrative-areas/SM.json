@@ -1,0 +1,312 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q238",
+      "name": "San Marino",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168068",
+          "url": "https://www.geonames.org/3168068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SMR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "674"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238",
+          "url": "https://www.wikidata.org/wiki/Q238"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3168068/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q206363",
+      "name": "Acquaviva",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345303",
+          "url": "https://www.geonames.org/3345303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206363",
+          "url": "https://www.wikidata.org/wiki/Q206363"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345303/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q206980",
+      "name": "Chiesanuova",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178807",
+          "url": "https://www.geonames.org/3178807"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206980",
+          "url": "https://www.wikidata.org/wiki/Q206980"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3178807/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202202",
+      "name": "Domagnano",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345305",
+          "url": "https://www.geonames.org/3345305"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202202",
+          "url": "https://www.wikidata.org/wiki/Q202202"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345305/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q206356",
+      "name": "Faetano",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345306",
+          "url": "https://www.geonames.org/3345306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206356",
+          "url": "https://www.wikidata.org/wiki/Q206356"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q206968",
+      "name": "Fiorentino",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345307",
+          "url": "https://www.geonames.org/3345307"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206968",
+          "url": "https://www.wikidata.org/wiki/Q206968"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345307/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201368",
+      "name": "Borgo Maggiore",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345304",
+          "url": "https://www.geonames.org/3345304"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201368",
+          "url": "https://www.wikidata.org/wiki/Q201368"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345304/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1848",
+      "name": "San Marino",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345302",
+          "url": "https://www.geonames.org/3345302"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1848",
+          "url": "https://www.wikidata.org/wiki/Q1848"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345302/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q206962",
+      "name": "Montegiardino",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3345308",
+          "url": "https://www.geonames.org/3345308"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206962",
+          "url": "https://www.wikidata.org/wiki/Q206962"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3345308/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185412",
+      "name": "Serravalle",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q238"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166650",
+          "url": "https://www.geonames.org/3166650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SM-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185412",
+          "url": "https://www.wikidata.org/wiki/Q185412"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3166650/"
+      }
+    }
+  ]
+}

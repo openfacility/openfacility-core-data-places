@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2348773/",
+      "name": "Awka",
+      "latitude": 6.21269,
+      "longitude": 7.07199,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q117714"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2348773",
+          "url": "https://www.geonames.org/2348773"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q791766",
+          "url": "https://www.wikidata.org/wiki/Q791766"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q791766"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2347059/",
+      "name": "Birnin Kebbi",
+      "latitude": 12.45389,
+      "longitude": 4.1975,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q748523"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2347059",
+          "url": "https://www.geonames.org/2347059"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865828",
+          "url": "https://www.wikidata.org/wiki/Q865828"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q865828"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2339354/",
+      "name": "Ibadan",
+      "latitude": 7.37756,
+      "longitude": 3.90591,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q503905"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2339354",
+          "url": "https://www.geonames.org/2339354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183298",
+          "url": "https://www.wikidata.org/wiki/Q183298"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q183298"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2332459/",
+      "name": "Lagos",
+      "latitude": 6.45407,
+      "longitude": 3.39467,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q815913"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2332459",
+          "url": "https://www.geonames.org/2332459"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q8673",
+          "url": "https://www.wikidata.org/wiki/Q8673"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q8673"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2328814/",
+      "name": "Mkpat Enin",
+      "latitude": 4.73478,
+      "longitude": 7.74897,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q424388"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2328814",
+          "url": "https://www.geonames.org/2328814"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2322911/",
+      "name": "Sokoto",
+      "latitude": 13.06269,
+      "longitude": 5.24322,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q503941"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2322911",
+          "url": "https://www.geonames.org/2322911"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q336350",
+          "url": "https://www.wikidata.org/wiki/Q336350"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q336350"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2319480/",
+      "name": "Uyo",
+      "latitude": 5.05127,
+      "longitude": 7.9335,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q424388"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1033"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2319480",
+          "url": "https://www.geonames.org/2319480"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1999000",
+          "url": "https://www.wikidata.org/wiki/Q1999000"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1999000"
+      }
+    }
+  ]
+}

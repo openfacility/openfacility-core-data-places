@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1513131/",
+      "name": "Navoiy",
+      "latitude": 40.08444,
+      "longitude": 65.37917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q487570"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q265"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1513131",
+          "url": "https://www.geonames.org/1513131"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q763015",
+          "url": "https://www.wikidata.org/wiki/Q763015"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q763015"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1216265/",
+      "name": "Samarkand",
+      "latitude": 39.65456,
+      "longitude": 66.96445,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q487532"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q265"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1216265",
+          "url": "https://www.geonames.org/1216265"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5753",
+          "url": "https://www.wikidata.org/wiki/Q5753"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5753"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1512569/",
+      "name": "Tashkent",
+      "latitude": 41.26465,
+      "longitude": 69.21627,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q269"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q265"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1512569",
+          "url": "https://www.geonames.org/1512569"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269",
+          "url": "https://www.wikidata.org/wiki/Q269"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q269"
+      }
+    }
+  ]
+}

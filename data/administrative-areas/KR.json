@@ -1,0 +1,552 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q884",
+      "name": "South Korea",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835841",
+          "url": "https://www.geonames.org/1835841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "KR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "KOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "410"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q884",
+          "url": "https://www.wikidata.org/wiki/Q884"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1835841/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q8684",
+      "name": "Seoul",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835847",
+          "url": "https://www.geonames.org/1835847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q8684",
+          "url": "https://www.wikidata.org/wiki/Q8684"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1835847/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16520",
+      "name": "Busan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1838519",
+          "url": "https://www.geonames.org/1838519"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16520",
+          "url": "https://www.wikidata.org/wiki/Q16520"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1838519/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20927",
+      "name": "Daegu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835327",
+          "url": "https://www.geonames.org/1835327"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20927",
+          "url": "https://www.wikidata.org/wiki/Q20927"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1835327/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20934",
+      "name": "Incheon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1843561",
+          "url": "https://www.geonames.org/1843561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20934",
+          "url": "https://www.wikidata.org/wiki/Q20934"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1843561/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41283",
+      "name": "Gwangju",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1841808",
+          "url": "https://www.geonames.org/1841808"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41283",
+          "url": "https://www.wikidata.org/wiki/Q41283"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1841808/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20921",
+      "name": "Daejeon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835224",
+          "url": "https://www.geonames.org/1835224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20921",
+          "url": "https://www.wikidata.org/wiki/Q20921"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1835224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41278",
+      "name": "Ulsan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1833742",
+          "url": "https://www.geonames.org/1833742"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41278",
+          "url": "https://www.wikidata.org/wiki/Q41278"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1833742/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20937",
+      "name": "Gyeonggi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1841610",
+          "url": "https://www.geonames.org/1841610"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20937",
+          "url": "https://www.wikidata.org/wiki/Q20937"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1841610/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41071",
+      "name": "Gangwon Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1843125",
+          "url": "https://www.geonames.org/1843125"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41071",
+          "url": "https://www.wikidata.org/wiki/Q41071"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1843125/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41066",
+      "name": "North Chungcheong",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845106",
+          "url": "https://www.geonames.org/1845106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41066",
+          "url": "https://www.wikidata.org/wiki/Q41066"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1845106/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41070",
+      "name": "South Chungcheong",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845105",
+          "url": "https://www.geonames.org/1845105"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-44"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41070",
+          "url": "https://www.wikidata.org/wiki/Q41070"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1845105/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41157",
+      "name": "North Jeolla",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845789",
+          "url": "https://www.geonames.org/1845789"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41157",
+          "url": "https://www.wikidata.org/wiki/Q41157"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1845789/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41161",
+      "name": "South Jeolla",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845788",
+          "url": "https://www.geonames.org/1845788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41161",
+          "url": "https://www.wikidata.org/wiki/Q41161"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1845788/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41154",
+      "name": "North Gyeongsang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1841597",
+          "url": "https://www.geonames.org/1841597"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-47"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41154",
+          "url": "https://www.wikidata.org/wiki/Q41154"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1841597/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41151",
+      "name": "South Gyeongsang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1902028",
+          "url": "https://www.geonames.org/1902028"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-48"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41151",
+          "url": "https://www.wikidata.org/wiki/Q41151"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1902028/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41164",
+      "name": "Jeju Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1846265",
+          "url": "https://www.geonames.org/1846265"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-49"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41164",
+          "url": "https://www.wikidata.org/wiki/Q41164"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1846265/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20929",
+      "name": "Sejong",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q884"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8394437",
+          "url": "https://www.geonames.org/8394437"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KR-50"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20929",
+          "url": "https://www.wikidata.org/wiki/Q20929"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8394437/"
+      }
+    }
+  ]
+}

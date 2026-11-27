@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/625144/",
+      "name": "Minsk",
+      "latitude": 53.90019,
+      "longitude": 27.56653,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2280"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q184"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:625144",
+          "url": "https://www.geonames.org/625144"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2280",
+          "url": "https://www.wikidata.org/wiki/Q2280"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2280"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/620127/",
+      "name": "Vitebsk",
+      "latitude": 55.1904,
+      "longitude": 30.2049,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q185700"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q184"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:620127",
+          "url": "https://www.geonames.org/620127"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q102217",
+          "url": "https://www.wikidata.org/wiki/Q102217"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q102217"
+      }
+    }
+  ]
+}

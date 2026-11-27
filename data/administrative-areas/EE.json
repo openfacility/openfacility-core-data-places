@@ -1,0 +1,492 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q191",
+      "name": "Estonia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:453733",
+          "url": "https://www.geonames.org/453733"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "EE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "EST"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "233"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191",
+          "url": "https://www.wikidata.org/wiki/Q191"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/453733/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180200",
+      "name": "Harju County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:592170",
+          "url": "https://www.geonames.org/592170"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-37"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180200",
+          "url": "https://www.wikidata.org/wiki/Q180200"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/592170/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1466462",
+      "name": "Hiiu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:592133",
+          "url": "https://www.geonames.org/592133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-39"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1466462",
+          "url": "https://www.wikidata.org/wiki/Q1466462"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/592133/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189963",
+      "name": "Ida-Viru County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:592075",
+          "url": "https://www.geonames.org/592075"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189963",
+          "url": "https://www.wikidata.org/wiki/Q189963"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/592075/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189974",
+      "name": "Jõgeva County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:591901",
+          "url": "https://www.geonames.org/591901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-50"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189974",
+          "url": "https://www.wikidata.org/wiki/Q189974"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/591901/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188068",
+      "name": "Järva County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:591961",
+          "url": "https://www.geonames.org/591961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188068",
+          "url": "https://www.wikidata.org/wiki/Q188068"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/591961/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189968",
+      "name": "Lääne County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:590856",
+          "url": "https://www.geonames.org/590856"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-56"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189968",
+          "url": "https://www.wikidata.org/wiki/Q189968"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/590856/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189952",
+      "name": "Lääne-Viru County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:590854",
+          "url": "https://www.geonames.org/590854"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-60"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189952",
+          "url": "https://www.wikidata.org/wiki/Q189952"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/590854/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191813",
+      "name": "Põlva County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:589373",
+          "url": "https://www.geonames.org/589373"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-64"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191813",
+          "url": "https://www.wikidata.org/wiki/Q191813"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/589373/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185036",
+      "name": "Pärnu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:589576",
+          "url": "https://www.geonames.org/589576"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-68"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185036",
+          "url": "https://www.wikidata.org/wiki/Q185036"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/589576/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192352",
+      "name": "Rapla County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:589115",
+          "url": "https://www.geonames.org/589115"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192352",
+          "url": "https://www.wikidata.org/wiki/Q192352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/589115/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q203272",
+      "name": "Saare County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:588879",
+          "url": "https://www.geonames.org/588879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-74"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203272",
+          "url": "https://www.wikidata.org/wiki/Q203272"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/588879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192370",
+      "name": "Tartu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:588334",
+          "url": "https://www.geonames.org/588334"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-79"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192370",
+          "url": "https://www.wikidata.org/wiki/Q192370"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/588334/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192362",
+      "name": "Valga County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587875",
+          "url": "https://www.geonames.org/587875"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-81"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192362",
+          "url": "https://www.wikidata.org/wiki/Q192362"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587875/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192061",
+      "name": "Viljandi County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587590",
+          "url": "https://www.geonames.org/587590"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-84"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192061",
+          "url": "https://www.wikidata.org/wiki/Q192061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587590/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188076",
+      "name": "Võru County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q191"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587448",
+          "url": "https://www.geonames.org/587448"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "EE-87"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188076",
+          "url": "https://www.wikidata.org/wiki/Q188076"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587448/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q399",
+      "name": "Armenia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:174982",
+          "url": "https://www.geonames.org/174982"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ARM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "051"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q399",
+          "url": "https://www.wikidata.org/wiki/Q399"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/174982/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q17915",
+      "name": "Aragatsotn Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828259",
+          "url": "https://www.geonames.org/828259"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-AG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17915",
+          "url": "https://www.wikidata.org/wiki/Q17915"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828259/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q199880",
+      "name": "Ararat Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409313",
+          "url": "https://www.geonames.org/409313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199880",
+          "url": "https://www.wikidata.org/wiki/Q199880"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409313/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201147",
+      "name": "Armavir Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828260",
+          "url": "https://www.geonames.org/828260"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-AV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201147",
+          "url": "https://www.wikidata.org/wiki/Q201147"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828260/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1953",
+      "name": "Yerevan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:616051",
+          "url": "https://www.geonames.org/616051"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-ER"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1953",
+          "url": "https://www.wikidata.org/wiki/Q1953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/616051/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q199905",
+      "name": "Gegharkunik Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199905",
+          "url": "https://www.wikidata.org/wiki/Q199905"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4511",
+      "name": "Kotayk Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828262",
+          "url": "https://www.geonames.org/828262"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-KT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4511",
+          "url": "https://www.wikidata.org/wiki/Q4511"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828262/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200350",
+      "name": "Lori Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828263",
+          "url": "https://www.geonames.org/828263"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-LO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200350",
+          "url": "https://www.wikidata.org/wiki/Q200350"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828263/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201063",
+      "name": "Shirak Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828264",
+          "url": "https://www.geonames.org/828264"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201063",
+          "url": "https://www.wikidata.org/wiki/Q201063"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828264/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2523428",
+      "name": "Syunik Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409314",
+          "url": "https://www.geonames.org/409314"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-SU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2523428",
+          "url": "https://www.wikidata.org/wiki/Q2523428"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409314/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201140",
+      "name": "Tavush Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828265",
+          "url": "https://www.geonames.org/828265"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-TV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201140",
+          "url": "https://www.wikidata.org/wiki/Q201140"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828265/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200124",
+      "name": "Vayots Dzor Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q399"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409315",
+          "url": "https://www.geonames.org/409315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AM-VD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200124",
+          "url": "https://www.wikidata.org/wiki/Q200124"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409315/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q837",
+      "name": "Nepal",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1282988",
+          "url": "https://www.geonames.org/1282988"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "NP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "NPL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q837",
+          "url": "https://www.wikidata.org/wiki/Q837"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1282988/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25104008",
+      "name": "Koshi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q837"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12095447",
+          "url": "https://www.geonames.org/12095447"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NP-P1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25104008",
+          "url": "https://www.wikidata.org/wiki/Q25104008"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12095447/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25104009",
+      "name": "Madhesh Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q837"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12095448",
+          "url": "https://www.geonames.org/12095448"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NP-P2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25104009",
+          "url": "https://www.wikidata.org/wiki/Q25104009"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12095448/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25104015",
+      "name": "Bagmati Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q837"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12095449",
+          "url": "https://www.geonames.org/12095449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NP-P3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25104015",
+          "url": "https://www.wikidata.org/wiki/Q25104015"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12095449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25104014",
+      "name": "Lumbini Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q837"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12095451",
+          "url": "https://www.geonames.org/12095451"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NP-P5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25104014",
+          "url": "https://www.wikidata.org/wiki/Q25104014"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12095451/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25104017",
+      "name": "Karnali Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q837"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NP-P6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25104017",
+          "url": "https://www.wikidata.org/wiki/Q25104017"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25104019",
+      "name": "Sudurpashchim Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q837"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NP-P7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25104019",
+          "url": "https://www.wikidata.org/wiki/Q25104019"
+        }
+      ]
+    }
+  ]
+}

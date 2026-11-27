@@ -1,0 +1,822 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q419",
+      "name": "Peru",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3932488",
+          "url": "https://www.geonames.org/3932488"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "PER"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "604"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q419",
+          "url": "https://www.wikidata.org/wiki/Q419"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3932488/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201162",
+      "name": "Amazonas Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3699699",
+          "url": "https://www.geonames.org/3699699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-AMA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201162",
+          "url": "https://www.wikidata.org/wiki/Q201162"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3699699/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205089",
+      "name": "Áncash Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3699674",
+          "url": "https://www.geonames.org/3699674"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-ANC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205089",
+          "url": "https://www.wikidata.org/wiki/Q205089"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3699674/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q208185",
+      "name": "Apurímac Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3947421",
+          "url": "https://www.geonames.org/3947421"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-APU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208185",
+          "url": "https://www.wikidata.org/wiki/Q208185"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3947421/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205068",
+      "name": "Arequipa Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3947319",
+          "url": "https://www.geonames.org/3947319"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-ARE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205068",
+          "url": "https://www.wikidata.org/wiki/Q205068"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3947319/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205112",
+      "name": "Ayacucho Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3947018",
+          "url": "https://www.geonames.org/3947018"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-AYA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205112",
+          "url": "https://www.wikidata.org/wiki/Q205112"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3947018/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205078",
+      "name": "Cajamarca Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3699087",
+          "url": "https://www.geonames.org/3699087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-CAJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205078",
+          "url": "https://www.wikidata.org/wiki/Q205078"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3699087/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2071352",
+      "name": "Callao Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3946080",
+          "url": "https://www.geonames.org/3946080"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-CAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2071352",
+          "url": "https://www.wikidata.org/wiki/Q2071352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3946080/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205057",
+      "name": "Cusco Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3941583",
+          "url": "https://www.geonames.org/3941583"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-CUS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205057",
+          "url": "https://www.wikidata.org/wiki/Q205057"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3941583/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q215221",
+      "name": "Huanuco Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3696416",
+          "url": "https://www.geonames.org/3696416"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-HUC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q215221",
+          "url": "https://www.wikidata.org/wiki/Q215221"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3696416/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q505220",
+      "name": "Huancavelica Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3939467",
+          "url": "https://www.geonames.org/3939467"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-HUV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q505220",
+          "url": "https://www.wikidata.org/wiki/Q505220"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3939467/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q208186",
+      "name": "Ica Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3938526",
+          "url": "https://www.geonames.org/3938526"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-ICA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208186",
+          "url": "https://www.wikidata.org/wiki/Q208186"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3938526/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207973",
+      "name": "Junín Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3937485",
+          "url": "https://www.geonames.org/3937485"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-JUN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207973",
+          "url": "https://www.wikidata.org/wiki/Q207973"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3937485/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205126",
+      "name": "La Libertad Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3695781",
+          "url": "https://www.geonames.org/3695781"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-LAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205126",
+          "url": "https://www.wikidata.org/wiki/Q205126"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3695781/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q210061",
+      "name": "Lambayeque Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3695753",
+          "url": "https://www.geonames.org/3695753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-LAM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210061",
+          "url": "https://www.wikidata.org/wiki/Q210061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3695753/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q211795",
+      "name": "Lima Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3936452",
+          "url": "https://www.geonames.org/3936452"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-LIM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211795",
+          "url": "https://www.wikidata.org/wiki/Q211795"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3936452/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q579240",
+      "name": "Lima",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3936451",
+          "url": "https://www.geonames.org/3936451"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-LMA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q579240",
+          "url": "https://www.wikidata.org/wiki/Q579240"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3936451/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200938",
+      "name": "Loreto Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3695238",
+          "url": "https://www.geonames.org/3695238"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-LOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200938",
+          "url": "https://www.wikidata.org/wiki/Q200938"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3695238/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q210896",
+      "name": "Madre de Dios Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3935619",
+          "url": "https://www.geonames.org/3935619"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-MDD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210896",
+          "url": "https://www.wikidata.org/wiki/Q210896"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3935619/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q208182",
+      "name": "Moquegua Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3934607",
+          "url": "https://www.geonames.org/3934607"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-MOQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208182",
+          "url": "https://www.wikidata.org/wiki/Q208182"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3934607/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q211208",
+      "name": "Pasco Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3932834",
+          "url": "https://www.geonames.org/3932834"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-PAS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211208",
+          "url": "https://www.wikidata.org/wiki/Q211208"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3932834/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q208183",
+      "name": "Piura Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3693525",
+          "url": "https://www.geonames.org/3693525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-PIU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208183",
+          "url": "https://www.wikidata.org/wiki/Q208183"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3693525/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q205104",
+      "name": "Puno Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3931275",
+          "url": "https://www.geonames.org/3931275"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-PUN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205104",
+          "url": "https://www.wikidata.org/wiki/Q205104"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3931275/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q211793",
+      "name": "San Martin Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3692385",
+          "url": "https://www.geonames.org/3692385"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-SAM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211793",
+          "url": "https://www.wikidata.org/wiki/Q211793"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3692385/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207413",
+      "name": "Tacna Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3928127",
+          "url": "https://www.geonames.org/3928127"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-TAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207413",
+          "url": "https://www.wikidata.org/wiki/Q207413"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3928127/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q209597",
+      "name": "Tumbes Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3691146",
+          "url": "https://www.geonames.org/3691146"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-TUM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209597",
+          "url": "https://www.wikidata.org/wiki/Q209597"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3691146/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207424",
+      "name": "Ucayali Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q419"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3691099",
+          "url": "https://www.geonames.org/3691099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PE-UCA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207424",
+          "url": "https://www.wikidata.org/wiki/Q207424"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3691099/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2460596/",
+      "name": "Bamako",
+      "latitude": 12.60915,
+      "longitude": -7.97522,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3703"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q912"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2460596",
+          "url": "https://www.geonames.org/2460596"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49755115",
+          "url": "https://www.wikidata.org/wiki/Q49755115"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49755115"
+      }
+    }
+  ]
+}

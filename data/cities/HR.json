@@ -1,0 +1,188 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6618983/",
+      "name": "Donji grad",
+      "latitude": 45.81313,
+      "longitude": 15.97753,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1435"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q224"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6618983",
+          "url": "https://www.geonames.org/6618983"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26224735",
+          "url": "https://www.wikidata.org/wiki/Q26224735"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26224735"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3193935/",
+      "name": "Osijek",
+      "latitude": 45.55066,
+      "longitude": 18.6942,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q58159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q224"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3193935",
+          "url": "https://www.geonames.org/3193935"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280711",
+          "url": "https://www.wikidata.org/wiki/Q49280711"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280711"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3191648/",
+      "name": "Rijeka",
+      "latitude": 45.32673,
+      "longitude": 14.44241,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q58071"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q224"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3191648",
+          "url": "https://www.geonames.org/3191648"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280750",
+          "url": "https://www.wikidata.org/wiki/Q49280750"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280750"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3190261/",
+      "name": "Split",
+      "latitude": 43.50891,
+      "longitude": 16.43915,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q58253"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q224"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3190261",
+          "url": "https://www.geonames.org/3190261"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3188383/",
+      "name": "Varaždin",
+      "latitude": 46.30444,
+      "longitude": 16.33778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q224"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3188383",
+          "url": "https://www.geonames.org/3188383"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1059359",
+          "url": "https://www.wikidata.org/wiki/Q1059359"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1059359"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3186886/",
+      "name": "Zagreb",
+      "latitude": 45.81444,
+      "longitude": 15.97798,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1435"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q224"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3186886",
+          "url": "https://www.geonames.org/3186886"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1435",
+          "url": "https://www.wikidata.org/wiki/Q1435"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1435"
+      }
+    }
+  ]
+}

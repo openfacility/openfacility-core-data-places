@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/379252/",
+      "name": "Khartoum",
+      "latitude": 15.55177,
+      "longitude": 32.53241,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q310385"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1049"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:379252",
+          "url": "https://www.geonames.org/379252"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1963",
+          "url": "https://www.wikidata.org/wiki/Q1963"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1963"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/379251/",
+      "name": "Khartoum North",
+      "latitude": 15.64925,
+      "longitude": 32.53458,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q310385"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1049"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:379251",
+          "url": "https://www.geonames.org/379251"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310114",
+          "url": "https://www.wikidata.org/wiki/Q310114"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q310114"
+      }
+    }
+  ]
+}

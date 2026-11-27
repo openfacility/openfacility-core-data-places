@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q878",
+      "name": "United Arab Emirates",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:290557",
+          "url": "https://www.geonames.org/290557"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ARE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "784"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878",
+          "url": "https://www.wikidata.org/wiki/Q878"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/290557/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q159477",
+      "name": "Emirate of Ajman",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292933",
+          "url": "https://www.geonames.org/292933"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-AJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q159477",
+          "url": "https://www.wikidata.org/wiki/Q159477"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/292933/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187712",
+      "name": "Emirate of Abu Dhabi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292969",
+          "url": "https://www.geonames.org/292969"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-AZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187712",
+          "url": "https://www.wikidata.org/wiki/Q187712"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/292969/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q613",
+      "name": "Emirate of Dubai",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292224",
+          "url": "https://www.geonames.org/292224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-DU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q613",
+          "url": "https://www.wikidata.org/wiki/Q613"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/292224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4091",
+      "name": "Emirate of Fujairah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292879",
+          "url": "https://www.geonames.org/292879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-FU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4091",
+          "url": "https://www.wikidata.org/wiki/Q4091"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/292879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170024",
+      "name": "Ras Al Khaimah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:291075",
+          "url": "https://www.geonames.org/291075"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-RK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170024",
+          "url": "https://www.wikidata.org/wiki/Q170024"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/291075/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188810",
+      "name": "Emirate of Sharjah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:292673",
+          "url": "https://www.geonames.org/292673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188810",
+          "url": "https://www.wikidata.org/wiki/Q188810"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/292673/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q175021",
+      "name": "Emirate of Umm Al Quwain",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q878"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:290595",
+          "url": "https://www.geonames.org/290595"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AE-UQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175021",
+          "url": "https://www.wikidata.org/wiki/Q175021"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/290595/"
+      }
+    }
+  ]
+}

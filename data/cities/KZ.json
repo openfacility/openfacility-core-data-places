@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1526384/",
+      "name": "Almaty",
+      "latitude": 43.25249,
+      "longitude": 76.9115,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q35493"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q232"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1526384",
+          "url": "https://www.geonames.org/1526384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35493",
+          "url": "https://www.wikidata.org/wiki/Q35493"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35493"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1526273/",
+      "name": "Astana",
+      "latitude": 51.1801,
+      "longitude": 71.44598,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1520"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q232"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1526273",
+          "url": "https://www.geonames.org/1526273"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1520",
+          "url": "https://www.wikidata.org/wiki/Q1520"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1520"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1520885/",
+      "name": "Kurchatov",
+      "latitude": 50.75617,
+      "longitude": 78.54188,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q111279364"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q232"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1520885",
+          "url": "https://www.geonames.org/1520885"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q767177",
+          "url": "https://www.wikidata.org/wiki/Q767177"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q767177"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1517945/",
+      "name": "Turkistan",
+      "latitude": 43.29458,
+      "longitude": 68.25685,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q815330"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q232"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1517945",
+          "url": "https://www.geonames.org/1517945"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q848638",
+          "url": "https://www.wikidata.org/wiki/Q848638"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q848638"
+      }
+    }
+  ]
+}

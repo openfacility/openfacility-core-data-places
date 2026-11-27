@@ -1,0 +1,372 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q347",
+      "name": "Liechtenstein",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042058",
+          "url": "https://www.geonames.org/3042058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LIE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "438"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q347",
+          "url": "https://www.wikidata.org/wiki/Q347"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042058/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49663",
+      "name": "Balzers",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042074",
+          "url": "https://www.geonames.org/3042074"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49663",
+          "url": "https://www.wikidata.org/wiki/Q49663"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042074/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4540",
+      "name": "Eschen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042069",
+          "url": "https://www.geonames.org/3042069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4540",
+          "url": "https://www.wikidata.org/wiki/Q4540"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042069/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49662",
+      "name": "Gamprin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042063",
+          "url": "https://www.geonames.org/3042063"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49662",
+          "url": "https://www.wikidata.org/wiki/Q49662"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042063/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49661",
+      "name": "Mauren",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042056",
+          "url": "https://www.geonames.org/3042056"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49661",
+          "url": "https://www.wikidata.org/wiki/Q49661"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042056/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49660",
+      "name": "Planken",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042050",
+          "url": "https://www.geonames.org/3042050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49660",
+          "url": "https://www.wikidata.org/wiki/Q49660"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042050/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49659",
+      "name": "Ruggell",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042047",
+          "url": "https://www.geonames.org/3042047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49659",
+          "url": "https://www.wikidata.org/wiki/Q49659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49657",
+      "name": "Schaan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042042",
+          "url": "https://www.geonames.org/3042042"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49657",
+          "url": "https://www.wikidata.org/wiki/Q49657"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042042/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49655",
+      "name": "Schellenberg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042038",
+          "url": "https://www.geonames.org/3042038"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49655",
+          "url": "https://www.wikidata.org/wiki/Q49655"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042038/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49654",
+      "name": "Triesen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042036",
+          "url": "https://www.geonames.org/3042036"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49654",
+          "url": "https://www.wikidata.org/wiki/Q49654"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042036/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q49651",
+      "name": "Triesenberg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042034",
+          "url": "https://www.geonames.org/3042034"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49651",
+          "url": "https://www.wikidata.org/wiki/Q49651"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042034/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1844",
+      "name": "Vaduz",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q347"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042031",
+          "url": "https://www.geonames.org/3042031"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LI-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1844",
+          "url": "https://www.wikidata.org/wiki/Q1844"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3042031/"
+      }
+    }
+  ]
+}

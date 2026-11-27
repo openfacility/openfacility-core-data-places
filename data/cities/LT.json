@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/598316/",
+      "name": "Kaunas",
+      "latitude": 54.90156,
+      "longitude": 23.90909,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q853861"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q37"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:598316",
+          "url": "https://www.geonames.org/598316"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4115712",
+          "url": "https://www.wikidata.org/wiki/Q4115712"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4115712"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/593116/",
+      "name": "Vilnius",
+      "latitude": 54.68916,
+      "longitude": 25.2798,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q37"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:593116",
+          "url": "https://www.geonames.org/593116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q216",
+          "url": "https://www.wikidata.org/wiki/Q216"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q216"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/594739/",
+      "name": "Šiauliai",
+      "latitude": 55.93333,
+      "longitude": 23.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q186410"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q37"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:594739",
+          "url": "https://www.geonames.org/594739"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134712",
+          "url": "https://www.wikidata.org/wiki/Q134712"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134712"
+      }
+    }
+  ]
+}

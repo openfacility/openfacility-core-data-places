@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1040652/",
+      "name": "Maputo",
+      "latitude": -25.96553,
+      "longitude": 32.58322,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3889"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1029"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1040652",
+          "url": "https://www.geonames.org/1040652"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3889",
+          "url": "https://www.wikidata.org/wiki/Q3889"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3889"
+      }
+    }
+  ]
+}

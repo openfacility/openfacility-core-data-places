@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2253354/",
+      "name": "Dakar",
+      "latitude": 14.6937,
+      "longitude": -17.44406,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q856268"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1041"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2253354",
+          "url": "https://www.geonames.org/2253354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3718",
+          "url": "https://www.wikidata.org/wiki/Q3718"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3718"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2243940/",
+      "name": "Ziguinchor",
+      "latitude": 12.56801,
+      "longitude": -16.27326,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q822692"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1041"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2243940",
+          "url": "https://www.geonames.org/2243940"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202776",
+          "url": "https://www.wikidata.org/wiki/Q202776"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q202776"
+      }
+    }
+  ]
+}

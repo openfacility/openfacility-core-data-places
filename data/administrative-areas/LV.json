@@ -1,0 +1,1332 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q211",
+      "name": "Latvia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:458258",
+          "url": "https://www.geonames.org/458258"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LVA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "428"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211",
+          "url": "https://www.wikidata.org/wiki/Q211"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/458258/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q865676",
+      "name": "Aizkraukle Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:461613",
+          "url": "https://www.geonames.org/461613"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-002"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865676",
+          "url": "https://www.wikidata.org/wiki/Q865676"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/461613/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3393445",
+      "name": "Alūksne Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:461525",
+          "url": "https://www.geonames.org/461525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-007"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3393445",
+          "url": "https://www.wikidata.org/wiki/Q3393445"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/461525/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3019837",
+      "name": "Ādaži Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628327",
+          "url": "https://www.geonames.org/7628327"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3019837",
+          "url": "https://www.wikidata.org/wiki/Q3019837"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628327/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2018672",
+      "name": "Balvi Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:461160",
+          "url": "https://www.geonames.org/461160"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-015"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2018672",
+          "url": "https://www.wikidata.org/wiki/Q2018672"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/461160/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2365998",
+      "name": "Bauska Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:461112",
+          "url": "https://www.geonames.org/461112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-016"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2365998",
+          "url": "https://www.wikidata.org/wiki/Q2365998"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/461112/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1989164",
+      "name": "Cēsis Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:460569",
+          "url": "https://www.geonames.org/460569"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-022"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1989164",
+          "url": "https://www.wikidata.org/wiki/Q1989164"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/460569/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q519580",
+      "name": "Dobele Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:460311",
+          "url": "https://www.geonames.org/460311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-026"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q519580",
+          "url": "https://www.wikidata.org/wiki/Q519580"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/460311/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q209187",
+      "name": "Gulbene Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:459664",
+          "url": "https://www.geonames.org/459664"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-033"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209187",
+          "url": "https://www.wikidata.org/wiki/Q209187"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/459664/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1579113",
+      "name": "Jelgava Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:459278",
+          "url": "https://www.geonames.org/459278"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1579113",
+          "url": "https://www.wikidata.org/wiki/Q1579113"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/459278/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1579101",
+      "name": "Jēkabpils Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:459282",
+          "url": "https://www.geonames.org/459282"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-042"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1579101",
+          "url": "https://www.wikidata.org/wiki/Q1579101"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/459282/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1831695",
+      "name": "Krāslava Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:458621",
+          "url": "https://www.geonames.org/458621"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1831695",
+          "url": "https://www.wikidata.org/wiki/Q1831695"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/458621/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2337188",
+      "name": "Kuldīga Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:458459",
+          "url": "https://www.geonames.org/458459"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2337188",
+          "url": "https://www.wikidata.org/wiki/Q2337188"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/458459/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2268947",
+      "name": "Ķekava Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628322",
+          "url": "https://www.geonames.org/7628322"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2268947",
+          "url": "https://www.wikidata.org/wiki/Q2268947"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628322/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1579076",
+      "name": "Limbaži Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:457889",
+          "url": "https://www.geonames.org/457889"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-054"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1579076",
+          "url": "https://www.wikidata.org/wiki/Q1579076"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/457889/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2277489",
+      "name": "Līvāni Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628341",
+          "url": "https://www.geonames.org/7628341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-056"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2277489",
+          "url": "https://www.wikidata.org/wiki/Q2277489"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628341/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q932445",
+      "name": "Ludza Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:457773",
+          "url": "https://www.geonames.org/457773"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q932445",
+          "url": "https://www.wikidata.org/wiki/Q932445"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/457773/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2198472",
+      "name": "Madona Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:457712",
+          "url": "https://www.geonames.org/457712"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-059"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2198472",
+          "url": "https://www.wikidata.org/wiki/Q2198472"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/457712/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2232018",
+      "name": "Mārupe Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628319",
+          "url": "https://www.geonames.org/7628319"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-062"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2232018",
+          "url": "https://www.wikidata.org/wiki/Q2232018"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628319/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2321579",
+      "name": "Ogre Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:457061",
+          "url": "https://www.geonames.org/457061"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-067"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2321579",
+          "url": "https://www.wikidata.org/wiki/Q2321579"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/457061/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2451375",
+      "name": "Olaine Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628320",
+          "url": "https://www.geonames.org/7628320"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2451375",
+          "url": "https://www.wikidata.org/wiki/Q2451375"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628320/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2277469",
+      "name": "Preiļi Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:456528",
+          "url": "https://www.geonames.org/456528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2277469",
+          "url": "https://www.wikidata.org/wiki/Q2277469"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/456528/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1518841",
+      "name": "Rēzekne Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:456197",
+          "url": "https://www.geonames.org/456197"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-077"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1518841",
+          "url": "https://www.wikidata.org/wiki/Q1518841"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/456197/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11068461",
+      "name": "Ropaži Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628359",
+          "url": "https://www.geonames.org/7628359"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-080"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11068461",
+          "url": "https://www.wikidata.org/wiki/Q11068461"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628359/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2140753",
+      "name": "Salaspils Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628323",
+          "url": "https://www.geonames.org/7628323"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2140753",
+          "url": "https://www.wikidata.org/wiki/Q2140753"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628323/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2299261",
+      "name": "Saldus Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:455888",
+          "url": "https://www.geonames.org/455888"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-088"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2299261",
+          "url": "https://www.wikidata.org/wiki/Q2299261"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/455888/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q371429",
+      "name": "Saulkrasti Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628366",
+          "url": "https://www.geonames.org/7628366"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-089"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q371429",
+          "url": "https://www.wikidata.org/wiki/Q371429"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628366/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2299251",
+      "name": "Sigulda Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628362",
+          "url": "https://www.geonames.org/7628362"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-091"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2299251",
+          "url": "https://www.wikidata.org/wiki/Q2299251"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628362/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1959984",
+      "name": "Smiltene Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628380",
+          "url": "https://www.geonames.org/7628380"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-094"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1959984",
+          "url": "https://www.wikidata.org/wiki/Q1959984"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628380/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2302964",
+      "name": "Talsi Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:454968",
+          "url": "https://www.geonames.org/454968"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-097"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2302964",
+          "url": "https://www.wikidata.org/wiki/Q2302964"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/454968/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q369007",
+      "name": "Tukums Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:454771",
+          "url": "https://www.geonames.org/454771"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q369007",
+          "url": "https://www.wikidata.org/wiki/Q369007"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/454771/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1945263",
+      "name": "Valka Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:454571",
+          "url": "https://www.geonames.org/454571"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-101"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1945263",
+          "url": "https://www.wikidata.org/wiki/Q1945263"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/454571/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q432596",
+      "name": "Varakļāni Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7628342",
+          "url": "https://www.geonames.org/7628342"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-102"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q432596",
+          "url": "https://www.wikidata.org/wiki/Q432596"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7628342/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1345325",
+      "name": "Ventspils Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:454307",
+          "url": "https://www.geonames.org/454307"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1345325",
+          "url": "https://www.wikidata.org/wiki/Q1345325"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/454307/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q97230083",
+      "name": "Augšdaugava Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12276858",
+          "url": "https://www.geonames.org/12276858"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-111"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97230083",
+          "url": "https://www.wikidata.org/wiki/Q97230083"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12276858/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q97230452",
+      "name": "South Kurzeme Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12276857",
+          "url": "https://www.geonames.org/12276857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97230452",
+          "url": "https://www.wikidata.org/wiki/Q97230452"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12276857/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q97233086",
+      "name": "Valmiera Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:454564",
+          "url": "https://www.geonames.org/454564"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-113"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97233086",
+          "url": "https://www.wikidata.org/wiki/Q97233086"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/454564/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80021",
+      "name": "Daugavpils",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:460414",
+          "url": "https://www.geonames.org/460414"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-DGV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80021",
+          "url": "https://www.wikidata.org/wiki/Q80021"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/460414/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179830",
+      "name": "Jelgava",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:459281",
+          "url": "https://www.geonames.org/459281"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-JEL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179830",
+          "url": "https://www.wikidata.org/wiki/Q179830"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/459281/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q178382",
+      "name": "Jūrmala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:459202",
+          "url": "https://www.geonames.org/459202"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-JUR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178382",
+          "url": "https://www.wikidata.org/wiki/Q178382"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/459202/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167668",
+      "name": "Liepāja",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:457955",
+          "url": "https://www.geonames.org/457955"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-LPX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167668",
+          "url": "https://www.wikidata.org/wiki/Q167668"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/457955/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180379",
+      "name": "Rēzekne",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:456203",
+          "url": "https://www.geonames.org/456203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-REZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180379",
+          "url": "https://www.wikidata.org/wiki/Q180379"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/456203/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1773",
+      "name": "Riga",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:456173",
+          "url": "https://www.geonames.org/456173"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-RIX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1773",
+          "url": "https://www.wikidata.org/wiki/Q1773"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/456173/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104036",
+      "name": "Ventspils",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q211"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:454311",
+          "url": "https://www.geonames.org/454311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LV-VEN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104036",
+          "url": "https://www.wikidata.org/wiki/Q104036"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/454311/"
+      }
+    }
+  ]
+}

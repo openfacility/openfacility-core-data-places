@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3567924/",
+      "name": "Balcón de la Lisa",
+      "latitude": 23.05346,
+      "longitude": -82.4476,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12588"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q241"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3567924",
+          "url": "https://www.geonames.org/3567924"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3553478/",
+      "name": "Havana",
+      "latitude": 23.13302,
+      "longitude": -82.38304,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12588"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q241"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3553478",
+          "url": "https://www.geonames.org/3553478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1563",
+          "url": "https://www.wikidata.org/wiki/Q1563"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1563"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3537906/",
+      "name": "Santa Clara",
+      "latitude": 22.40711,
+      "longitude": -79.96581,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q115434"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q241"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3537906",
+          "url": "https://www.geonames.org/3537906"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23789173",
+          "url": "https://www.wikidata.org/wiki/Q23789173"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23789173"
+      }
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q77",
+      "name": "Uruguay",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3439705",
+          "url": "https://www.geonames.org/3439705"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "UY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "URY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "858"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77",
+          "url": "https://www.wikidata.org/wiki/Q77"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3439705/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16603",
+      "name": "Artigas Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3443756",
+          "url": "https://www.geonames.org/3443756"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16603",
+          "url": "https://www.wikidata.org/wiki/Q16603"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3443756/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16577",
+      "name": "Canelones Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3443411",
+          "url": "https://www.geonames.org/3443411"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-CA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16577",
+          "url": "https://www.wikidata.org/wiki/Q16577"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3443411/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16575",
+      "name": "Cerro Largo Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3443173",
+          "url": "https://www.geonames.org/3443173"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-CL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16575",
+          "url": "https://www.wikidata.org/wiki/Q16575"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3443173/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16580",
+      "name": "Colonia Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3443025",
+          "url": "https://www.geonames.org/3443025"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-CO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16580",
+          "url": "https://www.wikidata.org/wiki/Q16580"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3443025/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16591",
+      "name": "Durazno Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3442720",
+          "url": "https://www.geonames.org/3442720"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-DU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16591",
+          "url": "https://www.wikidata.org/wiki/Q16591"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3442720/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16593",
+      "name": "Florida Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3442584",
+          "url": "https://www.geonames.org/3442584"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-FD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16593",
+          "url": "https://www.wikidata.org/wiki/Q16593"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3442584/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16578",
+      "name": "Flores Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3442587",
+          "url": "https://www.geonames.org/3442587"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-FS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16578",
+          "url": "https://www.wikidata.org/wiki/Q16578"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3442587/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q460435",
+      "name": "Lavalleja Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3442007",
+          "url": "https://www.geonames.org/3442007"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-LA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q460435",
+          "url": "https://www.wikidata.org/wiki/Q460435"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3442007/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q331196",
+      "name": "Maldonado Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3441890",
+          "url": "https://www.geonames.org/3441890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q331196",
+          "url": "https://www.wikidata.org/wiki/Q331196"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3441890/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16594",
+      "name": "Montevideo Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3441572",
+          "url": "https://www.geonames.org/3441572"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-MO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16594",
+          "url": "https://www.wikidata.org/wiki/Q16594"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3441572/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16576",
+      "name": "Paysandú Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3441242",
+          "url": "https://www.geonames.org/3441242"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-PA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16576",
+          "url": "https://www.wikidata.org/wiki/Q16576"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3441242/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16596",
+      "name": "Río Negro Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440789",
+          "url": "https://www.geonames.org/3440789"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-RN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16596",
+          "url": "https://www.wikidata.org/wiki/Q16596"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440789/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16582",
+      "name": "Rocha Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440771",
+          "url": "https://www.geonames.org/3440771"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-RO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16582",
+          "url": "https://www.wikidata.org/wiki/Q16582"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440771/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16609",
+      "name": "Rivera Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440780",
+          "url": "https://www.geonames.org/3440780"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-RV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16609",
+          "url": "https://www.wikidata.org/wiki/Q16609"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440780/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16595",
+      "name": "Salto Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440711",
+          "url": "https://www.geonames.org/3440711"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16595",
+          "url": "https://www.wikidata.org/wiki/Q16595"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440711/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16579",
+      "name": "San José Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440645",
+          "url": "https://www.geonames.org/3440645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-SJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16579",
+          "url": "https://www.wikidata.org/wiki/Q16579"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440645/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16584",
+      "name": "Soriano Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440054",
+          "url": "https://www.geonames.org/3440054"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16584",
+          "url": "https://www.wikidata.org/wiki/Q16584"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440054/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16587",
+      "name": "Tacuarembó Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3440033",
+          "url": "https://www.geonames.org/3440033"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16587",
+          "url": "https://www.wikidata.org/wiki/Q16587"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3440033/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16610",
+      "name": "Treinta y Tres Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q77"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3439780",
+          "url": "https://www.geonames.org/3439780"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UY-TT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16610",
+          "url": "https://www.wikidata.org/wiki/Q16610"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3439780/"
+      }
+    }
+  ]
+}

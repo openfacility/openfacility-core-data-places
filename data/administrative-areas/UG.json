@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1036",
+      "name": "Uganda",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:226074",
+          "url": "https://www.geonames.org/226074"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "UG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "UGA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "800"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1036",
+          "url": "https://www.wikidata.org/wiki/Q1036"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/226074/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q429685",
+      "name": "Central Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1036"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:234594",
+          "url": "https://www.geonames.org/234594"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UG-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q429685",
+          "url": "https://www.wikidata.org/wiki/Q429685"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/234594/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2559220",
+      "name": "Eastern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1036"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8260673",
+          "url": "https://www.geonames.org/8260673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UG-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2559220",
+          "url": "https://www.wikidata.org/wiki/Q2559220"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8260673/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2559686",
+      "name": "Northern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1036"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8260674",
+          "url": "https://www.geonames.org/8260674"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UG-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2559686",
+          "url": "https://www.wikidata.org/wiki/Q2559686"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8260674/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2559188",
+      "name": "Western Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1036"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8260675",
+          "url": "https://www.geonames.org/8260675"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UG-W"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2559188",
+          "url": "https://www.wikidata.org/wiki/Q2559188"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8260675/"
+      }
+    }
+  ]
+}

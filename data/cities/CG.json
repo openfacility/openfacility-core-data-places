@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2260535/",
+      "name": "Brazzaville",
+      "latitude": -4.26613,
+      "longitude": 15.28318,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q971"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2260535",
+          "url": "https://www.geonames.org/2260535"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3844",
+          "url": "https://www.wikidata.org/wiki/Q3844"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3844"
+      }
+    }
+  ]
+}

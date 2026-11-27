@@ -1,0 +1,702 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q774",
+      "name": "Guatemala",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595528",
+          "url": "https://www.geonames.org/3595528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GTM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "320"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q774",
+          "url": "https://www.wikidata.org/wiki/Q774"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595528/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q695660",
+      "name": "Guatemala Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595530",
+          "url": "https://www.geonames.org/3595530"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q695660",
+          "url": "https://www.wikidata.org/wiki/Q695660"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595530/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q795591",
+      "name": "El Progreso Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3596416",
+          "url": "https://www.geonames.org/3596416"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q795591",
+          "url": "https://www.wikidata.org/wiki/Q795591"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3596416/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q508804",
+      "name": "Sacatepéquez Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3590686",
+          "url": "https://www.geonames.org/3590686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q508804",
+          "url": "https://www.wikidata.org/wiki/Q508804"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3590686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q765975",
+      "name": "Chimaltenango Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3598571",
+          "url": "https://www.geonames.org/3598571"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q765975",
+          "url": "https://www.wikidata.org/wiki/Q765975"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3598571/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q795587",
+      "name": "Escuintla Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595802",
+          "url": "https://www.geonames.org/3595802"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q795587",
+          "url": "https://www.wikidata.org/wiki/Q795587"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595802/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q885656",
+      "name": "Santa Rosa Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3589172",
+          "url": "https://www.geonames.org/3589172"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q885656",
+          "url": "https://www.wikidata.org/wiki/Q885656"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3589172/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q178136",
+      "name": "Sololá Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3588697",
+          "url": "https://www.geonames.org/3588697"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178136",
+          "url": "https://www.wikidata.org/wiki/Q178136"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3588697/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q885644",
+      "name": "Totonicapán Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3588257",
+          "url": "https://www.geonames.org/3588257"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q885644",
+          "url": "https://www.wikidata.org/wiki/Q885644"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3588257/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q844502",
+      "name": "Quetzaltenango Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3590978",
+          "url": "https://www.geonames.org/3590978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q844502",
+          "url": "https://www.wikidata.org/wiki/Q844502"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3590978/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q883734",
+      "name": "Suchitepéquez Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3588668",
+          "url": "https://www.geonames.org/3588668"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q883734",
+          "url": "https://www.wikidata.org/wiki/Q883734"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3588668/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q888307",
+      "name": "Retalhuleu Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3590857",
+          "url": "https://www.geonames.org/3590857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q888307",
+          "url": "https://www.wikidata.org/wiki/Q888307"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3590857/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q883907",
+      "name": "San Marcos Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3589801",
+          "url": "https://www.geonames.org/3589801"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q883907",
+          "url": "https://www.wikidata.org/wiki/Q883907"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3589801/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q842266",
+      "name": "Huehuetenango Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595415",
+          "url": "https://www.geonames.org/3595415"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q842266",
+          "url": "https://www.wikidata.org/wiki/Q842266"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595415/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q669802",
+      "name": "Quiché Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3590964",
+          "url": "https://www.geonames.org/3590964"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q669802",
+          "url": "https://www.wikidata.org/wiki/Q669802"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3590964/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q504647",
+      "name": "Baja Verapaz Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3599602",
+          "url": "https://www.geonames.org/3599602"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504647",
+          "url": "https://www.wikidata.org/wiki/Q504647"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3599602/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q504637",
+      "name": "Alta Verapaz Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3599773",
+          "url": "https://www.geonames.org/3599773"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504637",
+          "url": "https://www.wikidata.org/wiki/Q504637"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3599773/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466061",
+      "name": "Petén Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3591410",
+          "url": "https://www.geonames.org/3591410"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466061",
+          "url": "https://www.wikidata.org/wiki/Q466061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3591410/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q693658",
+      "name": "Izabal Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595259",
+          "url": "https://www.geonames.org/3595259"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q693658",
+          "url": "https://www.wikidata.org/wiki/Q693658"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595259/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q780784",
+      "name": "Zacapa Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3587586",
+          "url": "https://www.geonames.org/3587586"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q780784",
+          "url": "https://www.wikidata.org/wiki/Q780784"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3587586/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q753037",
+      "name": "Chiquimula Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3598464",
+          "url": "https://www.geonames.org/3598464"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q753037",
+          "url": "https://www.wikidata.org/wiki/Q753037"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3598464/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q795441",
+      "name": "Jalapa Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595236",
+          "url": "https://www.geonames.org/3595236"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q795441",
+          "url": "https://www.wikidata.org/wiki/Q795441"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595236/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q765984",
+      "name": "Jutiapa Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q774"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3595067",
+          "url": "https://www.geonames.org/3595067"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GT-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q765984",
+          "url": "https://www.wikidata.org/wiki/Q765984"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3595067/"
+      }
+    }
+  ]
+}

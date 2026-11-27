@@ -1,0 +1,552 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q664",
+      "name": "New Zealand",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2186224",
+          "url": "https://www.geonames.org/2186224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "NZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "NZL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "554"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q664",
+          "url": "https://www.wikidata.org/wiki/Q664"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2186224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q726917",
+      "name": "Auckland Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2193734",
+          "url": "https://www.geonames.org/2193734"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-AUK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q726917",
+          "url": "https://www.wikidata.org/wiki/Q726917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2193734/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2192924",
+      "name": "Bay of Plenty Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2182560",
+          "url": "https://www.geonames.org/2182560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-BOP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2192924",
+          "url": "https://www.wikidata.org/wiki/Q2192924"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2182560/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q657004",
+      "name": "Canterbury Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2192628",
+          "url": "https://www.geonames.org/2192628"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-CAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q657004",
+          "url": "https://www.wikidata.org/wiki/Q657004"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2192628/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115459",
+      "name": "Chatham Islands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4033013",
+          "url": "https://www.geonames.org/4033013"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-CIT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115459",
+          "url": "https://www.wikidata.org/wiki/Q115459"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4033013/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q140246",
+      "name": "Gisborne District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2190767",
+          "url": "https://www.geonames.org/2190767"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-GIS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q140246",
+          "url": "https://www.wikidata.org/wiki/Q140246"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2190767/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q251825",
+      "name": "Hawke's Bay Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2190146",
+          "url": "https://www.geonames.org/2190146"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-HKB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q251825",
+          "url": "https://www.wikidata.org/wiki/Q251825"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2190146/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q140083",
+      "name": "Marlborough District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2187304",
+          "url": "https://www.geonames.org/2187304"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-MBH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q140083",
+          "url": "https://www.wikidata.org/wiki/Q140083"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2187304/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q139907",
+      "name": "Manawatū-Whanganui Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2179671",
+          "url": "https://www.geonames.org/2179671"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-MWT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139907",
+          "url": "https://www.wikidata.org/wiki/Q139907"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2179671/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1995856",
+      "name": "Nelson Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6612108",
+          "url": "https://www.geonames.org/6612108"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-NSN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1995856",
+          "url": "https://www.wikidata.org/wiki/Q1995856"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6612108/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59596",
+      "name": "Northland Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2185978",
+          "url": "https://www.geonames.org/2185978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-NTL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59596",
+          "url": "https://www.wikidata.org/wiki/Q59596"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2185978/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q692912",
+      "name": "Otago Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6612109",
+          "url": "https://www.geonames.org/6612109"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-OTA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q692912",
+          "url": "https://www.wikidata.org/wiki/Q692912"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6612109/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q864971",
+      "name": "Southland Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2182501",
+          "url": "https://www.geonames.org/2182501"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-STL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q864971",
+          "url": "https://www.wikidata.org/wiki/Q864971"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2182501/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q666142",
+      "name": "Tasman District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2181818",
+          "url": "https://www.geonames.org/2181818"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-TAS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q666142",
+          "url": "https://www.wikidata.org/wiki/Q666142"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2181818/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q140207",
+      "name": "Taranaki Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2181872",
+          "url": "https://www.geonames.org/2181872"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-TKI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q140207",
+          "url": "https://www.wikidata.org/wiki/Q140207"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2181872/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856010",
+      "name": "Wellington Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2179538",
+          "url": "https://www.geonames.org/2179538"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-WGN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856010",
+          "url": "https://www.wikidata.org/wiki/Q856010"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2179538/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q139918",
+      "name": "Waikato Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2180293",
+          "url": "https://www.geonames.org/2180293"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-WKO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139918",
+          "url": "https://www.wikidata.org/wiki/Q139918"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2180293/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q541468",
+      "name": "West Coast Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q664"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6612113",
+          "url": "https://www.geonames.org/6612113"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NZ-WTC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q541468",
+          "url": "https://www.wikidata.org/wiki/Q541468"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6612113/"
+      }
+    }
+  ]
+}

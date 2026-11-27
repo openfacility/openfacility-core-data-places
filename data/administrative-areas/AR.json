@@ -1,0 +1,762 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q414",
+      "name": "Argentina",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3865483",
+          "url": "https://www.geonames.org/3865483"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ARG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q414",
+          "url": "https://www.wikidata.org/wiki/Q414"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3865483/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44803",
+      "name": "Salta Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3838231",
+          "url": "https://www.geonames.org/3838231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44803",
+          "url": "https://www.wikidata.org/wiki/Q44803"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3838231/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44754",
+      "name": "Buenos Aires Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3435907",
+          "url": "https://www.geonames.org/3435907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44754",
+          "url": "https://www.wikidata.org/wiki/Q44754"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3435907/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1486",
+      "name": "Buenos Aires",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3433955",
+          "url": "https://www.geonames.org/3433955"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1486",
+          "url": "https://www.wikidata.org/wiki/Q1486"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3433955/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44818",
+      "name": "San Luis Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3837029",
+          "url": "https://www.geonames.org/3837029"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44818",
+          "url": "https://www.wikidata.org/wiki/Q44818"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3837029/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44762",
+      "name": "Entre Ríos Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3434137",
+          "url": "https://www.geonames.org/3434137"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44762",
+          "url": "https://www.wikidata.org/wiki/Q44762"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3434137/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44796",
+      "name": "La Rioja Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3848949",
+          "url": "https://www.geonames.org/3848949"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44796",
+          "url": "https://www.wikidata.org/wiki/Q44796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3848949/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44827",
+      "name": "Santiago del Estero Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3835868",
+          "url": "https://www.geonames.org/3835868"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44827",
+          "url": "https://www.wikidata.org/wiki/Q44827"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3835868/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44757",
+      "name": "Chaco Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3861887",
+          "url": "https://www.geonames.org/3861887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44757",
+          "url": "https://www.wikidata.org/wiki/Q44757"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3861887/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44805",
+      "name": "San Juan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3837152",
+          "url": "https://www.geonames.org/3837152"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-J"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44805",
+          "url": "https://www.wikidata.org/wiki/Q44805"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3837152/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44756",
+      "name": "Catamarca Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3862286",
+          "url": "https://www.geonames.org/3862286"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44756",
+          "url": "https://www.wikidata.org/wiki/Q44756"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3862286/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44795",
+      "name": "La Pampa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3849574",
+          "url": "https://www.geonames.org/3849574"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44795",
+          "url": "https://www.wikidata.org/wiki/Q44795"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3849574/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44797",
+      "name": "Mendoza Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3844419",
+          "url": "https://www.geonames.org/3844419"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44797",
+          "url": "https://www.wikidata.org/wiki/Q44797"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3844419/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44798",
+      "name": "Misiones Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3430657",
+          "url": "https://www.geonames.org/3430657"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44798",
+          "url": "https://www.wikidata.org/wiki/Q44798"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3430657/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44761",
+      "name": "Formosa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3433896",
+          "url": "https://www.geonames.org/3433896"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44761",
+          "url": "https://www.wikidata.org/wiki/Q44761"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3433896/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44800",
+      "name": "Neuquén Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3843122",
+          "url": "https://www.geonames.org/3843122"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-Q"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44800",
+          "url": "https://www.wikidata.org/wiki/Q44800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3843122/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44802",
+      "name": "Río Negro Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3838830",
+          "url": "https://www.geonames.org/3838830"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-R"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44802",
+          "url": "https://www.wikidata.org/wiki/Q44802"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3838830/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44823",
+      "name": "Santa Fe Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3836276",
+          "url": "https://www.geonames.org/3836276"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44823",
+          "url": "https://www.wikidata.org/wiki/Q44823"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3836276/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44829",
+      "name": "Tucumán Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3833578",
+          "url": "https://www.geonames.org/3833578"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44829",
+          "url": "https://www.wikidata.org/wiki/Q44829"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3833578/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45007",
+      "name": "Chubut Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3861244",
+          "url": "https://www.geonames.org/3861244"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-U"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45007",
+          "url": "https://www.wikidata.org/wiki/Q45007"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3861244/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44832",
+      "name": "Tierra del Fuego, Antarctica and South Atlantic Islands Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3834450",
+          "url": "https://www.geonames.org/3834450"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-V"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44832",
+          "url": "https://www.wikidata.org/wiki/Q44832"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3834450/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44758",
+      "name": "Corrientes Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3435214",
+          "url": "https://www.geonames.org/3435214"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-W"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44758",
+          "url": "https://www.wikidata.org/wiki/Q44758"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3435214/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44759",
+      "name": "Córdoba Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3860255",
+          "url": "https://www.geonames.org/3860255"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-X"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44759",
+          "url": "https://www.wikidata.org/wiki/Q44759"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3860255/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44764",
+      "name": "Jujuy Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3853404",
+          "url": "https://www.geonames.org/3853404"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-Y"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44764",
+          "url": "https://www.wikidata.org/wiki/Q44764"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3853404/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44821",
+      "name": "Santa Cruz Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q414"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3836350",
+          "url": "https://www.geonames.org/3836350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AR-Z"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44821",
+          "url": "https://www.wikidata.org/wiki/Q44821"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3836350/"
+      }
+    }
+  ]
+}

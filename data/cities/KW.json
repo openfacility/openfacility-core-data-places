@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285799/",
+      "name": "Al Jahrā’",
+      "latitude": 29.3375,
+      "longitude": 47.65806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q405701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q817"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285799",
+          "url": "https://www.geonames.org/285799"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1077024",
+          "url": "https://www.wikidata.org/wiki/Q1077024"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1077024"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285764/",
+      "name": "Al ‘Uqaylah",
+      "latitude": 29.17778,
+      "longitude": 48.09472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q817"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285764",
+          "url": "https://www.geonames.org/285764"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285787/",
+      "name": "Kuwait City",
+      "latitude": 29.367,
+      "longitude": 47.97429,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1046645"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q817"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285787",
+          "url": "https://www.geonames.org/285787"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35178",
+          "url": "https://www.wikidata.org/wiki/Q35178"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35178"
+      }
+    }
+  ]
+}

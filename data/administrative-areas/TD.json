@@ -1,0 +1,732 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q657",
+      "name": "Chad",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2434508",
+          "url": "https://www.geonames.org/2434508"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TCD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "148"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q657",
+          "url": "https://www.wikidata.org/wiki/Q657"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2434508/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180414",
+      "name": "Batha Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2435899",
+          "url": "https://www.geonames.org/2435899"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180414",
+          "url": "https://www.wikidata.org/wiki/Q180414"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2435899/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1050621",
+      "name": "Bahr el Gazel",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603255",
+          "url": "https://www.geonames.org/7603255"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-BG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1050621",
+          "url": "https://www.wikidata.org/wiki/Q1050621"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603255/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1139666",
+      "name": "Borkou",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602866",
+          "url": "https://www.geonames.org/7602866"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-BO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1139666",
+          "url": "https://www.wikidata.org/wiki/Q1139666"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602866/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q843975",
+      "name": "Chari-Baguirmi Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2434478",
+          "url": "https://www.geonames.org/2434478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-CB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q843975",
+          "url": "https://www.wikidata.org/wiki/Q843975"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2434478/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16632169",
+      "name": "Ennedi-Est",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8604858",
+          "url": "https://www.geonames.org/8604858"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-EE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16632169",
+          "url": "https://www.wikidata.org/wiki/Q16632169"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8604858/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16632172",
+      "name": "Ennedi-Ouest",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8604857",
+          "url": "https://www.geonames.org/8604857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-EO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16632172",
+          "url": "https://www.wikidata.org/wiki/Q16632172"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8604857/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q175706",
+      "name": "Guéra Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2431555",
+          "url": "https://www.geonames.org/2431555"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175706",
+          "url": "https://www.wikidata.org/wiki/Q175706"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2431555/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1042437",
+      "name": "Hadjer-Lamis",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603251",
+          "url": "https://www.geonames.org/7603251"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-HL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1042437",
+          "url": "https://www.wikidata.org/wiki/Q1042437"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603251/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q849841",
+      "name": "Kanem Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2430873",
+          "url": "https://www.geonames.org/2430873"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q849841",
+          "url": "https://www.wikidata.org/wiki/Q849841"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2430873/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q867869",
+      "name": "Lac Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2429323",
+          "url": "https://www.geonames.org/2429323"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-LC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867869",
+          "url": "https://www.wikidata.org/wiki/Q867869"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2429323/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q305257",
+      "name": "Logone Occidental Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2429060",
+          "url": "https://www.geonames.org/2429060"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-LO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q305257",
+          "url": "https://www.wikidata.org/wiki/Q305257"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2429060/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167514",
+      "name": "Logone Oriental Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2429058",
+          "url": "https://www.geonames.org/2429058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-LR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167514",
+          "url": "https://www.wikidata.org/wiki/Q167514"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2429058/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q597410",
+      "name": "Mandoul Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603252",
+          "url": "https://www.geonames.org/7603252"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q597410",
+          "url": "https://www.wikidata.org/wiki/Q597410"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603252/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q177799",
+      "name": "Moyen-Chari Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2427315",
+          "url": "https://www.geonames.org/2427315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-MC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q177799",
+          "url": "https://www.wikidata.org/wiki/Q177799"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2427315/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q911421",
+      "name": "Mayo-Kebbi Est Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2428132",
+          "url": "https://www.geonames.org/2428132"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-ME"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q911421",
+          "url": "https://www.wikidata.org/wiki/Q911421"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2428132/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q910393",
+      "name": "Mayo-Kebbi Ouest Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603253",
+          "url": "https://www.geonames.org/7603253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-MO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q910393",
+          "url": "https://www.wikidata.org/wiki/Q910393"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603253/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3659",
+      "name": "N'Djamena",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603254",
+          "url": "https://www.geonames.org/7603254"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-ND"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3659",
+          "url": "https://www.wikidata.org/wiki/Q3659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603254/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q841338",
+      "name": "Ouaddaï Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:242246",
+          "url": "https://www.geonames.org/242246"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-OD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q841338",
+          "url": "https://www.wikidata.org/wiki/Q841338"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/242246/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q385584",
+      "name": "Salamat Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:242048",
+          "url": "https://www.geonames.org/242048"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q385584",
+          "url": "https://www.wikidata.org/wiki/Q385584"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/242048/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1149611",
+      "name": "Sila Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603257",
+          "url": "https://www.geonames.org/7603257"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-SI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1149611",
+          "url": "https://www.wikidata.org/wiki/Q1149611"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603257/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q867856",
+      "name": "Tandjilé Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2425287",
+          "url": "https://www.geonames.org/2425287"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867856",
+          "url": "https://www.wikidata.org/wiki/Q867856"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2425287/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q737711",
+      "name": "Tibesti Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7603258",
+          "url": "https://www.geonames.org/7603258"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-TI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q737711",
+          "url": "https://www.wikidata.org/wiki/Q737711"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7603258/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q860813",
+      "name": "Wadi Fira Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q657"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:244877",
+          "url": "https://www.geonames.org/244877"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TD-WF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q860813",
+          "url": "https://www.wikidata.org/wiki/Q860813"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/244877/"
+      }
+    }
+  ]
+}

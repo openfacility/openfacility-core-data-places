@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/232422/",
+      "name": "Kampala",
+      "latitude": 0.31628,
+      "longitude": 32.58219,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q429685"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1036"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:232422",
+          "url": "https://www.geonames.org/232422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3894",
+          "url": "https://www.wikidata.org/wiki/Q3894"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3894"
+      }
+    }
+  ]
+}

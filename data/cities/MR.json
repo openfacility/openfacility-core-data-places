@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2377450/",
+      "name": "Nouakchott",
+      "latitude": 18.08581,
+      "longitude": -15.9785,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1025"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2377450",
+          "url": "https://www.geonames.org/2377450"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3688",
+          "url": "https://www.wikidata.org/wiki/Q3688"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3688"
+      }
+    }
+  ]
+}

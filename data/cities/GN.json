@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2422924/",
+      "name": "Boké",
+      "latitude": 10.93217,
+      "longitude": -14.29055,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q862611"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1006"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2422924",
+          "url": "https://www.geonames.org/2422924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q891240",
+          "url": "https://www.wikidata.org/wiki/Q891240"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q891240"
+      }
+    }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q155",
+      "name": "Brazil",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3469034",
+          "url": "https://www.geonames.org/3469034"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BRA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "076"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q155",
+          "url": "https://www.wikidata.org/wiki/Q155"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3469034/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40780",
+      "name": "Acre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3665474",
+          "url": "https://www.geonames.org/3665474"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-AC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40780",
+          "url": "https://www.wikidata.org/wiki/Q40780"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3665474/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40885",
+      "name": "Alagoas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3408096",
+          "url": "https://www.geonames.org/3408096"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-AL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40885",
+          "url": "https://www.wikidata.org/wiki/Q40885"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3408096/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40040",
+      "name": "Amazonas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3665361",
+          "url": "https://www.geonames.org/3665361"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-AM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40040",
+          "url": "https://www.wikidata.org/wiki/Q40040"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3665361/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40130",
+      "name": "Amapá",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3407762",
+          "url": "https://www.geonames.org/3407762"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-AP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40130",
+          "url": "https://www.wikidata.org/wiki/Q40130"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3407762/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40430",
+      "name": "Bahia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3471168",
+          "url": "https://www.geonames.org/3471168"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40430",
+          "url": "https://www.wikidata.org/wiki/Q40430"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3471168/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40123",
+      "name": "Ceará",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3402362",
+          "url": "https://www.geonames.org/3402362"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-CE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40123",
+          "url": "https://www.wikidata.org/wiki/Q40123"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3402362/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q119158",
+      "name": "Federal District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3463504",
+          "url": "https://www.geonames.org/3463504"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-DF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q119158",
+          "url": "https://www.wikidata.org/wiki/Q119158"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3463504/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43233",
+      "name": "Espírito Santo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3463930",
+          "url": "https://www.geonames.org/3463930"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-ES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43233",
+          "url": "https://www.wikidata.org/wiki/Q43233"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3463930/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41587",
+      "name": "Goiás",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3462372",
+          "url": "https://www.geonames.org/3462372"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-GO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41587",
+          "url": "https://www.wikidata.org/wiki/Q41587"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3462372/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42362",
+      "name": "Maranhão",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3395443",
+          "url": "https://www.geonames.org/3395443"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42362",
+          "url": "https://www.wikidata.org/wiki/Q42362"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3395443/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39109",
+      "name": "Minas Gerais",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3457153",
+          "url": "https://www.geonames.org/3457153"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-MG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39109",
+          "url": "https://www.wikidata.org/wiki/Q39109"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3457153/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43319",
+      "name": "Mato Grosso do Sul",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3457415",
+          "url": "https://www.geonames.org/3457415"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-MS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43319",
+          "url": "https://www.wikidata.org/wiki/Q43319"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3457415/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42824",
+      "name": "Mato Grosso",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3457419",
+          "url": "https://www.geonames.org/3457419"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-MT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42824",
+          "url": "https://www.wikidata.org/wiki/Q42824"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3457419/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39517",
+      "name": "Pará",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3393129",
+          "url": "https://www.geonames.org/3393129"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-PA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39517",
+          "url": "https://www.wikidata.org/wiki/Q39517"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3393129/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q38088",
+      "name": "Paraíba",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3393098",
+          "url": "https://www.geonames.org/3393098"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-PB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38088",
+          "url": "https://www.wikidata.org/wiki/Q38088"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3393098/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40942",
+      "name": "Pernambuco",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3392268",
+          "url": "https://www.geonames.org/3392268"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-PE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40942",
+          "url": "https://www.wikidata.org/wiki/Q40942"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3392268/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42722",
+      "name": "Piauí",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3392213",
+          "url": "https://www.geonames.org/3392213"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-PI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42722",
+          "url": "https://www.wikidata.org/wiki/Q42722"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3392213/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15499",
+      "name": "Paraná",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3455077",
+          "url": "https://www.geonames.org/3455077"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-PR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15499",
+          "url": "https://www.wikidata.org/wiki/Q15499"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3455077/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41428",
+      "name": "Rio de Janeiro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3451189",
+          "url": "https://www.geonames.org/3451189"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-RJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41428",
+          "url": "https://www.wikidata.org/wiki/Q41428"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3451189/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43255",
+      "name": "Rio Grande do Norte",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3390290",
+          "url": "https://www.geonames.org/3390290"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-RN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43255",
+          "url": "https://www.wikidata.org/wiki/Q43255"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3390290/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43235",
+      "name": "Rondônia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3924825",
+          "url": "https://www.geonames.org/3924825"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-RO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43235",
+          "url": "https://www.wikidata.org/wiki/Q43235"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3924825/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42508",
+      "name": "Roraima",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3662560",
+          "url": "https://www.geonames.org/3662560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-RR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42508",
+          "url": "https://www.wikidata.org/wiki/Q42508"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3662560/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40030",
+      "name": "Rio Grande do Sul",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3451133",
+          "url": "https://www.geonames.org/3451133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-RS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40030",
+          "url": "https://www.wikidata.org/wiki/Q40030"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3451133/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41115",
+      "name": "Santa Catarina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3450387",
+          "url": "https://www.geonames.org/3450387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-SC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41115",
+          "url": "https://www.wikidata.org/wiki/Q41115"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3450387/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43783",
+      "name": "Sergipe",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3447799",
+          "url": "https://www.geonames.org/3447799"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-SE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43783",
+          "url": "https://www.wikidata.org/wiki/Q43783"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3447799/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q175",
+      "name": "São Paulo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3448433",
+          "url": "https://www.geonames.org/3448433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-SP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175",
+          "url": "https://www.wikidata.org/wiki/Q175"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3448433/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43695",
+      "name": "Tocantins",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q155"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3474575",
+          "url": "https://www.geonames.org/3474575"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BR-TO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43695",
+          "url": "https://www.wikidata.org/wiki/Q43695"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3474575/"
+      }
+    }
+  ]
+}

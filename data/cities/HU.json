@@ -1,0 +1,453 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/",
+      "name": "Budapest",
+      "latitude": 47.49835,
+      "longitude": 19.04045,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3054643",
+          "url": "https://www.geonames.org/3054643"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1781",
+          "url": "https://www.wikidata.org/wiki/Q1781"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1781"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7284826/",
+      "name": "Budapest VIII. kerület",
+      "latitude": 47.48919,
+      "longitude": 19.07012,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7284826",
+          "url": "https://www.geonames.org/7284826"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q597182",
+          "url": "https://www.wikidata.org/wiki/Q597182"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q597182"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/721592/",
+      "name": "Csongrád",
+      "latitude": 46.71332,
+      "longitude": 20.14241,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193031"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:721592",
+          "url": "https://www.geonames.org/721592"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q649214",
+          "url": "https://www.wikidata.org/wiki/Q649214"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q649214"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/721472/",
+      "name": "Debrecen",
+      "latitude": 47.53167,
+      "longitude": 21.62444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q185368"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:721472",
+          "url": "https://www.geonames.org/721472"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79880",
+          "url": "https://www.wikidata.org/wiki/Q79880"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q79880"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3052639/",
+      "name": "Fertőszentmiklós",
+      "latitude": 47.58996,
+      "longitude": 16.87517,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187753"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3052639",
+          "url": "https://www.geonames.org/3052639"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1000813",
+          "url": "https://www.wikidata.org/wiki/Q1000813"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1000813"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3052342/",
+      "name": "Gellérthegy",
+      "latitude": 47.48333,
+      "longitude": 19.05,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3052342",
+          "url": "https://www.geonames.org/3052342"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q386977",
+          "url": "https://www.wikidata.org/wiki/Q386977"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q386977"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3050616/",
+      "name": "Kaposvár",
+      "latitude": 46.36667,
+      "longitude": 17.8,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190522"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3050616",
+          "url": "https://www.geonames.org/3050616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184998",
+          "url": "https://www.wikidata.org/wiki/Q184998"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q184998"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3048326/",
+      "name": "Martonvásár",
+      "latitude": 47.31601,
+      "longitude": 18.79045,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187693"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3048326",
+          "url": "https://www.geonames.org/3048326"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q933641",
+          "url": "https://www.wikidata.org/wiki/Q933641"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q933641"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/717582/",
+      "name": "Miskolc",
+      "latitude": 48.10327,
+      "longitude": 20.77806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188895"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:717582",
+          "url": "https://www.geonames.org/717582"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q102397",
+          "url": "https://www.wikidata.org/wiki/Q102397"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q102397"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/716935/",
+      "name": "Nyíregyháza",
+      "latitude": 47.95539,
+      "longitude": 21.71671,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190518"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:716935",
+          "url": "https://www.geonames.org/716935"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171223",
+          "url": "https://www.wikidata.org/wiki/Q171223"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q171223"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3046526/",
+      "name": "Pécs",
+      "latitude": 46.07617,
+      "longitude": 18.22814,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q186195"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3046526",
+          "url": "https://www.geonames.org/3046526"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45779",
+          "url": "https://www.wikidata.org/wiki/Q45779"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q45779"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/715429/",
+      "name": "Szeged",
+      "latitude": 46.253,
+      "longitude": 20.14824,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193031"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:715429",
+          "url": "https://www.geonames.org/715429"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q81581",
+          "url": "https://www.wikidata.org/wiki/Q81581"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q81581"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3044310/",
+      "name": "Szombathely",
+      "latitude": 47.23088,
+      "longitude": 16.62155,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187677"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3044310",
+          "url": "https://www.geonames.org/3044310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42007",
+          "url": "https://www.wikidata.org/wiki/Q42007"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42007"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3042929/",
+      "name": "Veszprém",
+      "latitude": 47.09327,
+      "longitude": 17.91149,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188890"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q28"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042929",
+          "url": "https://www.geonames.org/3042929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q146317",
+          "url": "https://www.wikidata.org/wiki/Q146317"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q146317"
+      }
+    }
+  ]
+}

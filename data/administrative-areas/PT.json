@@ -1,0 +1,642 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q45",
+      "name": "Portugal",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2264397",
+          "url": "https://www.geonames.org/2264397"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "PRT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "620"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45",
+          "url": "https://www.wikidata.org/wiki/Q45"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2264397/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q210527",
+      "name": "Aveiro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2742610",
+          "url": "https://www.geonames.org/2742610"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210527",
+          "url": "https://www.wikidata.org/wiki/Q210527"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2742610/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q321455",
+      "name": "Beja",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2270984",
+          "url": "https://www.geonames.org/2270984"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q321455",
+          "url": "https://www.wikidata.org/wiki/Q321455"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2270984/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q326203",
+      "name": "Braga",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2742031",
+          "url": "https://www.geonames.org/2742031"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q326203",
+          "url": "https://www.wikidata.org/wiki/Q326203"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2742031/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q373528",
+      "name": "Bragança",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2742026",
+          "url": "https://www.geonames.org/2742026"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q373528",
+          "url": "https://www.wikidata.org/wiki/Q373528"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2742026/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q273529",
+      "name": "Castelo Branco",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2269513",
+          "url": "https://www.geonames.org/2269513"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q273529",
+          "url": "https://www.wikidata.org/wiki/Q273529"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2269513/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244517",
+      "name": "Coimbra",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2740636",
+          "url": "https://www.geonames.org/2740636"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244517",
+          "url": "https://www.wikidata.org/wiki/Q244517"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2740636/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q274118",
+      "name": "Évora",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2268404",
+          "url": "https://www.geonames.org/2268404"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q274118",
+          "url": "https://www.wikidata.org/wiki/Q274118"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2268404/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244521",
+      "name": "Faro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2268337",
+          "url": "https://www.geonames.org/2268337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244521",
+          "url": "https://www.wikidata.org/wiki/Q244521"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2268337/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q273533",
+      "name": "Guarda",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2738782",
+          "url": "https://www.geonames.org/2738782"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q273533",
+          "url": "https://www.wikidata.org/wiki/Q273533"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2738782/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244512",
+      "name": "Leiria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2267094",
+          "url": "https://www.geonames.org/2267094"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244512",
+          "url": "https://www.wikidata.org/wiki/Q244512"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2267094/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207199",
+      "name": "Lisbon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2267056",
+          "url": "https://www.geonames.org/2267056"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207199",
+          "url": "https://www.wikidata.org/wiki/Q207199"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2267056/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q225189",
+      "name": "Portalegre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2264507",
+          "url": "https://www.geonames.org/2264507"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q225189",
+          "url": "https://www.wikidata.org/wiki/Q225189"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2264507/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q322792",
+      "name": "Porto",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2735941",
+          "url": "https://www.geonames.org/2735941"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q322792",
+          "url": "https://www.wikidata.org/wiki/Q322792"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2735941/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244510",
+      "name": "Santarém",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2263478",
+          "url": "https://www.geonames.org/2263478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244510",
+          "url": "https://www.wikidata.org/wiki/Q244510"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2263478/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q274109",
+      "name": "Setúbal",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2262961",
+          "url": "https://www.geonames.org/2262961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q274109",
+          "url": "https://www.wikidata.org/wiki/Q274109"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2262961/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q326214",
+      "name": "Viana do Castelo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2732772",
+          "url": "https://www.geonames.org/2732772"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q326214",
+          "url": "https://www.wikidata.org/wiki/Q326214"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2732772/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q379372",
+      "name": "Vila Real",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2732437",
+          "url": "https://www.geonames.org/2732437"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q379372",
+          "url": "https://www.wikidata.org/wiki/Q379372"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2732437/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q273525",
+      "name": "Viseu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2732264",
+          "url": "https://www.geonames.org/2732264"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q273525",
+          "url": "https://www.wikidata.org/wiki/Q273525"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2732264/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25263",
+      "name": "Azores",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3411865",
+          "url": "https://www.geonames.org/3411865"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25263",
+          "url": "https://www.wikidata.org/wiki/Q25263"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3411865/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26253",
+      "name": "Madeira",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q45"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593105",
+          "url": "https://www.geonames.org/2593105"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PT-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26253",
+          "url": "https://www.wikidata.org/wiki/Q26253"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593105/"
+      }
+    }
+  ]
+}

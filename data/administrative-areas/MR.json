@@ -1,0 +1,483 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1025",
+      "name": "Mauritania",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2378080",
+          "url": "https://www.geonames.org/2378080"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MRT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1025",
+          "url": "https://www.wikidata.org/wiki/Q1025"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2378080/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12621",
+      "name": "Hodh Ech Chargui",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2379025",
+          "url": "https://www.geonames.org/2379025"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12621",
+          "url": "https://www.wikidata.org/wiki/Q12621"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2379025/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q850435",
+      "name": "Hodh El Gharbi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2379024",
+          "url": "https://www.geonames.org/2379024"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q850435",
+          "url": "https://www.wikidata.org/wiki/Q850435"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2379024/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q738546",
+      "name": "Assaba",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2381344",
+          "url": "https://www.geonames.org/2381344"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q738546",
+          "url": "https://www.wikidata.org/wiki/Q738546"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2381344/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q859831",
+      "name": "Gorgol",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2379384",
+          "url": "https://www.geonames.org/2379384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q859831",
+          "url": "https://www.wikidata.org/wiki/Q859831"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2379384/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12632",
+      "name": "Brakna",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2380635",
+          "url": "https://www.geonames.org/2380635"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12632",
+          "url": "https://www.wikidata.org/wiki/Q12632"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2380635/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q859581",
+      "name": "Trarza",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2375742",
+          "url": "https://www.geonames.org/2375742"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q859581",
+          "url": "https://www.wikidata.org/wiki/Q859581"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2375742/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q366626",
+      "name": "Adrar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2381972",
+          "url": "https://www.geonames.org/2381972"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q366626",
+          "url": "https://www.wikidata.org/wiki/Q366626"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2381972/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q859573",
+      "name": "Dakhlet Nouadhibou",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2380426",
+          "url": "https://www.geonames.org/2380426"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q859573",
+          "url": "https://www.wikidata.org/wiki/Q859573"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2380426/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q843903",
+      "name": "Tagant",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2376551",
+          "url": "https://www.geonames.org/2376551"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q843903",
+          "url": "https://www.wikidata.org/wiki/Q843903"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2376551/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q768119",
+      "name": "Guidimakha",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2379216",
+          "url": "https://www.geonames.org/2379216"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q768119",
+          "url": "https://www.wikidata.org/wiki/Q768119"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2379216/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q859567",
+      "name": "Tiris Zemmour",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2375989",
+          "url": "https://www.geonames.org/2375989"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q859567",
+          "url": "https://www.wikidata.org/wiki/Q859567"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2375989/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q850022",
+      "name": "Inchiri",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2378903",
+          "url": "https://www.geonames.org/2378903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q850022",
+          "url": "https://www.wikidata.org/wiki/Q850022"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2378903/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20669651",
+      "name": "Nouakchott West",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11496391",
+          "url": "https://www.geonames.org/11496391"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20669651",
+          "url": "https://www.wikidata.org/wiki/Q20669651"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11496391/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20669647",
+      "name": "Nouakchott-Nord",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20669647",
+          "url": "https://www.wikidata.org/wiki/Q20669647"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20669653",
+      "name": "Nouakchott South",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1025"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11496393",
+          "url": "https://www.geonames.org/11496393"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MR-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20669653",
+          "url": "https://www.wikidata.org/wiki/Q20669653"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11496393/"
+      }
+    }
+  ]
+}

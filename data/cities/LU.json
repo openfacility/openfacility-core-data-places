@@ -1,0 +1,197 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960800/",
+      "name": "Belvaux",
+      "latitude": 49.51014,
+      "longitude": 5.92414,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188283"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q32"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960800",
+          "url": "https://www.geonames.org/2960800"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2895177",
+          "url": "https://www.wikidata.org/wiki/Q2895177"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2895177"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960680/",
+      "name": "Colmar",
+      "latitude": 49.81028,
+      "longitude": 6.09722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q753917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q32"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960680",
+          "url": "https://www.geonames.org/2960680"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20969306",
+          "url": "https://www.wikidata.org/wiki/Q20969306"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20969306"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960596/",
+      "name": "Esch-sur-Alzette",
+      "latitude": 49.49583,
+      "longitude": 5.98056,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188283"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q32"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960596",
+          "url": "https://www.geonames.org/2960596"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16010",
+          "url": "https://www.wikidata.org/wiki/Q16010"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16010"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960316/",
+      "name": "Luxembourg",
+      "latitude": 49.60982,
+      "longitude": 6.13268,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q691741"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q32"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960316",
+          "url": "https://www.geonames.org/2960316"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1842",
+          "url": "https://www.wikidata.org/wiki/Q1842"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1842"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960299/",
+      "name": "Mamer",
+      "latitude": 49.6275,
+      "longitude": 6.02333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q397678"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q32"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960299",
+          "url": "https://www.geonames.org/2960299"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q921291",
+          "url": "https://www.wikidata.org/wiki/Q921291"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q921291"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960054/",
+      "name": "Strassen",
+      "latitude": 49.62056,
+      "longitude": 6.07333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q691741"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q32"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960054",
+          "url": "https://www.geonames.org/2960054"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q986400",
+          "url": "https://www.wikidata.org/wiki/Q986400"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q986400"
+      }
+    }
+  ]
+}

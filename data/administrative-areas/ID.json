@@ -1,0 +1,207 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q252",
+      "name": "Indonesia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1643084",
+          "url": "https://www.geonames.org/1643084"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "ID"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "IDN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q252",
+          "url": "https://www.wikidata.org/wiki/Q252"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1643084/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q124377739",
+      "name": "Jawa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-JW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q124377739",
+          "url": "https://www.wikidata.org/wiki/Q124377739"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3795",
+      "name": "Kalimantan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3795",
+          "url": "https://www.wikidata.org/wiki/Q3795"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141280973",
+      "name": "Maluku",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1636627",
+          "url": "https://www.geonames.org/1636627"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-ML"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141280973",
+          "url": "https://www.wikidata.org/wiki/Q141280973"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1636627/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141280974",
+      "name": "Nusa Tenggara",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-NU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141280974",
+          "url": "https://www.wikidata.org/wiki/Q141280974"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3845",
+      "name": "Western New Guinea",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1643012",
+          "url": "https://www.geonames.org/1643012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-PP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3845",
+          "url": "https://www.wikidata.org/wiki/Q3845"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1643012/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141280976",
+      "name": "Sulawesi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-SL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141280976",
+          "url": "https://www.wikidata.org/wiki/Q141280976"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141280977",
+      "name": "Sumatera",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q252"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ID-SM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141280977",
+          "url": "https://www.wikidata.org/wiki/Q141280977"
+        }
+      ]
+    }
+  ]
+}

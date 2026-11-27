@@ -1,0 +1,402 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q230",
+      "name": "Georgia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:614540",
+          "url": "https://www.geonames.org/614540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GEO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "268"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230",
+          "url": "https://www.wikidata.org/wiki/Q230"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/614540/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2914461",
+      "name": "Autonomous Republic of Abkhazia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6643410",
+          "url": "https://www.geonames.org/6643410"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2914461",
+          "url": "https://www.wikidata.org/wiki/Q2914461"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6643410/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45693",
+      "name": "Adjara",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:615929",
+          "url": "https://www.geonames.org/615929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-AJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45693",
+          "url": "https://www.wikidata.org/wiki/Q45693"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/615929/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19038",
+      "name": "Guria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865538",
+          "url": "https://www.geonames.org/865538"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-GU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19038",
+          "url": "https://www.wikidata.org/wiki/Q19038"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865538/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200045",
+      "name": "Imereti",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865539",
+          "url": "https://www.geonames.org/865539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-IM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200045",
+          "url": "https://www.wikidata.org/wiki/Q200045"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865539/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q169674",
+      "name": "Kakheti",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865537",
+          "url": "https://www.geonames.org/865537"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q169674",
+          "url": "https://www.wikidata.org/wiki/Q169674"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865537/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200048",
+      "name": "Kvemo Kartli",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865536",
+          "url": "https://www.geonames.org/865536"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-KK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200048",
+          "url": "https://www.wikidata.org/wiki/Q200048"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865536/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q203339",
+      "name": "Mtskheta-Mtianeti",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865541",
+          "url": "https://www.geonames.org/865541"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-MM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203339",
+          "url": "https://www.wikidata.org/wiki/Q203339"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865541/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q38893",
+      "name": "Racha-Lechkhumi and Kvemo Svaneti",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865542",
+          "url": "https://www.geonames.org/865542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-RL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38893",
+          "url": "https://www.wikidata.org/wiki/Q38893"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19039",
+      "name": "Samtskhe–Javakheti",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865544",
+          "url": "https://www.geonames.org/865544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-SJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19039",
+          "url": "https://www.wikidata.org/wiki/Q19039"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865544/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200047",
+      "name": "Shida Kartli",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865540",
+          "url": "https://www.geonames.org/865540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-SK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200047",
+          "url": "https://www.wikidata.org/wiki/Q200047"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865540/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200309",
+      "name": "Samegrelo-Zemo Svaneti",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865543",
+          "url": "https://www.geonames.org/865543"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-SZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200309",
+          "url": "https://www.wikidata.org/wiki/Q200309"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865543/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q994",
+      "name": "Tbilisi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q230"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:611716",
+          "url": "https://www.geonames.org/611716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GE-TB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q994",
+          "url": "https://www.wikidata.org/wiki/Q994"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/611716/"
+      }
+    }
+  ]
+}

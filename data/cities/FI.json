@@ -1,0 +1,714 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660537/",
+      "name": "Box",
+      "latitude": 60.31048,
+      "longitude": 25.40002,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:660537",
+          "url": "https://www.geonames.org/660537"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660158/",
+      "name": "Espoo",
+      "latitude": 60.2052,
+      "longitude": 24.6522,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:660158",
+          "url": "https://www.geonames.org/660158"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211489",
+          "url": "https://www.wikidata.org/wiki/Q211489"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q211489"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660073/",
+      "name": "Eurajoki",
+      "latitude": 61.2,
+      "longitude": 21.73333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5709"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:660073",
+          "url": "https://www.geonames.org/660073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q116998688",
+          "url": "https://www.wikidata.org/wiki/Q116998688"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q116998688"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/659101/",
+      "name": "Hanko",
+      "latitude": 59.83333,
+      "longitude": 22.95,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:659101",
+          "url": "https://www.geonames.org/659101"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q123488883",
+          "url": "https://www.wikidata.org/wiki/Q123488883"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q123488883"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/",
+      "name": "Helsinki",
+      "latitude": 60.16952,
+      "longitude": 24.93545,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:658225",
+          "url": "https://www.geonames.org/658225"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1757",
+          "url": "https://www.wikidata.org/wiki/Q1757"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1757"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/655808/",
+      "name": "Joensuu",
+      "latitude": 62.60118,
+      "longitude": 29.76316,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5703"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:655808",
+          "url": "https://www.geonames.org/655808"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97202915",
+          "url": "https://www.wikidata.org/wiki/Q97202915"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q97202915"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/655692/",
+      "name": "Jokioinen",
+      "latitude": 60.80162,
+      "longitude": 23.48004,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5695"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:655692",
+          "url": "https://www.geonames.org/655692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q61388168",
+          "url": "https://www.wikidata.org/wiki/Q61388168"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q61388168"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/655194/",
+      "name": "Jyväskylä",
+      "latitude": 62.24147,
+      "longitude": 25.72088,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:655194",
+          "url": "https://www.geonames.org/655194"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97202937",
+          "url": "https://www.wikidata.org/wiki/Q97202937"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q97202937"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/654899/",
+      "name": "Kajaani",
+      "latitude": 64.22728,
+      "longitude": 27.72846,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:654899",
+          "url": "https://www.geonames.org/654899"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97202976",
+          "url": "https://www.wikidata.org/wiki/Q97202976"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q97202976"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/653559/",
+      "name": "Kauniainen",
+      "latitude": 60.21209,
+      "longitude": 24.72756,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:653559",
+          "url": "https://www.geonames.org/653559"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/651943/",
+      "name": "Kokkola",
+      "latitude": 63.83847,
+      "longitude": 23.13066,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5696"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:651943",
+          "url": "https://www.geonames.org/651943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97203207",
+          "url": "https://www.wikidata.org/wiki/Q97203207"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q97203207"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/650224/",
+      "name": "Kuopio",
+      "latitude": 62.89238,
+      "longitude": 27.67703,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5706"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:650224",
+          "url": "https://www.geonames.org/650224"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/649223/",
+      "name": "Lammi",
+      "latitude": 61.08333,
+      "longitude": 25.01667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5695"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:649223",
+          "url": "https://www.geonames.org/649223"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q61388170",
+          "url": "https://www.wikidata.org/wiki/Q61388170"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q61388170"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/648900/",
+      "name": "Lappeenranta",
+      "latitude": 61.05871,
+      "longitude": 28.18871,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5691"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:648900",
+          "url": "https://www.geonames.org/648900"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23085466",
+          "url": "https://www.wikidata.org/wiki/Q23085466"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23085466"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/450023/",
+      "name": "Linnanmaa",
+      "latitude": 65.05559,
+      "longitude": 25.46639,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5704"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:450023",
+          "url": "https://www.geonames.org/450023"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3815367",
+          "url": "https://www.wikidata.org/wiki/Q3815367"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3815367"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/643492/",
+      "name": "Oulu",
+      "latitude": 65.01236,
+      "longitude": 25.46816,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5704"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:643492",
+          "url": "https://www.geonames.org/643492"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18661110",
+          "url": "https://www.wikidata.org/wiki/Q18661110"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18661110"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/640999/",
+      "name": "Pori",
+      "latitude": 61.48072,
+      "longitude": 21.78518,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5709"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:640999",
+          "url": "https://www.geonames.org/640999"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17606884",
+          "url": "https://www.wikidata.org/wiki/Q17606884"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q17606884"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660561/",
+      "name": "Porvoo",
+      "latitude": 60.39233,
+      "longitude": 25.66507,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:660561",
+          "url": "https://www.geonames.org/660561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18287302",
+          "url": "https://www.wikidata.org/wiki/Q18287302"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18287302"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/638675/",
+      "name": "Ruskeasuo",
+      "latitude": 60.20093,
+      "longitude": 24.90523,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:638675",
+          "url": "https://www.geonames.org/638675"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3068512",
+          "url": "https://www.wikidata.org/wiki/Q3068512"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3068512"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/634963/",
+      "name": "Tampere",
+      "latitude": 61.49911,
+      "longitude": 23.78712,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:634963",
+          "url": "https://www.geonames.org/634963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11896301",
+          "url": "https://www.wikidata.org/wiki/Q11896301"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11896301"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/633679/",
+      "name": "Turku",
+      "latitude": 60.45148,
+      "longitude": 22.26869,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5712"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:633679",
+          "url": "https://www.geonames.org/633679"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11898800",
+          "url": "https://www.wikidata.org/wiki/Q11898800"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11898800"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/632978/",
+      "name": "Vaasa",
+      "latitude": 63.096,
+      "longitude": 21.61577,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5702"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:632978",
+          "url": "https://www.geonames.org/632978"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q97205754",
+          "url": "https://www.wikidata.org/wiki/Q97205754"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q97205754"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/632453/",
+      "name": "Vantaa",
+      "latitude": 60.29414,
+      "longitude": 25.04099,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5711"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q33"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:632453",
+          "url": "https://www.geonames.org/632453"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127623",
+          "url": "https://www.wikidata.org/wiki/Q127623"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q127623"
+      }
+    }
+  ]
+}

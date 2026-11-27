@@ -1,0 +1,852 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1042",
+      "name": "Seychelles",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241170",
+          "url": "https://www.geonames.org/241170"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SYC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "690"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1042",
+          "url": "https://www.wikidata.org/wiki/Q1042"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241170/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q569458",
+      "name": "Anse-aux-Pins",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241450",
+          "url": "https://www.geonames.org/241450"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q569458",
+          "url": "https://www.wikidata.org/wiki/Q569458"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241450/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q569453",
+      "name": "Anse Boileau",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241449",
+          "url": "https://www.geonames.org/241449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q569453",
+          "url": "https://www.wikidata.org/wiki/Q569453"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q387293",
+      "name": "Anse Etoile",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241447",
+          "url": "https://www.geonames.org/241447"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q387293",
+          "url": "https://www.wikidata.org/wiki/Q387293"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241447/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2667004",
+      "name": "Au Cap",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:448410",
+          "url": "https://www.geonames.org/448410"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2667004",
+          "url": "https://www.wikidata.org/wiki/Q2667004"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/448410/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3241674",
+      "name": "Anse Royale",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241444",
+          "url": "https://www.geonames.org/241444"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3241674",
+          "url": "https://www.wikidata.org/wiki/Q3241674"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241444/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2494551",
+      "name": "Baie Lazare",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241439",
+          "url": "https://www.geonames.org/241439"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2494551",
+          "url": "https://www.wikidata.org/wiki/Q2494551"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241439/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q803716",
+      "name": "Baie Sainte Anne",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241438",
+          "url": "https://www.geonames.org/241438"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q803716",
+          "url": "https://www.wikidata.org/wiki/Q803716"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241438/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q7479348",
+      "name": "Beau Vallon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241428",
+          "url": "https://www.geonames.org/241428"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7479348",
+          "url": "https://www.wikidata.org/wiki/Q7479348"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241428/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q815077",
+      "name": "Bel Air",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241426",
+          "url": "https://www.geonames.org/241426"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q815077",
+          "url": "https://www.wikidata.org/wiki/Q815077"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241426/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3245439",
+      "name": "Bel Ombre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241424",
+          "url": "https://www.geonames.org/241424"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3245439",
+          "url": "https://www.wikidata.org/wiki/Q3245439"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241424/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1928685",
+      "name": "Cascade",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241396",
+          "url": "https://www.geonames.org/241396"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1928685",
+          "url": "https://www.wikidata.org/wiki/Q1928685"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241396/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3241696",
+      "name": "Glacis",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241336",
+          "url": "https://www.geonames.org/241336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3241696",
+          "url": "https://www.wikidata.org/wiki/Q3241696"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241336/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3241690",
+      "name": "Grand'Anse Mahé",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241330",
+          "url": "https://www.geonames.org/241330"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3241690",
+          "url": "https://www.wikidata.org/wiki/Q3241690"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241330/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1231388",
+      "name": "Grand'Anse Praslin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241331",
+          "url": "https://www.geonames.org/241331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1231388",
+          "url": "https://www.wikidata.org/wiki/Q1231388"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241331/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1094917",
+      "name": "La Digue and Inner Islands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241311",
+          "url": "https://www.geonames.org/241311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1094917",
+          "url": "https://www.wikidata.org/wiki/Q1094917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241311/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1819963",
+      "name": "La Rivière Anglaise",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241302",
+          "url": "https://www.geonames.org/241302"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1819963",
+          "url": "https://www.wikidata.org/wiki/Q1819963"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241302/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3241682",
+      "name": "Mont Buxton",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241252",
+          "url": "https://www.geonames.org/241252"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3241682",
+          "url": "https://www.wikidata.org/wiki/Q3241682"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241252/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1945413",
+      "name": "Mont Fleuri",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241251",
+          "url": "https://www.geonames.org/241251"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1945413",
+          "url": "https://www.wikidata.org/wiki/Q1945413"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241251/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2199897",
+      "name": "Plaisance",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241224",
+          "url": "https://www.geonames.org/241224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2199897",
+          "url": "https://www.wikidata.org/wiki/Q2199897"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2877260",
+      "name": "Pointe La Rue",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241221",
+          "url": "https://www.geonames.org/241221"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2877260",
+          "url": "https://www.wikidata.org/wiki/Q2877260"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241221/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1808165",
+      "name": "Port Glaud",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241215",
+          "url": "https://www.geonames.org/241215"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1808165",
+          "url": "https://www.wikidata.org/wiki/Q1808165"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241215/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2278695",
+      "name": "Saint Louis",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241181",
+          "url": "https://www.geonames.org/241181"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2278695",
+          "url": "https://www.wikidata.org/wiki/Q2278695"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241181/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2287379",
+      "name": "Takamaka",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:241151",
+          "url": "https://www.geonames.org/241151"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2287379",
+          "url": "https://www.wikidata.org/wiki/Q2287379"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/241151/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2280357",
+      "name": "Les Mamelles",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:448408",
+          "url": "https://www.geonames.org/448408"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2280357",
+          "url": "https://www.wikidata.org/wiki/Q2280357"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/448408/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2718315",
+      "name": "Roche Caiman",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:448409",
+          "url": "https://www.geonames.org/448409"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2718315",
+          "url": "https://www.wikidata.org/wiki/Q2718315"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/448409/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104032277",
+      "name": "Ile Perseverance I",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12200079",
+          "url": "https://www.geonames.org/12200079"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104032277",
+          "url": "https://www.wikidata.org/wiki/Q104032277"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12200079/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104032556",
+      "name": "Ile Perseverance II",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1042"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12200080",
+          "url": "https://www.geonames.org/12200080"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SC-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104032556",
+          "url": "https://www.wikidata.org/wiki/Q104032556"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12200080/"
+      }
+    }
+  ]
+}

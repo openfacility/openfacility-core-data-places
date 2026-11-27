@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1734797/",
+      "name": "Bangi",
+      "latitude": 2.9,
+      "longitude": 101.78333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1734797",
+          "url": "https://www.geonames.org/1734797"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1755453",
+          "url": "https://www.wikidata.org/wiki/Q1755453"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1755453"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1735106/",
+      "name": "George Town",
+      "latitude": 5.41123,
+      "longitude": 100.33543,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188096"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1735106",
+          "url": "https://www.geonames.org/1735106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q61092",
+          "url": "https://www.wikidata.org/wiki/Q61092"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q61092"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1732752/",
+      "name": "Johor Bahru",
+      "latitude": 1.4655,
+      "longitude": 103.7578,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q183032"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1732752",
+          "url": "https://www.geonames.org/1732752"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q231318",
+          "url": "https://www.wikidata.org/wiki/Q231318"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q231318"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10941913/",
+      "name": "Kajang",
+      "latitude": 2.99424,
+      "longitude": 101.78875,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10941913",
+          "url": "https://www.geonames.org/10941913"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7566098/",
+      "name": "Kampung Perak",
+      "latitude": 3.8682,
+      "longitude": 102.5862,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191346"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7566098",
+          "url": "https://www.geonames.org/7566098"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1736278/",
+      "name": "Kangar",
+      "latitude": 6.4414,
+      "longitude": 100.19862,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q213467"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1736278",
+          "url": "https://www.geonames.org/1736278"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q921155",
+          "url": "https://www.wikidata.org/wiki/Q921155"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q921155"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13118054/",
+      "name": "Kota Samarahan",
+      "latitude": 1.46031,
+      "longitude": 110.48821,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q170462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13118054",
+          "url": "https://www.geonames.org/13118054"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6433814",
+          "url": "https://www.wikidata.org/wiki/Q6433814"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6433814"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1735161/",
+      "name": "Kuala Lumpur",
+      "latitude": 3.1412,
+      "longitude": 101.68653,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1865"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1735161",
+          "url": "https://www.geonames.org/1735161"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1865",
+          "url": "https://www.wikidata.org/wiki/Q1865"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1865"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1734841/",
+      "name": "Kuala Pilah",
+      "latitude": 2.7389,
+      "longitude": 102.2487,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q213893"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1734841",
+          "url": "https://www.geonames.org/1734841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2929940",
+          "url": "https://www.wikidata.org/wiki/Q2929940"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2929940"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1732891/",
+      "name": "Kuala Selangor",
+      "latitude": 3.35,
+      "longitude": 101.25,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1732891",
+          "url": "https://www.geonames.org/1732891"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3267302",
+          "url": "https://www.wikidata.org/wiki/Q3267302"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3267302"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1735634/",
+      "name": "Kuching",
+      "latitude": 1.55,
+      "longitude": 110.33333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q170462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1735634",
+          "url": "https://www.geonames.org/1735634"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220445",
+          "url": "https://www.wikidata.org/wiki/Q220445"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q220445"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1732698/",
+      "name": "Parit Raja",
+      "latitude": 1.8681,
+      "longitude": 103.1124,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q183032"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1732698",
+          "url": "https://www.geonames.org/1732698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4567855",
+          "url": "https://www.wikidata.org/wiki/Q4567855"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4567855"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1735158/",
+      "name": "Petaling Jaya",
+      "latitude": 3.10726,
+      "longitude": 101.60671,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1735158",
+          "url": "https://www.geonames.org/1735158"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q864965",
+          "url": "https://www.wikidata.org/wiki/Q864965"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q864965"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1734798/",
+      "name": "Semenyih",
+      "latitude": 2.9516,
+      "longitude": 101.843,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1734798",
+          "url": "https://www.geonames.org/1734798"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q737705",
+          "url": "https://www.wikidata.org/wiki/Q737705"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q737705"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1734821/",
+      "name": "Sepang",
+      "latitude": 2.6931,
+      "longitude": 101.7498,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1734821",
+          "url": "https://www.geonames.org/1734821"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1744246/",
+      "name": "Seri Kembangan",
+      "latitude": 3.03333,
+      "longitude": 101.71667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1744246",
+          "url": "https://www.geonames.org/1744246"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7454632",
+          "url": "https://www.wikidata.org/wiki/Q7454632"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7454632"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1732903/",
+      "name": "Shah Alam",
+      "latitude": 3.08507,
+      "longitude": 101.53281,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q833"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1732903",
+          "url": "https://www.geonames.org/1732903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q500033",
+          "url": "https://www.wikidata.org/wiki/Q500033"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q500033"
+      }
+    }
+  ]
+}

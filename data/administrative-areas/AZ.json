@@ -1,0 +1,2142 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q227",
+      "name": "Azerbaijan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587116",
+          "url": "https://www.geonames.org/587116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "AZE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "031"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q227",
+          "url": "https://www.wikidata.org/wiki/Q227"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587116/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179538",
+      "name": "Absheron District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587245",
+          "url": "https://www.geonames.org/587245"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-ABS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179538",
+          "url": "https://www.wikidata.org/wiki/Q179538"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587245/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275744",
+      "name": "Aghstafa District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828297",
+          "url": "https://www.geonames.org/828297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-AGA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275744",
+          "url": "https://www.wikidata.org/wiki/Q275744"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828297/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330818",
+      "name": "Aghjabadi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148615",
+          "url": "https://www.geonames.org/148615"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-AGC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330818",
+          "url": "https://www.wikidata.org/wiki/Q330818"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148615/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201647",
+      "name": "Aghdam",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148617",
+          "url": "https://www.geonames.org/148617"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-AGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201647",
+          "url": "https://www.wikidata.org/wiki/Q201647"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148617/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275784",
+      "name": "Aghdash District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587376",
+          "url": "https://www.geonames.org/587376"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-AGS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275784",
+          "url": "https://www.wikidata.org/wiki/Q275784"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587376/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330800",
+      "name": "Agsu District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587342",
+          "url": "https://www.geonames.org/587342"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-AGU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330800",
+          "url": "https://www.wikidata.org/wiki/Q330800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587342/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q269680",
+      "name": "Astara District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148442",
+          "url": "https://www.geonames.org/148442"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-AST"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269680",
+          "url": "https://www.wikidata.org/wiki/Q269680"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148442/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q9248",
+      "name": "Baku",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587081",
+          "url": "https://www.geonames.org/587081"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9248",
+          "url": "https://www.wikidata.org/wiki/Q9248"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587081/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330850",
+      "name": "Balakan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587010",
+          "url": "https://www.geonames.org/587010"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-BAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330850",
+          "url": "https://www.wikidata.org/wiki/Q330850"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587010/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330857",
+      "name": "Barda District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:587056",
+          "url": "https://www.geonames.org/587056"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-BAR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330857",
+          "url": "https://www.wikidata.org/wiki/Q330857"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/587056/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330807",
+      "name": "Beylagan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146879",
+          "url": "https://www.geonames.org/146879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-BEY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330807",
+          "url": "https://www.wikidata.org/wiki/Q330807"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330834",
+      "name": "Bilasuvar District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147310",
+          "url": "https://www.geonames.org/147310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-BIL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330834",
+          "url": "https://www.wikidata.org/wiki/Q330834"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147310/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457491",
+      "name": "Jabrayil District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148140",
+          "url": "https://www.geonames.org/148140"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-CAB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457491",
+          "url": "https://www.wikidata.org/wiki/Q457491"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148140/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q372795",
+      "name": "Jalilabad District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148155",
+          "url": "https://www.geonames.org/148155"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-CAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q372795",
+          "url": "https://www.wikidata.org/wiki/Q372795"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148155/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457494",
+      "name": "Dashkasan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586771",
+          "url": "https://www.geonames.org/586771"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-DAS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457494",
+          "url": "https://www.wikidata.org/wiki/Q457494"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586771/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q331687",
+      "name": "Fuzuli District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148107",
+          "url": "https://www.geonames.org/148107"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-FUZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q331687",
+          "url": "https://www.wikidata.org/wiki/Q331687"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148107/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131290",
+      "name": "Ganja",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828298",
+          "url": "https://www.geonames.org/828298"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131290",
+          "url": "https://www.wikidata.org/wiki/Q131290"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828298/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330749",
+      "name": "Gadabay District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:627535",
+          "url": "https://www.geonames.org/627535"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-GAD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330749",
+          "url": "https://www.wikidata.org/wiki/Q330749"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/627535/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330843",
+      "name": "Goranboy District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586112",
+          "url": "https://www.geonames.org/586112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-GOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330843",
+          "url": "https://www.wikidata.org/wiki/Q330843"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586112/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477163",
+      "name": "Goychay District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586482",
+          "url": "https://www.geonames.org/586482"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-GOY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477163",
+          "url": "https://www.wikidata.org/wiki/Q477163"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586482/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388087",
+      "name": "Goygol District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585967",
+          "url": "https://www.geonames.org/585967"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-GYG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388087",
+          "url": "https://www.wikidata.org/wiki/Q388087"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585967/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q476690",
+      "name": "Hajigabul District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828315",
+          "url": "https://www.geonames.org/828315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-HAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q476690",
+          "url": "https://www.wikidata.org/wiki/Q476690"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828315/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q343908",
+      "name": "Imishli District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147983",
+          "url": "https://www.geonames.org/147983"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-IMI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q343908",
+          "url": "https://www.wikidata.org/wiki/Q343908"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147983/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q344252",
+      "name": "Ismayilli District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586320",
+          "url": "https://www.geonames.org/586320"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-ISM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q344252",
+          "url": "https://www.wikidata.org/wiki/Q344252"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586320/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457513",
+      "name": "Kalbajar District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586047",
+          "url": "https://www.geonames.org/586047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-KAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457513",
+          "url": "https://www.wikidata.org/wiki/Q457513"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q688589",
+      "name": "Kurdamir District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585686",
+          "url": "https://www.geonames.org/585686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-KUR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688589",
+          "url": "https://www.wikidata.org/wiki/Q688589"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q228811",
+      "name": "Lankaran",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409418",
+          "url": "https://www.geonames.org/409418"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-LA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q228811",
+          "url": "https://www.wikidata.org/wiki/Q228811"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409418/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q301832",
+      "name": "Lachin District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147626",
+          "url": "https://www.geonames.org/147626"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-LAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q301832",
+          "url": "https://www.wikidata.org/wiki/Q301832"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147626/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q269986",
+      "name": "Lankaran District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147613",
+          "url": "https://www.geonames.org/147613"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-LAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269986",
+          "url": "https://www.wikidata.org/wiki/Q269986"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147613/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q688626",
+      "name": "Lerik District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147610",
+          "url": "https://www.geonames.org/147610"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-LER"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688626",
+          "url": "https://www.wikidata.org/wiki/Q688626"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147610/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q476695",
+      "name": "Masally District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147551",
+          "url": "https://www.geonames.org/147551"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-MAS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q476695",
+          "url": "https://www.wikidata.org/wiki/Q476695"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147551/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230932",
+      "name": "Mingachevir",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828299",
+          "url": "https://www.geonames.org/828299"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-MI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230932",
+          "url": "https://www.wikidata.org/wiki/Q230932"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828299/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21979624",
+      "name": "Naftalan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828300",
+          "url": "https://www.geonames.org/828300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-NA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21979624",
+          "url": "https://www.wikidata.org/wiki/Q21979624"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828300/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q688633",
+      "name": "Neftchala District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147422",
+          "url": "https://www.geonames.org/147422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-NEF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688633",
+          "url": "https://www.wikidata.org/wiki/Q688633"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147422/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131083",
+      "name": "Nakhchivan Autonomous Republic",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147435",
+          "url": "https://www.geonames.org/147435"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-NX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131083",
+          "url": "https://www.wikidata.org/wiki/Q131083"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147435/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q643989",
+      "name": "Oghuz District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:584742",
+          "url": "https://www.geonames.org/584742"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-OGU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q643989",
+          "url": "https://www.wikidata.org/wiki/Q643989"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/584742/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q593872",
+      "name": "Qabala District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585738",
+          "url": "https://www.geonames.org/585738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QAB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q593872",
+          "url": "https://www.wikidata.org/wiki/Q593872"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585738/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330796",
+      "name": "Qakh District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586290",
+          "url": "https://www.geonames.org/586290"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QAX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330796",
+          "url": "https://www.wikidata.org/wiki/Q330796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586290/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q389381",
+      "name": "Gazakh District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586087",
+          "url": "https://www.geonames.org/586087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QAZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q389381",
+          "url": "https://www.wikidata.org/wiki/Q389381"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586087/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457499",
+      "name": "Guba District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585786",
+          "url": "https://www.geonames.org/585786"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QBA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457499",
+          "url": "https://www.wikidata.org/wiki/Q457499"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585786/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q644048",
+      "name": "Gubadly District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147694",
+          "url": "https://www.geonames.org/147694"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QBI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q644048",
+          "url": "https://www.wikidata.org/wiki/Q644048"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147694/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457508",
+      "name": "Gobustan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828301",
+          "url": "https://www.geonames.org/828301"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QOB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457508",
+          "url": "https://www.wikidata.org/wiki/Q457508"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828301/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q386506",
+      "name": "Qusar District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585749",
+          "url": "https://www.geonames.org/585749"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-QUS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q386506",
+          "url": "https://www.wikidata.org/wiki/Q386506"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585749/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234783",
+      "name": "Shaki",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828303",
+          "url": "https://www.geonames.org/828303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234783",
+          "url": "https://www.wikidata.org/wiki/Q234783"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828303/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q382132",
+      "name": "Sabirabad District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147284",
+          "url": "https://www.geonames.org/147284"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SAB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q382132",
+          "url": "https://www.wikidata.org/wiki/Q382132"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147284/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330864",
+      "name": "Shaki District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585031",
+          "url": "https://www.geonames.org/585031"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SAK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330864",
+          "url": "https://www.wikidata.org/wiki/Q330864"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585031/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457485",
+      "name": "Salyan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147269",
+          "url": "https://www.geonames.org/147269"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457485",
+          "url": "https://www.wikidata.org/wiki/Q457485"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147269/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q601105",
+      "name": "Saatly District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147287",
+          "url": "https://www.geonames.org/147287"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SAT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q601105",
+          "url": "https://www.wikidata.org/wiki/Q601105"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147287/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q387994",
+      "name": "Shabran District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586725",
+          "url": "https://www.geonames.org/586725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SBN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q387994",
+          "url": "https://www.wikidata.org/wiki/Q387994"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q820940",
+      "name": "Siyazan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828304",
+          "url": "https://www.geonames.org/828304"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SIY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q820940",
+          "url": "https://www.wikidata.org/wiki/Q820940"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828304/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q467491",
+      "name": "Shamkir District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585059",
+          "url": "https://www.geonames.org/585059"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SKR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q467491",
+          "url": "https://www.wikidata.org/wiki/Q467491"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585059/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179833",
+      "name": "Sumgait",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828305",
+          "url": "https://www.geonames.org/828305"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179833",
+          "url": "https://www.wikidata.org/wiki/Q179833"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828305/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330839",
+      "name": "Shamakhi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:585030",
+          "url": "https://www.geonames.org/585030"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SMI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330839",
+          "url": "https://www.wikidata.org/wiki/Q330839"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/585030/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q498437",
+      "name": "Samukh District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828302",
+          "url": "https://www.geonames.org/828302"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SMX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498437",
+          "url": "https://www.wikidata.org/wiki/Q498437"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828302/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241116",
+      "name": "Shirvan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409417",
+          "url": "https://www.geonames.org/409417"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241116",
+          "url": "https://www.wikidata.org/wiki/Q241116"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409417/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388960",
+      "name": "Shusha District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:147163",
+          "url": "https://www.geonames.org/147163"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-SUS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388960",
+          "url": "https://www.wikidata.org/wiki/Q388960"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/147163/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477168",
+      "name": "Tartar District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409420",
+          "url": "https://www.geonames.org/409420"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-TAR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477168",
+          "url": "https://www.wikidata.org/wiki/Q477168"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409420/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388980",
+      "name": "Tovuz District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:584861",
+          "url": "https://www.geonames.org/584861"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-TOV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388980",
+          "url": "https://www.wikidata.org/wiki/Q388980"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/584861/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q476703",
+      "name": "Ujar District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:584783",
+          "url": "https://www.geonames.org/584783"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-UCA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q476703",
+          "url": "https://www.wikidata.org/wiki/Q476703"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/584783/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q129352",
+      "name": "Khankendi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409421",
+          "url": "https://www.geonames.org/409421"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-XA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q129352",
+          "url": "https://www.wikidata.org/wiki/Q129352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409421/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q6398826",
+      "name": "Khachmaz District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:586001",
+          "url": "https://www.geonames.org/586001"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-XAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6398826",
+          "url": "https://www.wikidata.org/wiki/Q6398826"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/586001/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330790",
+      "name": "Khojaly District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:148449",
+          "url": "https://www.geonames.org/148449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-XCI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330790",
+          "url": "https://www.wikidata.org/wiki/Q330790"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/148449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q476708",
+      "name": "Khizi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828306",
+          "url": "https://www.geonames.org/828306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-XIZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q476708",
+          "url": "https://www.wikidata.org/wiki/Q476708"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330813",
+      "name": "Khojavend District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:409423",
+          "url": "https://www.geonames.org/409423"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-XVD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330813",
+          "url": "https://www.wikidata.org/wiki/Q330813"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/409423/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q127255",
+      "name": "Yardimli District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146962",
+          "url": "https://www.geonames.org/146962"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-YAR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127255",
+          "url": "https://www.wikidata.org/wiki/Q127255"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146962/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q175459",
+      "name": "Yevlakh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:828307",
+          "url": "https://www.geonames.org/828307"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-YE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175459",
+          "url": "https://www.wikidata.org/wiki/Q175459"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/828307/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458524",
+      "name": "Yevlakh District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:584650",
+          "url": "https://www.geonames.org/584650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-YEV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458524",
+          "url": "https://www.wikidata.org/wiki/Q458524"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/584650/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249252",
+      "name": "Zangilan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146900",
+          "url": "https://www.geonames.org/146900"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-ZAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249252",
+          "url": "https://www.wikidata.org/wiki/Q249252"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146900/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q147553",
+      "name": "Zaqatala District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:584604",
+          "url": "https://www.geonames.org/584604"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-ZAQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q147553",
+          "url": "https://www.wikidata.org/wiki/Q147553"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/584604/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249293",
+      "name": "Zardab District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q227"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:584583",
+          "url": "https://www.geonames.org/584583"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AZ-ZAR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249293",
+          "url": "https://www.wikidata.org/wiki/Q249293"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/584583/"
+      }
+    }
+  ]
+}

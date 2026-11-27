@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/202061/",
+      "name": "Kigali",
+      "latitude": -1.94995,
+      "longitude": 30.05885,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3859"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1037"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:202061",
+          "url": "https://www.geonames.org/202061"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3859",
+          "url": "https://www.wikidata.org/wiki/Q3859"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3859"
+      }
+    }
+  ]
+}

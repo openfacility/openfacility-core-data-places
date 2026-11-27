@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q801",
+      "name": "Israel",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294640",
+          "url": "https://www.geonames.org/294640"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ISR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "376"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q801",
+          "url": "https://www.wikidata.org/wiki/Q801"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/294640/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188781",
+      "name": "Southern District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q801"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294952",
+          "url": "https://www.geonames.org/294952"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IL-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188781",
+          "url": "https://www.wikidata.org/wiki/Q188781"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/294952/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185845",
+      "name": "Haifa District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q801"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294800",
+          "url": "https://www.geonames.org/294800"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IL-HA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185845",
+          "url": "https://www.wikidata.org/wiki/Q185845"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/294800/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192232",
+      "name": "Jerusalem District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q801"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293198",
+          "url": "https://www.geonames.org/293198"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IL-JM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192232",
+          "url": "https://www.wikidata.org/wiki/Q192232"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/293198/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188785",
+      "name": "Central District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q801"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294904",
+          "url": "https://www.geonames.org/294904"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IL-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188785",
+          "url": "https://www.wikidata.org/wiki/Q188785"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/294904/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192811",
+      "name": "Tel Aviv District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q801"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:293396",
+          "url": "https://www.geonames.org/293396"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IL-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192811",
+          "url": "https://www.wikidata.org/wiki/Q192811"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/293396/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189942",
+      "name": "Northern District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q801"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:294824",
+          "url": "https://www.geonames.org/294824"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IL-Z"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189942",
+          "url": "https://www.wikidata.org/wiki/Q189942"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/294824/"
+      }
+    }
+  ]
+}

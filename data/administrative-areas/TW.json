@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q865",
+      "name": "Taiwan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1668284",
+          "url": "https://www.geonames.org/1668284"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TWN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "158"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865",
+          "url": "https://www.wikidata.org/wiki/Q865"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1668284/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q133865",
+      "name": "Changhua County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-CHA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133865",
+          "url": "https://www.wikidata.org/wiki/Q133865"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249995",
+      "name": "Chiayi City",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-CYI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249995",
+          "url": "https://www.wikidata.org/wiki/Q249995"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q166977",
+      "name": "Chiayi County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-CYQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q166977",
+          "url": "https://www.wikidata.org/wiki/Q166977"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q74054",
+      "name": "Hsinchu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-HSQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q74054",
+          "url": "https://www.wikidata.org/wiki/Q74054"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249994",
+      "name": "Hsinchu City",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-HSZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249994",
+          "url": "https://www.wikidata.org/wiki/Q249994"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249868",
+      "name": "Hualien County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-HUA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249868",
+          "url": "https://www.wikidata.org/wiki/Q249868"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q237258",
+      "name": "Yilan County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-ILA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q237258",
+          "url": "https://www.wikidata.org/wiki/Q237258"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249996",
+      "name": "Keelung",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-KEE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249996",
+          "url": "https://www.wikidata.org/wiki/Q249996"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181557",
+      "name": "Kaohsiung",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7280289",
+          "url": "https://www.geonames.org/7280289"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-KHH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181557",
+          "url": "https://www.wikidata.org/wiki/Q181557"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7280289/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249870",
+      "name": "Kinmen County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-KIN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249870",
+          "url": "https://www.wikidata.org/wiki/Q249870"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249872",
+      "name": "Lienchiang County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-LIE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249872",
+          "url": "https://www.wikidata.org/wiki/Q249872"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q63706",
+      "name": "Miaoli County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-MIA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q63706",
+          "url": "https://www.wikidata.org/wiki/Q63706"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q82357",
+      "name": "Nantou County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-NAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q82357",
+          "url": "https://www.wikidata.org/wiki/Q82357"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244898",
+      "name": "New Taipei City",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-NWT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244898",
+          "url": "https://www.wikidata.org/wiki/Q244898"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q198525",
+      "name": "Penghu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-PEN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q198525",
+          "url": "https://www.wikidata.org/wiki/Q198525"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q194989",
+      "name": "Pingtung County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-PIF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194989",
+          "url": "https://www.wikidata.org/wiki/Q194989"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115256",
+      "name": "Taoyuan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-TAO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115256",
+          "url": "https://www.wikidata.org/wiki/Q115256"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q140631",
+      "name": "Tainan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-TNN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q140631",
+          "url": "https://www.wikidata.org/wiki/Q140631"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1867",
+      "name": "Taipei",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7280290",
+          "url": "https://www.geonames.org/7280290"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-TPE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1867",
+          "url": "https://www.wikidata.org/wiki/Q1867"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7280290/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q249904",
+      "name": "Taitung County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-TTT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249904",
+          "url": "https://www.wikidata.org/wiki/Q249904"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q245023",
+      "name": "Taichung",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-TXG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q245023",
+          "url": "https://www.wikidata.org/wiki/Q245023"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q153221",
+      "name": "Yunlin County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q865"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TW-YUN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q153221",
+          "url": "https://www.wikidata.org/wiki/Q153221"
+        }
+      ]
+    }
+  ]
+}

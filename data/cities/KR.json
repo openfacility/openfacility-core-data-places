@@ -1,0 +1,1185 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846918/",
+      "name": "Ansan-si",
+      "latitude": 37.32361,
+      "longitude": 126.82194,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1846918",
+          "url": "https://www.geonames.org/1846918"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42117",
+          "url": "https://www.wikidata.org/wiki/Q42117"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42117"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1839726/",
+      "name": "Asan",
+      "latitude": 36.78361,
+      "longitude": 127.00417,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41070"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1839726",
+          "url": "https://www.geonames.org/1839726"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42114",
+          "url": "https://www.wikidata.org/wiki/Q42114"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42114"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1838716/",
+      "name": "Bucheon-si",
+      "latitude": 37.49889,
+      "longitude": 126.78306,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1838716",
+          "url": "https://www.geonames.org/1838716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42099",
+          "url": "https://www.wikidata.org/wiki/Q42099"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42099"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1838524/",
+      "name": "Busan",
+      "latitude": 35.10168,
+      "longitude": 129.03004,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16520"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1838524",
+          "url": "https://www.geonames.org/1838524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16520",
+          "url": "https://www.wikidata.org/wiki/Q16520"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16520"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846326/",
+      "name": "Changwon",
+      "latitude": 35.22806,
+      "longitude": 128.68111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41151"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1846326",
+          "url": "https://www.geonames.org/1846326"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q243327",
+          "url": "https://www.wikidata.org/wiki/Q243327"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q243327"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1845759/",
+      "name": "Cheonan",
+      "latitude": 36.8065,
+      "longitude": 127.1522,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41070"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845759",
+          "url": "https://www.geonames.org/1845759"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42146",
+          "url": "https://www.wikidata.org/wiki/Q42146"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42146"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1845604/",
+      "name": "Cheongju-si",
+      "latitude": 36.63722,
+      "longitude": 127.48972,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41066"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845604",
+          "url": "https://www.geonames.org/1845604"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42147",
+          "url": "https://www.wikidata.org/wiki/Q42147"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42147"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846052/",
+      "name": "Chinju",
+      "latitude": 35.19278,
+      "longitude": 128.08472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41151"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1846052",
+          "url": "https://www.geonames.org/1846052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42144",
+          "url": "https://www.wikidata.org/wiki/Q42144"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42144"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1845136/",
+      "name": "Chuncheon",
+      "latitude": 37.87472,
+      "longitude": 127.73417,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41071"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845136",
+          "url": "https://www.geonames.org/1845136"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42148",
+          "url": "https://www.wikidata.org/wiki/Q42148"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42148"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835329/",
+      "name": "Daegu",
+      "latitude": 35.87028,
+      "longitude": 128.59111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20927"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835329",
+          "url": "https://www.geonames.org/1835329"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27267111",
+          "url": "https://www.wikidata.org/wiki/Q27267111"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27267111"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835235/",
+      "name": "Daejeon",
+      "latitude": 36.34913,
+      "longitude": 127.38493,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20921"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835235",
+          "url": "https://www.geonames.org/1835235"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27267138",
+          "url": "https://www.wikidata.org/wiki/Q27267138"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27267138"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1843137/",
+      "name": "Gangneung",
+      "latitude": 37.75266,
+      "longitude": 128.87239,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41071"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1843137",
+          "url": "https://www.geonames.org/1843137"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42056",
+          "url": "https://www.wikidata.org/wiki/Q42056"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42056"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1842616/",
+      "name": "Gongju",
+      "latitude": 36.45556,
+      "longitude": 127.12472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41070"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1842616",
+          "url": "https://www.geonames.org/1842616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42062",
+          "url": "https://www.wikidata.org/wiki/Q42062"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42062"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1842485/",
+      "name": "Goyang-si",
+      "latitude": 37.65639,
+      "longitude": 126.835,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1842485",
+          "url": "https://www.geonames.org/1842485"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42061",
+          "url": "https://www.wikidata.org/wiki/Q42061"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42061"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1842025/",
+      "name": "Gunsan",
+      "latitude": 35.97861,
+      "longitude": 126.71139,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41157"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1842025",
+          "url": "https://www.geonames.org/1842025"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1841811/",
+      "name": "Gwangju",
+      "latitude": 35.15472,
+      "longitude": 126.91556,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41283"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1841811",
+          "url": "https://www.geonames.org/1841811"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41283",
+          "url": "https://www.wikidata.org/wiki/Q41283"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41283"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1841598/",
+      "name": "Gyeongsan-si",
+      "latitude": 35.82333,
+      "longitude": 128.73778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41154"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1841598",
+          "url": "https://www.geonames.org/1841598"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42059",
+          "url": "https://www.wikidata.org/wiki/Q42059"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42059"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1843847/",
+      "name": "Hwaseong-si",
+      "latitude": 37.20682,
+      "longitude": 126.8169,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1843847",
+          "url": "https://www.geonames.org/1843847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42160",
+          "url": "https://www.wikidata.org/wiki/Q42160"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42160"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1843564/",
+      "name": "Incheon",
+      "latitude": 37.45646,
+      "longitude": 126.70515,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1843564",
+          "url": "https://www.geonames.org/1843564"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846266/",
+      "name": "Jeju City",
+      "latitude": 33.50972,
+      "longitude": 126.52194,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41164"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1846266",
+          "url": "https://www.geonames.org/1846266"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42142",
+          "url": "https://www.wikidata.org/wiki/Q42142"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42142"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1845457/",
+      "name": "Jeonju",
+      "latitude": 35.82194,
+      "longitude": 127.14889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41157"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1845457",
+          "url": "https://www.geonames.org/1845457"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42140",
+          "url": "https://www.wikidata.org/wiki/Q42140"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42140"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846050/",
+      "name": "Jinju-si",
+      "latitude": 35.20445,
+      "longitude": 128.12408,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41151"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1846050",
+          "url": "https://www.geonames.org/1846050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27288670",
+          "url": "https://www.wikidata.org/wiki/Q27288670"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27288670"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1840982/",
+      "name": "Muan",
+      "latitude": 34.99014,
+      "longitude": 126.47899,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41161"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1840982",
+          "url": "https://www.geonames.org/1840982"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q50241",
+          "url": "https://www.wikidata.org/wiki/Q50241"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q50241"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1839071/",
+      "name": "Pohang",
+      "latitude": 36.02917,
+      "longitude": 129.36481,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41154"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1839071",
+          "url": "https://www.geonames.org/1839071"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42157",
+          "url": "https://www.wikidata.org/wiki/Q42157"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42157"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6884965/",
+      "name": "Samseung",
+      "latitude": 36.397,
+      "longitude": 127.73201,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41066"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6884965",
+          "url": "https://www.geonames.org/6884965"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1838069/",
+      "name": "Santyoku",
+      "latitude": 37.44056,
+      "longitude": 129.17083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41071"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1838069",
+          "url": "https://www.geonames.org/1838069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27270559",
+          "url": "https://www.wikidata.org/wiki/Q27270559"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27270559"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11523293/",
+      "name": "Sejong",
+      "latitude": 36.59245,
+      "longitude": 127.29223,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11523293",
+          "url": "https://www.geonames.org/11523293"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20929",
+          "url": "https://www.wikidata.org/wiki/Q20929"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20929"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1897000/",
+      "name": "Seongnam-si",
+      "latitude": 37.43861,
+      "longitude": 127.13778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1897000",
+          "url": "https://www.geonames.org/1897000"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27290839",
+          "url": "https://www.wikidata.org/wiki/Q27290839"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27290839"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/",
+      "name": "Seoul",
+      "latitude": 37.566,
+      "longitude": 126.9784,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835848",
+          "url": "https://www.geonames.org/1835848"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q8684",
+          "url": "https://www.wikidata.org/wiki/Q8684"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q8684"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835648/",
+      "name": "Suncheon",
+      "latitude": 34.9505,
+      "longitude": 127.48784,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41161"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835648",
+          "url": "https://www.geonames.org/1835648"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42112",
+          "url": "https://www.wikidata.org/wiki/Q42112"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42112"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835553/",
+      "name": "Suwon",
+      "latitude": 37.29111,
+      "longitude": 127.00889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835553",
+          "url": "https://www.geonames.org/1835553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20714",
+          "url": "https://www.wikidata.org/wiki/Q20714"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20714"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835551/",
+      "name": "Suwon-si",
+      "latitude": 37.28586,
+      "longitude": 127.00993,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1835551",
+          "url": "https://www.geonames.org/1835551"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20714",
+          "url": "https://www.wikidata.org/wiki/Q20714"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20714"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6573901/",
+      "name": "Uiwang",
+      "latitude": 37.36528,
+      "longitude": 126.94778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20937"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6573901",
+          "url": "https://www.geonames.org/6573901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42134",
+          "url": "https://www.wikidata.org/wiki/Q42134"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42134"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1833747/",
+      "name": "Ulsan",
+      "latitude": 35.53722,
+      "longitude": 129.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41278"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1833747",
+          "url": "https://www.geonames.org/1833747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27266934",
+          "url": "https://www.wikidata.org/wiki/Q27266934"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27266934"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1833466/",
+      "name": "Wanju",
+      "latitude": 35.84509,
+      "longitude": 127.14752,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41157"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1833466",
+          "url": "https://www.geonames.org/1833466"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q50312",
+          "url": "https://www.wikidata.org/wiki/Q50312"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q50312"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1833105/",
+      "name": "Wŏnju",
+      "latitude": 37.35139,
+      "longitude": 127.94528,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41071"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1833105",
+          "url": "https://www.geonames.org/1833105"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42131",
+          "url": "https://www.wikidata.org/wiki/Q42131"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42131"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1832828/",
+      "name": "Yangsan",
+      "latitude": 35.34199,
+      "longitude": 129.03358,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41151"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1832828",
+          "url": "https://www.geonames.org/1832828"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42123",
+          "url": "https://www.wikidata.org/wiki/Q42123"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42123"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1832034/",
+      "name": "Yuseong",
+      "latitude": 36.35389,
+      "longitude": 127.33667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q20921"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q884"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1832034",
+          "url": "https://www.geonames.org/1832034"
+        }
+      ]
+    }
+  ]
+}

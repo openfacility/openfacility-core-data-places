@@ -1,0 +1,432 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q16",
+      "name": "Canada",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6251999",
+          "url": "https://www.geonames.org/6251999"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "124"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16",
+          "url": "https://www.wikidata.org/wiki/Q16"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6251999/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1951",
+      "name": "Alberta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5883102",
+          "url": "https://www.geonames.org/5883102"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1951",
+          "url": "https://www.wikidata.org/wiki/Q1951"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5883102/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1973",
+      "name": "British Columbia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5909050",
+          "url": "https://www.geonames.org/5909050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-BC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1973",
+          "url": "https://www.wikidata.org/wiki/Q1973"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5909050/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1948",
+      "name": "Manitoba",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6065171",
+          "url": "https://www.geonames.org/6065171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1948",
+          "url": "https://www.wikidata.org/wiki/Q1948"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6065171/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1965",
+      "name": "New Brunswick",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6087430",
+          "url": "https://www.geonames.org/6087430"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-NB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1965",
+          "url": "https://www.wikidata.org/wiki/Q1965"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6087430/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2003",
+      "name": "Newfoundland and Labrador",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6354959",
+          "url": "https://www.geonames.org/6354959"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-NL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2003",
+          "url": "https://www.wikidata.org/wiki/Q2003"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6354959/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1952",
+      "name": "Nova Scotia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6091530",
+          "url": "https://www.geonames.org/6091530"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-NS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1952",
+          "url": "https://www.wikidata.org/wiki/Q1952"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6091530/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2007",
+      "name": "Northwest Territories",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6091069",
+          "url": "https://www.geonames.org/6091069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-NT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2007",
+          "url": "https://www.wikidata.org/wiki/Q2007"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6091069/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2023",
+      "name": "Nunavut",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6091732",
+          "url": "https://www.geonames.org/6091732"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-NU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2023",
+          "url": "https://www.wikidata.org/wiki/Q2023"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6091732/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1904",
+      "name": "Ontario",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6093943",
+          "url": "https://www.geonames.org/6093943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-ON"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1904",
+          "url": "https://www.wikidata.org/wiki/Q1904"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6093943/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1978",
+      "name": "Prince Edward Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6113358",
+          "url": "https://www.geonames.org/6113358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-PE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1978",
+          "url": "https://www.wikidata.org/wiki/Q1978"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6113358/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q176",
+      "name": "Quebec",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6115047",
+          "url": "https://www.geonames.org/6115047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-QC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q176",
+          "url": "https://www.wikidata.org/wiki/Q176"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6115047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1989",
+      "name": "Saskatchewan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6141242",
+          "url": "https://www.geonames.org/6141242"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-SK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1989",
+          "url": "https://www.wikidata.org/wiki/Q1989"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6141242/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2009",
+      "name": "Yukon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6185811",
+          "url": "https://www.geonames.org/6185811"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CA-YT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2009",
+          "url": "https://www.wikidata.org/wiki/Q2009"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6185811/"
+      }
+    }
+  ]
+}

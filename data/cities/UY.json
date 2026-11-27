@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3441575/",
+      "name": "Montevideo",
+      "latitude": -34.90328,
+      "longitude": -56.18816,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16594"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q77"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3441575",
+          "url": "https://www.geonames.org/3441575"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1335",
+          "url": "https://www.wikidata.org/wiki/Q1335"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1335"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3441243/",
+      "name": "Paysandú",
+      "latitude": -32.3171,
+      "longitude": -58.08072,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16576"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q77"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3441243",
+          "url": "https://www.geonames.org/3441243"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309442",
+          "url": "https://www.wikidata.org/wiki/Q309442"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q309442"
+      }
+    }
+  ]
+}

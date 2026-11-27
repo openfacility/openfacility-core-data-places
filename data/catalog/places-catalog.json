@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://w3id.org/fifi/PLACES-CATALOG",
+  "@type": "DataCatalog",
+  "additionalType": [
+    {"@id": "http://www.wikidata.org/entity/Q2221906"}
+  ],
+  "name": "OpenFacility place reference",
+  "description": "The places that the records of the store reference, kept once for every facility (source places): cities (GeoNames), first-level administrative areas and countries (Wikidata). Each place belongs to the catalogue through its record.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isBasedOn": [
+    {"@id": "https://www.geonames.org/"},
+    {"@id": "https://www.wikidata.org/"},
+    {"@id": "https://salsa.debian.org/iso-codes-team/iso-codes"}
+  ],
+  "publisher": [
+    {"@type": "Organization", "@id": "https://ror.org/02550n020", "name": "European Synchrotron Radiation Facility"}
+  ]
+}

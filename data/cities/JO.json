@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/250441/",
+      "name": "Amman",
+      "latitude": 31.95522,
+      "longitude": 35.94503,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q472788"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250441",
+          "url": "https://www.geonames.org/250441"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3805",
+          "url": "https://www.wikidata.org/wiki/Q3805"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3805"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/250258/",
+      "name": "As Salţ",
+      "latitude": 32.03917,
+      "longitude": 35.72722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q721431"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250258",
+          "url": "https://www.geonames.org/250258"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867586",
+          "url": "https://www.wikidata.org/wiki/Q867586"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q867586"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/248946/",
+      "name": "Irbid",
+      "latitude": 32.55556,
+      "longitude": 35.85,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q721441"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:248946",
+          "url": "https://www.geonames.org/248946"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194165",
+          "url": "https://www.wikidata.org/wiki/Q194165"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q194165"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6946409/",
+      "name": "Karak",
+      "latitude": 31.16368,
+      "longitude": 35.76204,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q735245"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6946409",
+          "url": "https://www.geonames.org/6946409"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27125481",
+          "url": "https://www.wikidata.org/wiki/Q27125481"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27125481"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/250624/",
+      "name": "Qīr Moāv",
+      "latitude": 31.18248,
+      "longitude": 35.69999,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q606340"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250624",
+          "url": "https://www.geonames.org/250624"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27125240",
+          "url": "https://www.wikidata.org/wiki/Q27125240"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q27125240"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/250090/",
+      "name": "Zarqa",
+      "latitude": 32.07275,
+      "longitude": 36.08796,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q721445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250090",
+          "url": "https://www.geonames.org/250090"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q148062",
+          "url": "https://www.wikidata.org/wiki/Q148062"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q148062"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/250596/",
+      "name": "‘Allān",
+      "latitude": 32.11815,
+      "longitude": 35.74351,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q721431"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q810"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250596",
+          "url": "https://www.geonames.org/250596"
+        }
+      ]
+    }
+  ]
+}

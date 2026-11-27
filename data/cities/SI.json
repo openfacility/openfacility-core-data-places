@@ -1,0 +1,293 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3201730/",
+      "name": "Domžale",
+      "latitude": 46.13774,
+      "longitude": 14.59371,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q13377763"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3201730",
+          "url": "https://www.geonames.org/3201730"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15865",
+          "url": "https://www.wikidata.org/wiki/Q15865"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15865"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3199171/",
+      "name": "Idrija",
+      "latitude": 46.00295,
+      "longitude": 14.02787,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3441842"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3199171",
+          "url": "https://www.geonames.org/3199171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15875",
+          "url": "https://www.wikidata.org/wiki/Q15875"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15875"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3197753/",
+      "name": "Koper",
+      "latitude": 45.5482,
+      "longitude": 13.72963,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q556203"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3197753",
+          "url": "https://www.geonames.org/3197753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1015",
+          "url": "https://www.wikidata.org/wiki/Q1015"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1015"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3196359/",
+      "name": "Ljubljana",
+      "latitude": 46.05108,
+      "longitude": 14.50513,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3434113"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3196359",
+          "url": "https://www.geonames.org/3196359"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q437",
+          "url": "https://www.wikidata.org/wiki/Q437"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q437"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3195506/",
+      "name": "Maribor",
+      "latitude": 46.55583,
+      "longitude": 15.64593,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3435104"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3195506",
+          "url": "https://www.geonames.org/3195506"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1010",
+          "url": "https://www.wikidata.org/wiki/Q1010"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1010"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3195250/",
+      "name": "Mengeš",
+      "latitude": 46.16859,
+      "longitude": 14.57442,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15895"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3195250",
+          "url": "https://www.geonames.org/3195250"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3499878",
+          "url": "https://www.wikidata.org/wiki/Q3499878"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3499878"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3194452/",
+      "name": "Nova Gorica",
+      "latitude": 45.95604,
+      "longitude": 13.64837,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3435478"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3194452",
+          "url": "https://www.geonames.org/3194452"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1018",
+          "url": "https://www.wikidata.org/wiki/Q1018"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1018"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3190945/",
+      "name": "Sežana",
+      "latitude": 45.70924,
+      "longitude": 13.87333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q554854"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3190945",
+          "url": "https://www.geonames.org/3190945"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15916",
+          "url": "https://www.wikidata.org/wiki/Q15916"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15916"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3216508/",
+      "name": "Solkan",
+      "latitude": 45.97139,
+      "longitude": 13.64944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3435478"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q215"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3216508",
+          "url": "https://www.geonames.org/3216508"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q543631",
+          "url": "https://www.wikidata.org/wiki/Q543631"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q543631"
+      }
+    }
+  ]
+}

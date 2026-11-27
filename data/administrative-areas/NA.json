@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1030",
+      "name": "Namibia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3355338",
+          "url": "https://www.geonames.org/3355338"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "NA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "NAM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "516"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1030",
+          "url": "https://www.wikidata.org/wiki/Q1030"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3355338/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q473190",
+      "name": "Zambezi Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1090052",
+          "url": "https://www.geonames.org/1090052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-CA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q473190",
+          "url": "https://www.wikidata.org/wiki/Q473190"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1090052/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q648753",
+      "name": "Erongo Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371199",
+          "url": "https://www.geonames.org/3371199"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-ER"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q648753",
+          "url": "https://www.wikidata.org/wiki/Q648753"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371199/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q752676",
+      "name": "Hardap Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371200",
+          "url": "https://www.geonames.org/3371200"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-HA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q752676",
+          "url": "https://www.wikidata.org/wiki/Q752676"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371200/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q573467",
+      "name": "Karas Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371201",
+          "url": "https://www.geonames.org/3371201"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q573467",
+          "url": "https://www.wikidata.org/wiki/Q573467"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371201/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q14824032",
+      "name": "Kavango East Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8693188",
+          "url": "https://www.geonames.org/8693188"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-KE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14824032",
+          "url": "https://www.wikidata.org/wiki/Q14824032"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8693188/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q834508",
+      "name": "Khomas Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3352137",
+          "url": "https://www.geonames.org/3352137"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-KH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q834508",
+          "url": "https://www.wikidata.org/wiki/Q834508"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3352137/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q834513",
+      "name": "Kunene Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371202",
+          "url": "https://www.geonames.org/3371202"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-KU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q834513",
+          "url": "https://www.wikidata.org/wiki/Q834513"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371202/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q14824027",
+      "name": "Kavango West Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8693189",
+          "url": "https://www.geonames.org/8693189"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-KW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14824027",
+          "url": "https://www.wikidata.org/wiki/Q14824027"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8693189/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876506",
+      "name": "Otjozondjupa Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371209",
+          "url": "https://www.geonames.org/3371209"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-OD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876506",
+          "url": "https://www.wikidata.org/wiki/Q876506"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371209/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q838775",
+      "name": "Omaheke Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371205",
+          "url": "https://www.geonames.org/3371205"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-OH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q838775",
+          "url": "https://www.wikidata.org/wiki/Q838775"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371205/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q534528",
+      "name": "Oshana Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371207",
+          "url": "https://www.geonames.org/3371207"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-ON"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q534528",
+          "url": "https://www.wikidata.org/wiki/Q534528"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371207/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q764385",
+      "name": "Omusati Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371206",
+          "url": "https://www.geonames.org/3371206"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-OS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q764385",
+          "url": "https://www.wikidata.org/wiki/Q764385"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371206/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876512",
+      "name": "Oshikoto Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371208",
+          "url": "https://www.geonames.org/3371208"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-OT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876512",
+          "url": "https://www.wikidata.org/wiki/Q876512"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371208/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q845702",
+      "name": "Ohangwena Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1030"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3371203",
+          "url": "https://www.geonames.org/3371203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NA-OW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q845702",
+          "url": "https://www.wikidata.org/wiki/Q845702"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3371203/"
+      }
+    }
+  ]
+}

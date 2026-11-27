@@ -1,0 +1,342 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q730",
+      "name": "Suriname",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3382998",
+          "url": "https://www.geonames.org/3382998"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SUR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "740"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q730",
+          "url": "https://www.wikidata.org/wiki/Q730"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3382998/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q847680",
+      "name": "Brokopondo District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3384481",
+          "url": "https://www.geonames.org/3384481"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-BR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q847680",
+          "url": "https://www.wikidata.org/wiki/Q847680"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3384481/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q952510",
+      "name": "Commewijne District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3384418",
+          "url": "https://www.geonames.org/3384418"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-CM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q952510",
+          "url": "https://www.wikidata.org/wiki/Q952510"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3384418/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1130141",
+      "name": "Coronie District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3384397",
+          "url": "https://www.geonames.org/3384397"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-CR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1130141",
+          "url": "https://www.wikidata.org/wiki/Q1130141"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3384397/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1140897",
+      "name": "Marowijne District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3383560",
+          "url": "https://www.geonames.org/3383560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1140897",
+          "url": "https://www.wikidata.org/wiki/Q1140897"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3383560/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1147515",
+      "name": "Nickerie District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3383438",
+          "url": "https://www.geonames.org/3383438"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-NI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1147515",
+          "url": "https://www.wikidata.org/wiki/Q1147515"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3383438/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1130134",
+      "name": "Paramaribo District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3383329",
+          "url": "https://www.geonames.org/3383329"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-PM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1130134",
+          "url": "https://www.wikidata.org/wiki/Q1130134"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3383329/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1140891",
+      "name": "Para District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3383337",
+          "url": "https://www.geonames.org/3383337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-PR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1140891",
+          "url": "https://www.wikidata.org/wiki/Q1140891"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3383337/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1351157",
+      "name": "Saramacca District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3383110",
+          "url": "https://www.geonames.org/3383110"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1351157",
+          "url": "https://www.wikidata.org/wiki/Q1351157"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3383110/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1130138",
+      "name": "Sipaliwini District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3383062",
+          "url": "https://www.geonames.org/3383062"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-SI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1130138",
+          "url": "https://www.wikidata.org/wiki/Q1130138"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3383062/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1147524",
+      "name": "Wanica District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3382761",
+          "url": "https://www.geonames.org/3382761"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SR-WA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1147524",
+          "url": "https://www.wikidata.org/wiki/Q1147524"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3382761/"
+      }
+    }
+  ]
+}

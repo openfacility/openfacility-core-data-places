@@ -1,0 +1,1032 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q739",
+      "name": "Colombia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3686110",
+          "url": "https://www.geonames.org/3686110"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "COL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "170"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q739",
+          "url": "https://www.wikidata.org/wiki/Q739"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3686110/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44724",
+      "name": "Amazonas Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3689982",
+          "url": "https://www.geonames.org/3689982"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-AMA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44724",
+          "url": "https://www.wikidata.org/wiki/Q44724"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3689982/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q123304",
+      "name": "Antioquia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3689815",
+          "url": "https://www.geonames.org/3689815"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-ANT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q123304",
+          "url": "https://www.wikidata.org/wiki/Q123304"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3689815/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230223",
+      "name": "Arauca Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3689717",
+          "url": "https://www.geonames.org/3689717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-ARA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230223",
+          "url": "https://www.wikidata.org/wiki/Q230223"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3689717/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230882",
+      "name": "Atlántico Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3689436",
+          "url": "https://www.geonames.org/3689436"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-ATL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230882",
+          "url": "https://www.wikidata.org/wiki/Q230882"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3689436/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230597",
+      "name": "Bolívar Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688650",
+          "url": "https://www.geonames.org/3688650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-BOL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230597",
+          "url": "https://www.wikidata.org/wiki/Q230597"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3688650/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q121233",
+      "name": "Boyacá Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688536",
+          "url": "https://www.geonames.org/3688536"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-BOY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q121233",
+          "url": "https://www.wikidata.org/wiki/Q121233"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3688536/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230607",
+      "name": "Caldas Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3687951",
+          "url": "https://www.geonames.org/3687951"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230607",
+          "url": "https://www.wikidata.org/wiki/Q230607"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3687951/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13985",
+      "name": "Caquetá Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3687479",
+          "url": "https://www.geonames.org/3687479"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CAQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13985",
+          "url": "https://www.wikidata.org/wiki/Q13985"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3687479/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13984",
+      "name": "Casanare Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3687173",
+          "url": "https://www.geonames.org/3687173"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CAS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13984",
+          "url": "https://www.wikidata.org/wiki/Q13984"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3687173/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230602",
+      "name": "Cauca Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3687029",
+          "url": "https://www.geonames.org/3687029"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CAU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230602",
+          "url": "https://www.wikidata.org/wiki/Q230602"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3687029/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234916",
+      "name": "Cesar Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3686880",
+          "url": "https://www.geonames.org/3686880"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234916",
+          "url": "https://www.wikidata.org/wiki/Q234916"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3686880/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230584",
+      "name": "Chocó Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3686431",
+          "url": "https://www.geonames.org/3686431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CHO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230584",
+          "url": "https://www.wikidata.org/wiki/Q230584"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3686431/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234912",
+      "name": "Córdoba Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3685889",
+          "url": "https://www.geonames.org/3685889"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-COR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234912",
+          "url": "https://www.wikidata.org/wiki/Q234912"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3685889/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q232564",
+      "name": "Cundinamarca Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3685413",
+          "url": "https://www.geonames.org/3685413"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-CUN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q232564",
+          "url": "https://www.wikidata.org/wiki/Q232564"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3685413/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2841",
+      "name": "Bogotá",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688685",
+          "url": "https://www.geonames.org/3688685"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-DC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2841",
+          "url": "https://www.wikidata.org/wiki/Q2841"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3688685/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q238645",
+      "name": "Guainía Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3681652",
+          "url": "https://www.geonames.org/3681652"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-GUA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238645",
+          "url": "https://www.wikidata.org/wiki/Q238645"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3681652/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q272885",
+      "name": "Guaviare Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3681344",
+          "url": "https://www.geonames.org/3681344"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-GUV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q272885",
+          "url": "https://www.wikidata.org/wiki/Q272885"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3681344/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234920",
+      "name": "Huila Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3680692",
+          "url": "https://www.geonames.org/3680692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-HUI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234920",
+          "url": "https://www.wikidata.org/wiki/Q234920"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3680692/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q272747",
+      "name": "La Guajira Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3678847",
+          "url": "https://www.geonames.org/3678847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-LAG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q272747",
+          "url": "https://www.wikidata.org/wiki/Q272747"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3678847/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q199910",
+      "name": "Magdalena Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3675686",
+          "url": "https://www.geonames.org/3675686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-MAG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199910",
+          "url": "https://www.wikidata.org/wiki/Q199910"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3675686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q238629",
+      "name": "Meta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3674810",
+          "url": "https://www.geonames.org/3674810"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-MET"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238629",
+          "url": "https://www.wikidata.org/wiki/Q238629"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3674810/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q230217",
+      "name": "Nariño Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3674021",
+          "url": "https://www.geonames.org/3674021"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-NAR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q230217",
+          "url": "https://www.wikidata.org/wiki/Q230217"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3674021/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233058",
+      "name": "Norte de Santander Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3673798",
+          "url": "https://www.geonames.org/3673798"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-NSA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233058",
+          "url": "https://www.wikidata.org/wiki/Q233058"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3673798/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q232953",
+      "name": "Putumayo Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3671178",
+          "url": "https://www.geonames.org/3671178"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-PUT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q232953",
+          "url": "https://www.wikidata.org/wiki/Q232953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3671178/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13995",
+      "name": "Quindío Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3671087",
+          "url": "https://www.geonames.org/3671087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-QUI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13995",
+          "url": "https://www.wikidata.org/wiki/Q13995"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3671087/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13993",
+      "name": "Risaralda Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3670698",
+          "url": "https://www.geonames.org/3670698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-RIS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13993",
+          "url": "https://www.wikidata.org/wiki/Q13993"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3670698/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235166",
+      "name": "Santander Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3668578",
+          "url": "https://www.geonames.org/3668578"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-SAN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235166",
+          "url": "https://www.wikidata.org/wiki/Q235166"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3668578/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26855",
+      "name": "Archipelago of San Andrés, Providencia and Santa Catalina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3670205",
+          "url": "https://www.geonames.org/3670205"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-SAP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26855",
+          "url": "https://www.wikidata.org/wiki/Q26855"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3670205/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235188",
+      "name": "Sucre Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3667725",
+          "url": "https://www.geonames.org/3667725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-SUC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235188",
+          "url": "https://www.wikidata.org/wiki/Q235188"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3667725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234501",
+      "name": "Tolima Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3666951",
+          "url": "https://www.geonames.org/3666951"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-TOL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234501",
+          "url": "https://www.wikidata.org/wiki/Q234501"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3666951/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13990",
+      "name": "Valle del Cauca Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3666313",
+          "url": "https://www.geonames.org/3666313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-VAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13990",
+          "url": "https://www.wikidata.org/wiki/Q13990"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3666313/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234505",
+      "name": "Vaupés Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3666254",
+          "url": "https://www.geonames.org/3666254"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-VAU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234505",
+          "url": "https://www.wikidata.org/wiki/Q234505"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3666254/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q268729",
+      "name": "Vichada Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q739"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3666082",
+          "url": "https://www.geonames.org/3666082"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CO-VID"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q268729",
+          "url": "https://www.wikidata.org/wiki/Q268729"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3666082/"
+      }
+    }
+  ]
+}

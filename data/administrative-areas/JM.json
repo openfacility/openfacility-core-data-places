@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q766",
+      "name": "Jamaica",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3489940",
+          "url": "https://www.geonames.org/3489940"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "JM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "JAM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "388"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q766",
+          "url": "https://www.wikidata.org/wiki/Q766"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3489940/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1473680",
+      "name": "Kingston Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3489853",
+          "url": "https://www.geonames.org/3489853"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1473680",
+          "url": "https://www.wikidata.org/wiki/Q1473680"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3489853/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2212935",
+      "name": "Saint Andrew Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488716",
+          "url": "https://www.geonames.org/3488716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2212935",
+          "url": "https://www.wikidata.org/wiki/Q2212935"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488716/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1422332",
+      "name": "Saint Thomas Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488688",
+          "url": "https://www.geonames.org/3488688"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1422332",
+          "url": "https://www.wikidata.org/wiki/Q1422332"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488688/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q125148",
+      "name": "Portland Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488997",
+          "url": "https://www.geonames.org/3488997"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q125148",
+          "url": "https://www.wikidata.org/wiki/Q125148"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488997/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q633565",
+      "name": "Saint Mary Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488693",
+          "url": "https://www.geonames.org/3488693"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q633565",
+          "url": "https://www.wikidata.org/wiki/Q633565"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488693/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1326284",
+      "name": "Saint Ann Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488715",
+          "url": "https://www.geonames.org/3488715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1326284",
+          "url": "https://www.wikidata.org/wiki/Q1326284"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488715/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1123340",
+      "name": "Trelawny Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488222",
+          "url": "https://www.geonames.org/3488222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1123340",
+          "url": "https://www.wikidata.org/wiki/Q1123340"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488222/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1421939",
+      "name": "Saint James Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488700",
+          "url": "https://www.geonames.org/3488700"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1421939",
+          "url": "https://www.wikidata.org/wiki/Q1421939"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488700/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1131779",
+      "name": "Hanover Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3490145",
+          "url": "https://www.geonames.org/3490145"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1131779",
+          "url": "https://www.wikidata.org/wiki/Q1131779"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3490145/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1440250",
+      "name": "Westmoreland Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488081",
+          "url": "https://www.geonames.org/3488081"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1440250",
+          "url": "https://www.wikidata.org/wiki/Q1440250"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488081/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1473646",
+      "name": "Saint Elizabeth Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488708",
+          "url": "https://www.geonames.org/3488708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1473646",
+          "url": "https://www.wikidata.org/wiki/Q1473646"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488708/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q920496",
+      "name": "Manchester Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3489586",
+          "url": "https://www.geonames.org/3489586"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q920496",
+          "url": "https://www.wikidata.org/wiki/Q920496"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3489586/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1095557",
+      "name": "Clarendon Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3490952",
+          "url": "https://www.geonames.org/3490952"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1095557",
+          "url": "https://www.wikidata.org/wiki/Q1095557"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3490952/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1473663",
+      "name": "Saint Catherine Parish",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q766"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3488711",
+          "url": "https://www.geonames.org/3488711"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JM-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1473663",
+          "url": "https://www.wikidata.org/wiki/Q1473663"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3488711/"
+      }
+    }
+  ]
+}

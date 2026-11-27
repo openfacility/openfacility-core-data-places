@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q843",
+      "name": "Pakistan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1168579",
+          "url": "https://www.geonames.org/1168579"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "PAK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "586"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q843",
+          "url": "https://www.wikidata.org/wiki/Q843"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1168579/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q163239",
+      "name": "Balochistan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1183606",
+          "url": "https://www.geonames.org/1183606"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q163239",
+          "url": "https://www.wikidata.org/wiki/Q163239"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1183606/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200697",
+      "name": "Gilgit-Baltistan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1168878",
+          "url": "https://www.geonames.org/1168878"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200697",
+          "url": "https://www.wikidata.org/wiki/Q200697"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1168878/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q848613",
+      "name": "Islamabad Capital Territory",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1162015",
+          "url": "https://www.geonames.org/1162015"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-IS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q848613",
+          "url": "https://www.wikidata.org/wiki/Q848613"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1162015/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200130",
+      "name": "Azad Kashmir",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1184196",
+          "url": "https://www.geonames.org/1184196"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-JK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200130",
+          "url": "https://www.wikidata.org/wiki/Q200130"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1184196/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q183314",
+      "name": "Khyber Pakhtunkhwa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1168873",
+          "url": "https://www.geonames.org/1168873"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-KP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183314",
+          "url": "https://www.wikidata.org/wiki/Q183314"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1168873/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4478",
+      "name": "Punjab",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1167710",
+          "url": "https://www.geonames.org/1167710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-PB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4478",
+          "url": "https://www.wikidata.org/wiki/Q4478"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1167710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q37211",
+      "name": "Sindh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q843"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1164807",
+          "url": "https://www.geonames.org/1164807"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PK-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q37211",
+          "url": "https://www.wikidata.org/wiki/Q37211"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1164807/"
+      }
+    }
+  ]
+}

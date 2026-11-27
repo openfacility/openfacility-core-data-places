@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176966/",
+      "name": "Fiorentino",
+      "latitude": 43.91001,
+      "longitude": 12.45738,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q206968"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q238"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176966",
+          "url": "https://www.geonames.org/3176966"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49283028",
+          "url": "https://www.wikidata.org/wiki/Q49283028"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49283028"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168070/",
+      "name": "San Marino",
+      "latitude": 43.93667,
+      "longitude": 12.44639,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1848"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q238"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168070",
+          "url": "https://www.geonames.org/3168070"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1848",
+          "url": "https://www.wikidata.org/wiki/Q1848"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1848"
+      }
+    }
+  ]
+}

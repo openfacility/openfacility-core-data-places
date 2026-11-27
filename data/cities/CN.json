@@ -1,0 +1,4646 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038632/",
+      "name": "Anshan",
+      "latitude": 41.12361,
+      "longitude": 122.99,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2038632",
+          "url": "https://www.geonames.org/2038632"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q74957",
+          "url": "https://www.wikidata.org/wiki/Q74957"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q74957"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816971/",
+      "name": "Baoding",
+      "latitude": 38.87288,
+      "longitude": 115.46246,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1816971",
+          "url": "https://www.geonames.org/1816971"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58584",
+          "url": "https://www.wikidata.org/wiki/Q58584"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q58584"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10942359/",
+      "name": "Baoji",
+      "latitude": 34.36775,
+      "longitude": 107.23705,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47974"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10942359",
+          "url": "https://www.geonames.org/10942359"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038432/",
+      "name": "Baotou",
+      "latitude": 40.6516,
+      "longitude": 109.84389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41079"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2038432",
+          "url": "https://www.geonames.org/2038432"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q569907",
+          "url": "https://www.wikidata.org/wiki/Q569907"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q569907"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/",
+      "name": "Beijing",
+      "latitude": 39.9075,
+      "longitude": 116.39723,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q956"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1816670",
+          "url": "https://www.geonames.org/1816670"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q956",
+          "url": "https://www.wikidata.org/wiki/Q956"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q956"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816373/",
+      "name": "Bijie",
+      "latitude": 27.30193,
+      "longitude": 105.28627,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47097"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1816373",
+          "url": "https://www.geonames.org/1816373"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q486319",
+          "url": "https://www.wikidata.org/wiki/Q486319"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q486319"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816336/",
+      "name": "Binzhou",
+      "latitude": 37.36667,
+      "longitude": 118.01667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1816336",
+          "url": "https://www.geonames.org/1816336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q373687",
+          "url": "https://www.wikidata.org/wiki/Q373687"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q373687"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038180/",
+      "name": "Changchun",
+      "latitude": 43.88,
+      "longitude": 125.32278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2038180",
+          "url": "https://www.geonames.org/2038180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q92161",
+          "url": "https://www.wikidata.org/wiki/Q92161"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q92161"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038176/",
+      "name": "Changchun Shi",
+      "latitude": 44.45209,
+      "longitude": 125.72,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2038176",
+          "url": "https://www.geonames.org/2038176"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28809253",
+          "url": "https://www.wikidata.org/wiki/Q28809253"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28809253"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8411507/",
+      "name": "Changhongjie",
+      "latitude": 39.13727,
+      "longitude": 117.14748,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8411507",
+          "url": "https://www.geonames.org/8411507"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49278739",
+          "url": "https://www.wikidata.org/wiki/Q49278739"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49278739"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815577/",
+      "name": "Changsha",
+      "latitude": 28.19874,
+      "longitude": 112.97087,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45761"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1815577",
+          "url": "https://www.geonames.org/1815577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280524",
+          "url": "https://www.wikidata.org/wiki/Q49280524"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280524"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7283386/",
+      "name": "Changshu",
+      "latitude": 31.64615,
+      "longitude": 120.74221,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7283386",
+          "url": "https://www.geonames.org/7283386"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28809258",
+          "url": "https://www.wikidata.org/wiki/Q28809258"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28809258"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815456/",
+      "name": "Changzhou",
+      "latitude": 31.77359,
+      "longitude": 119.95401,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1815456",
+          "url": "https://www.geonames.org/1815456"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57970",
+          "url": "https://www.wikidata.org/wiki/Q57970"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q57970"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815286/",
+      "name": "Chengdu",
+      "latitude": 30.66667,
+      "longitude": 104.06667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1815286",
+          "url": "https://www.geonames.org/1815286"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30002",
+          "url": "https://www.wikidata.org/wiki/Q30002"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30002"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814906/",
+      "name": "Chongqing",
+      "latitude": 29.56026,
+      "longitude": 106.55771,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11725"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1814906",
+          "url": "https://www.geonames.org/1814906"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15897817",
+          "url": "https://www.wikidata.org/wiki/Q15897817"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15897817"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814087/",
+      "name": "Dalian",
+      "latitude": 38.91222,
+      "longitude": 121.60222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1814087",
+          "url": "https://www.geonames.org/1814087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q74881",
+          "url": "https://www.wikidata.org/wiki/Q74881"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q74881"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034161/",
+      "name": "Dalian",
+      "latitude": 41.06959,
+      "longitude": 122.59851,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2034161",
+          "url": "https://www.geonames.org/2034161"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13739812",
+          "url": "https://www.wikidata.org/wiki/Q13739812"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13739812"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2037860/",
+      "name": "Daqing",
+      "latitude": 46.58333,
+      "longitude": 125.0,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19206"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2037860",
+          "url": "https://www.geonames.org/2037860"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q304848",
+          "url": "https://www.wikidata.org/wiki/Q304848"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q304848"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1812955/",
+      "name": "Dezhou",
+      "latitude": 37.44661,
+      "longitude": 116.36706,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1812955",
+          "url": "https://www.geonames.org/1812955"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q162880",
+          "url": "https://www.wikidata.org/wiki/Q162880"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q162880"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1812630/",
+      "name": "Dongchuan",
+      "latitude": 37.36797,
+      "longitude": 101.83565,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45833"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1812630",
+          "url": "https://www.geonames.org/1812630"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31853819",
+          "url": "https://www.wikidata.org/wiki/Q31853819"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31853819"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1812545/",
+      "name": "Dongguan",
+      "latitude": 23.01797,
+      "longitude": 113.74866,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1812545",
+          "url": "https://www.geonames.org/1812545"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59218",
+          "url": "https://www.wikidata.org/wiki/Q59218"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q59218"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1812536/",
+      "name": "Dongguang",
+      "latitude": 37.88697,
+      "longitude": 116.53535,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1812536",
+          "url": "https://www.geonames.org/1812536"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10869468",
+          "url": "https://www.wikidata.org/wiki/Q10869468"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10869468"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1811103/",
+      "name": "Foshan",
+      "latitude": 23.02677,
+      "longitude": 113.13148,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1811103",
+          "url": "https://www.geonames.org/1811103"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34412",
+          "url": "https://www.wikidata.org/wiki/Q34412"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34412"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1811017/",
+      "name": "Fujian",
+      "latitude": 26.25,
+      "longitude": 118.0,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1811017",
+          "url": "https://www.geonames.org/1811017"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41705",
+          "url": "https://www.wikidata.org/wiki/Q41705"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41705"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1810979/",
+      "name": "Fuling",
+      "latitude": 29.70997,
+      "longitude": 107.39391,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11725"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1810979",
+          "url": "https://www.geonames.org/1810979"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28798480",
+          "url": "https://www.wikidata.org/wiki/Q28798480"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28798480"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1810821/",
+      "name": "Fuzhou",
+      "latitude": 26.06139,
+      "longitude": 119.30611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1810821",
+          "url": "https://www.geonames.org/1810821"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68481",
+          "url": "https://www.wikidata.org/wiki/Q68481"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68481"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1810676/",
+      "name": "Gansu",
+      "latitude": 37.75,
+      "longitude": 102.75,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42392"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1810676",
+          "url": "https://www.geonames.org/1810676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42392",
+          "url": "https://www.wikidata.org/wiki/Q42392"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42392"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1810637/",
+      "name": "Ganzhou",
+      "latitude": 28.81842,
+      "longitude": 115.43273,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57052"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1810637",
+          "url": "https://www.geonames.org/1810637"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11060598",
+          "url": "https://www.wikidata.org/wiki/Q11060598"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11060598"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1810638/",
+      "name": "Ganzhou",
+      "latitude": 25.84664,
+      "longitude": 114.9326,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57052"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1810638",
+          "url": "https://www.geonames.org/1810638"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q363166",
+          "url": "https://www.wikidata.org/wiki/Q363166"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q363166"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/",
+      "name": "Guangzhou",
+      "latitude": 23.11667,
+      "longitude": 113.25,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809858",
+          "url": "https://www.geonames.org/1809858"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16572",
+          "url": "https://www.wikidata.org/wiki/Q16572"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16572"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809498/",
+      "name": "Guilin",
+      "latitude": 25.28022,
+      "longitude": 110.29639,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809498",
+          "url": "https://www.geonames.org/1809498"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189633",
+          "url": "https://www.wikidata.org/wiki/Q189633"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q189633"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809461/",
+      "name": "Guiyang",
+      "latitude": 26.58333,
+      "longitude": 106.71667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47097"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809461",
+          "url": "https://www.geonames.org/1809461"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192271",
+          "url": "https://www.wikidata.org/wiki/Q192271"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q192271"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809078/",
+      "name": "Haikou",
+      "latitude": 20.03421,
+      "longitude": 110.34651,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42200"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809078",
+          "url": "https://www.geonames.org/1809078"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189823",
+          "url": "https://www.wikidata.org/wiki/Q189823"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q189823"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1789799/",
+      "name": "Haining",
+      "latitude": 30.53629,
+      "longitude": 120.68638,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1789799",
+          "url": "https://www.geonames.org/1789799"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q286266",
+          "url": "https://www.wikidata.org/wiki/Q286266"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q286266"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808963/",
+      "name": "Handan",
+      "latitude": 36.60999,
+      "longitude": 114.48764,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808963",
+          "url": "https://www.geonames.org/1808963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28798577",
+          "url": "https://www.wikidata.org/wiki/Q28798577"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28798577"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808926/",
+      "name": "Hangzhou",
+      "latitude": 30.29365,
+      "longitude": 120.16142,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808926",
+          "url": "https://www.geonames.org/1808926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4970",
+          "url": "https://www.wikidata.org/wiki/Q4970"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4970"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808857/",
+      "name": "Hanzhong",
+      "latitude": 33.07507,
+      "longitude": 107.02214,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47974"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808857",
+          "url": "https://www.geonames.org/1808857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q515573",
+          "url": "https://www.wikidata.org/wiki/Q515573"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q515573"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2037013/",
+      "name": "Harbin",
+      "latitude": 45.75,
+      "longitude": 126.65,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19206"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2037013",
+          "url": "https://www.geonames.org/2037013"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42956",
+          "url": "https://www.wikidata.org/wiki/Q42956"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42956"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808722/",
+      "name": "Hefei",
+      "latitude": 31.86389,
+      "longitude": 117.28083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q40956"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808722",
+          "url": "https://www.geonames.org/1808722"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185684",
+          "url": "https://www.wikidata.org/wiki/Q185684"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q185684"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808370/",
+      "name": "Hengyang",
+      "latitude": 26.88946,
+      "longitude": 112.61888,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45761"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808370",
+          "url": "https://www.geonames.org/1808370"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28798606",
+          "url": "https://www.wikidata.org/wiki/Q28798606"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28798606"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2036892/",
+      "name": "Hohhot",
+      "latitude": 40.81056,
+      "longitude": 111.65222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41079"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036892",
+          "url": "https://www.geonames.org/2036892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q535534",
+          "url": "https://www.wikidata.org/wiki/Q535534"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q535534"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808176/",
+      "name": "Hong’an",
+      "latitude": 28.50228,
+      "longitude": 109.26661,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11725"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808176",
+          "url": "https://www.geonames.org/1808176"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11146765",
+          "url": "https://www.wikidata.org/wiki/Q11146765"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11146765"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1807234/",
+      "name": "Huangshi",
+      "latitude": 30.24706,
+      "longitude": 115.04814,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46862"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1807234",
+          "url": "https://www.geonames.org/1807234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71204",
+          "url": "https://www.wikidata.org/wiki/Q71204"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q71204"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1806776/",
+      "name": "Huizhou",
+      "latitude": 23.11147,
+      "longitude": 114.41523,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806776",
+          "url": "https://www.geonames.org/1806776"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59173",
+          "url": "https://www.wikidata.org/wiki/Q59173"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q59173"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1806535/",
+      "name": "Huzhou",
+      "latitude": 30.8703,
+      "longitude": 120.0933,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806535",
+          "url": "https://www.geonames.org/1806535"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42664",
+          "url": "https://www.wikidata.org/wiki/Q42664"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42664"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2036581/",
+      "name": "Jiamusi",
+      "latitude": 46.79711,
+      "longitude": 130.31118,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19206"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036581",
+          "url": "https://www.geonames.org/2036581"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29003",
+          "url": "https://www.wikidata.org/wiki/Q29003"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q29003"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7373656/",
+      "name": "Jiangxi",
+      "latitude": 33.99934,
+      "longitude": 105.19994,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42392"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7373656",
+          "url": "https://www.geonames.org/7373656"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10943512",
+          "url": "https://www.wikidata.org/wiki/Q10943512"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10943512"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805987/",
+      "name": "Jiaozuo",
+      "latitude": 35.23925,
+      "longitude": 113.23914,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1805987",
+          "url": "https://www.geonames.org/1805987"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q404429",
+          "url": "https://www.wikidata.org/wiki/Q404429"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q404429"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805953/",
+      "name": "Jiaxing",
+      "latitude": 30.7522,
+      "longitude": 120.75,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1805953",
+          "url": "https://www.geonames.org/1805953"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58178",
+          "url": "https://www.wikidata.org/wiki/Q58178"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q58178"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797121/",
+      "name": "Jieyang",
+      "latitude": 23.5418,
+      "longitude": 116.36581,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1797121",
+          "url": "https://www.geonames.org/1797121"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26323",
+          "url": "https://www.wikidata.org/wiki/Q26323"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26323"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2036502/",
+      "name": "Jilin",
+      "latitude": 43.84652,
+      "longitude": 126.5608,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036502",
+          "url": "https://www.geonames.org/2036502"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q92277",
+          "url": "https://www.wikidata.org/wiki/Q92277"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q92277"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805753/",
+      "name": "Jinan",
+      "latitude": 36.66833,
+      "longitude": 116.99722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1805753",
+          "url": "https://www.geonames.org/1805753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170247",
+          "url": "https://www.wikidata.org/wiki/Q170247"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170247"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805680/",
+      "name": "Jingdezhen",
+      "latitude": 29.2947,
+      "longitude": 117.20789,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57052"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1805680",
+          "url": "https://www.geonames.org/1805680"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28794437",
+          "url": "https://www.wikidata.org/wiki/Q28794437"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28794437"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805528/",
+      "name": "Jinhua",
+      "latitude": 29.10678,
+      "longitude": 119.64421,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1805528",
+          "url": "https://www.geonames.org/1805528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58210",
+          "url": "https://www.wikidata.org/wiki/Q58210"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q58210"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8389504/",
+      "name": "Jinrongjie",
+      "latitude": 39.91222,
+      "longitude": 116.35615,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q956"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8389504",
+          "url": "https://www.geonames.org/8389504"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2036427/",
+      "name": "Jinzhou",
+      "latitude": 41.10778,
+      "longitude": 121.14167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036427",
+          "url": "https://www.geonames.org/2036427"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28996",
+          "url": "https://www.wikidata.org/wiki/Q28996"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28996"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1804879/",
+      "name": "Kaifeng",
+      "latitude": 34.7986,
+      "longitude": 114.30742,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1804879",
+          "url": "https://www.geonames.org/1804879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208471",
+          "url": "https://www.wikidata.org/wiki/Q208471"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208471"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1804651/",
+      "name": "Kunming",
+      "latitude": 25.03889,
+      "longitude": 102.71833,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43194"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1804651",
+          "url": "https://www.geonames.org/1804651"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182852",
+          "url": "https://www.wikidata.org/wiki/Q182852"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q182852"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1804540/",
+      "name": "Langfang",
+      "latitude": 39.52079,
+      "longitude": 116.71471,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1804540",
+          "url": "https://www.geonames.org/1804540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28794536",
+          "url": "https://www.wikidata.org/wiki/Q28794536"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28794536"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1804430/",
+      "name": "Lanzhou",
+      "latitude": 36.05701,
+      "longitude": 103.83987,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42392"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1804430",
+          "url": "https://www.geonames.org/1804430"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183584",
+          "url": "https://www.wikidata.org/wiki/Q183584"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q183584"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1803834/",
+      "name": "Liaocheng",
+      "latitude": 36.45064,
+      "longitude": 116.00247,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1803834",
+          "url": "https://www.geonames.org/1803834"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q373564",
+          "url": "https://www.wikidata.org/wiki/Q373564"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q373564"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1802788/",
+      "name": "Licheng",
+      "latitude": 31.42813,
+      "longitude": 119.48353,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1802788",
+          "url": "https://www.geonames.org/1802788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49279113",
+          "url": "https://www.wikidata.org/wiki/Q49279113"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49279113"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1803318/",
+      "name": "Linyi",
+      "latitude": 35.06306,
+      "longitude": 118.34278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1803318",
+          "url": "https://www.geonames.org/1803318"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q373346",
+          "url": "https://www.wikidata.org/wiki/Q373346"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q373346"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1803594/",
+      "name": "Lin’an",
+      "latitude": 30.23583,
+      "longitude": 119.71806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1803594",
+          "url": "https://www.geonames.org/1803594"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1022464",
+          "url": "https://www.wikidata.org/wiki/Q1022464"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1022464"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1803245/",
+      "name": "Lishui",
+      "latitude": 28.46042,
+      "longitude": 119.91029,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1803245",
+          "url": "https://www.geonames.org/1803245"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28794623",
+          "url": "https://www.wikidata.org/wiki/Q28794623"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28794623"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1802787/",
+      "name": "Liyang",
+      "latitude": 31.71772,
+      "longitude": 118.35731,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q40956"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1802787",
+          "url": "https://www.geonames.org/1802787"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10910872",
+          "url": "https://www.wikidata.org/wiki/Q10910872"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10910872"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1801982/",
+      "name": "Luocheng",
+      "latitude": 30.98021,
+      "longitude": 104.28081,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1801982",
+          "url": "https://www.geonames.org/1801982"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q607961",
+          "url": "https://www.wikidata.org/wiki/Q607961"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q607961"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1801792/",
+      "name": "Luoyang",
+      "latitude": 34.67345,
+      "longitude": 112.43684,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1801792",
+          "url": "https://www.geonames.org/1801792"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187136",
+          "url": "https://www.wikidata.org/wiki/Q187136"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q187136"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1801640/",
+      "name": "Luzhou",
+      "latitude": 28.8903,
+      "longitude": 105.42575,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1801640",
+          "url": "https://www.geonames.org/1801640"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q425492",
+          "url": "https://www.wikidata.org/wiki/Q425492"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q425492"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1801180/",
+      "name": "Maoming",
+      "latitude": 21.66625,
+      "longitude": 110.91364,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1801180",
+          "url": "https://www.geonames.org/1801180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38927",
+          "url": "https://www.wikidata.org/wiki/Q38927"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q38927"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1800627/",
+      "name": "Mianyang",
+      "latitude": 31.46784,
+      "longitude": 104.68168,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1800627",
+          "url": "https://www.geonames.org/1800627"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q426130",
+          "url": "https://www.wikidata.org/wiki/Q426130"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q426130"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791587/",
+      "name": "Mingzhou",
+      "latitude": 36.98013,
+      "longitude": 115.26199,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791587",
+          "url": "https://www.geonames.org/1791587"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1800480/",
+      "name": "Minhang",
+      "latitude": 31.10881,
+      "longitude": 121.37471,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1800480",
+          "url": "https://www.geonames.org/1800480"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1800163/",
+      "name": "Nanchang",
+      "latitude": 28.68396,
+      "longitude": 115.85306,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57052"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1800163",
+          "url": "https://www.geonames.org/1800163"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28794779",
+          "url": "https://www.wikidata.org/wiki/Q28794779"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28794779"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1800146/",
+      "name": "Nanchong",
+      "latitude": 30.79508,
+      "longitude": 106.08473,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1800146",
+          "url": "https://www.geonames.org/1800146"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q426996",
+          "url": "https://www.wikidata.org/wiki/Q426996"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q426996"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/",
+      "name": "Nanjing",
+      "latitude": 32.06167,
+      "longitude": 118.77778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1799962",
+          "url": "https://www.geonames.org/1799962"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16666",
+          "url": "https://www.wikidata.org/wiki/Q16666"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16666"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799869/",
+      "name": "Nanning",
+      "latitude": 22.81667,
+      "longitude": 108.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1799869",
+          "url": "https://www.geonames.org/1799869"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179608",
+          "url": "https://www.wikidata.org/wiki/Q179608"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q179608"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7001398/",
+      "name": "Nanshan Residential",
+      "latitude": 22.53334,
+      "longitude": 113.92978,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7001398",
+          "url": "https://www.geonames.org/7001398"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49357316",
+          "url": "https://www.wikidata.org/wiki/Q49357316"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49357316"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799722/",
+      "name": "Nantong",
+      "latitude": 32.03028,
+      "longitude": 120.87472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1799722",
+          "url": "https://www.geonames.org/1799722"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57947",
+          "url": "https://www.wikidata.org/wiki/Q57947"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q57947"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799397/",
+      "name": "Ningbo",
+      "latitude": 29.87819,
+      "longitude": 121.54945,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1799397",
+          "url": "https://www.geonames.org/1799397"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42780",
+          "url": "https://www.wikidata.org/wiki/Q42780"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42780"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1806097/",
+      "name": "Ningde",
+      "latitude": 26.66167,
+      "longitude": 119.52278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806097",
+          "url": "https://www.geonames.org/1806097"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68919",
+          "url": "https://www.wikidata.org/wiki/Q68919"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68919"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6929460/",
+      "name": "Panzhihua",
+      "latitude": 26.58509,
+      "longitude": 101.71276,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6929460",
+          "url": "https://www.geonames.org/6929460"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q425415",
+          "url": "https://www.wikidata.org/wiki/Q425415"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q425415"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1798524/",
+      "name": "Pudong",
+      "latitude": 31.23995,
+      "longitude": 121.50094,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1798524",
+          "url": "https://www.geonames.org/1798524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49275241",
+          "url": "https://www.wikidata.org/wiki/Q49275241"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49275241"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797929/",
+      "name": "Qingdao",
+      "latitude": 36.06488,
+      "longitude": 120.38042,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1797929",
+          "url": "https://www.geonames.org/1797929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170322",
+          "url": "https://www.wikidata.org/wiki/Q170322"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170322"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797595/",
+      "name": "Qinhuangdao",
+      "latitude": 39.94104,
+      "longitude": 119.58936,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1797595",
+          "url": "https://www.geonames.org/1797595"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58560",
+          "url": "https://www.wikidata.org/wiki/Q58560"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q58560"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797353/",
+      "name": "Quanzhou",
+      "latitude": 24.91389,
+      "longitude": 118.58583,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1797353",
+          "url": "https://www.geonames.org/1797353"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68695",
+          "url": "https://www.wikidata.org/wiki/Q68695"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68695"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797333/",
+      "name": "Qufu",
+      "latitude": 35.59667,
+      "longitude": 116.99111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1797333",
+          "url": "https://www.geonames.org/1797333"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210287",
+          "url": "https://www.wikidata.org/wiki/Q210287"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210287"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797318/",
+      "name": "Qujing",
+      "latitude": 25.48333,
+      "longitude": 103.78333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43194"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1797318",
+          "url": "https://www.geonames.org/1797318"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q496405",
+          "url": "https://www.wikidata.org/wiki/Q496405"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q496405"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796556/",
+      "name": "Sanya",
+      "latitude": 18.25435,
+      "longitude": 109.50947,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42200"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1796556",
+          "url": "https://www.geonames.org/1796556"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q319804",
+          "url": "https://www.wikidata.org/wiki/Q319804"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q319804"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/",
+      "name": "Shanghai",
+      "latitude": 31.22222,
+      "longitude": 121.45806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1796236",
+          "url": "https://www.geonames.org/1796236"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q8686",
+          "url": "https://www.wikidata.org/wiki/Q8686"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q8686"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787858/",
+      "name": "Shangrao",
+      "latitude": 28.45179,
+      "longitude": 117.94287,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57052"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787858",
+          "url": "https://www.geonames.org/1787858"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795060",
+          "url": "https://www.wikidata.org/wiki/Q28795060"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795060"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795940/",
+      "name": "Shantou",
+      "latitude": 23.35489,
+      "longitude": 116.67876,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1795940",
+          "url": "https://www.geonames.org/1795940"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795928/",
+      "name": "Shanwei",
+      "latitude": 22.78199,
+      "longitude": 115.3475,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1795928",
+          "url": "https://www.geonames.org/1795928"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795072",
+          "url": "https://www.wikidata.org/wiki/Q28795072"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795072"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795855/",
+      "name": "Shaoxing",
+      "latitude": 30.00237,
+      "longitude": 120.57864,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1795855",
+          "url": "https://www.geonames.org/1795855"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42666",
+          "url": "https://www.wikidata.org/wiki/Q42666"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42666"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034937/",
+      "name": "Shenyang",
+      "latitude": 41.79222,
+      "longitude": 123.43278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2034937",
+          "url": "https://www.geonames.org/2034937"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11720",
+          "url": "https://www.wikidata.org/wiki/Q11720"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11720"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795565/",
+      "name": "Shenzhen",
+      "latitude": 22.54554,
+      "longitude": 114.0683,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1795565",
+          "url": "https://www.geonames.org/1795565"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795105",
+          "url": "https://www.wikidata.org/wiki/Q28795105"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795105"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1529195/",
+      "name": "Shihezi",
+      "latitude": 44.3023,
+      "longitude": 86.03694,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q34800"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1529195",
+          "url": "https://www.geonames.org/1529195"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14164177",
+          "url": "https://www.wikidata.org/wiki/Q14164177"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q14164177"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795270/",
+      "name": "Shijiazhuang",
+      "latitude": 38.04139,
+      "longitude": 114.47861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1795270",
+          "url": "https://www.geonames.org/1795270"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795121",
+          "url": "https://www.wikidata.org/wiki/Q28795121"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795121"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1794903/",
+      "name": "Shiyan",
+      "latitude": 32.6475,
+      "longitude": 110.77806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46862"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1794903",
+          "url": "https://www.geonames.org/1794903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71227",
+          "url": "https://www.wikidata.org/wiki/Q71227"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q71227"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034714/",
+      "name": "Siping",
+      "latitude": 43.16143,
+      "longitude": 124.37785,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2034714",
+          "url": "https://www.geonames.org/2034714"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q92297",
+          "url": "https://www.wikidata.org/wiki/Q92297"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q92297"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1886760/",
+      "name": "Suzhou",
+      "latitude": 31.30408,
+      "longitude": 120.59538,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1886760",
+          "url": "https://www.geonames.org/1886760"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42622",
+          "url": "https://www.wikidata.org/wiki/Q42622"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42622"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793703/",
+      "name": "Taicang",
+      "latitude": 31.44778,
+      "longitude": 121.09389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1793703",
+          "url": "https://www.geonames.org/1793703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q61985",
+          "url": "https://www.wikidata.org/wiki/Q61985"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q61985"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793511/",
+      "name": "Taiyuan",
+      "latitude": 37.86944,
+      "longitude": 112.56028,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46913"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1793511",
+          "url": "https://www.geonames.org/1793511"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q72778",
+          "url": "https://www.wikidata.org/wiki/Q72778"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q72778"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793724/",
+      "name": "Tai’an",
+      "latitude": 36.18528,
+      "longitude": 117.12,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1793724",
+          "url": "https://www.geonames.org/1793724"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q217681",
+          "url": "https://www.wikidata.org/wiki/Q217681"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q217681"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793346/",
+      "name": "Tangshan",
+      "latitude": 39.64381,
+      "longitude": 118.18319,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q21208"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1793346",
+          "url": "https://www.geonames.org/1793346"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795216",
+          "url": "https://www.wikidata.org/wiki/Q28795216"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795216"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1792947/",
+      "name": "Tianjin",
+      "latitude": 39.14222,
+      "longitude": 117.17667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1792947",
+          "url": "https://www.geonames.org/1792947"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280798",
+          "url": "https://www.wikidata.org/wiki/Q49280798"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280798"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1792892/",
+      "name": "Tianshui",
+      "latitude": 34.57952,
+      "longitude": 105.74238,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42392"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1792892",
+          "url": "https://www.geonames.org/1792892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795232",
+          "url": "https://www.wikidata.org/wiki/Q28795232"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795232"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034400/",
+      "name": "Tongliao",
+      "latitude": 43.6125,
+      "longitude": 122.26528,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41079"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2034400",
+          "url": "https://www.geonames.org/2034400"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q570884",
+          "url": "https://www.wikidata.org/wiki/Q570884"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q570884"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787824/",
+      "name": "Tongshan",
+      "latitude": 34.18045,
+      "longitude": 117.15707,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787824",
+          "url": "https://www.geonames.org/1787824"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57719",
+          "url": "https://www.wikidata.org/wiki/Q57719"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q57719"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8411565/",
+      "name": "Wanghailou",
+      "latitude": 39.15954,
+      "longitude": 117.20338,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11736"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8411565",
+          "url": "https://www.geonames.org/8411565"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791681/",
+      "name": "Weifang",
+      "latitude": 36.71,
+      "longitude": 119.10194,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791681",
+          "url": "https://www.geonames.org/1791681"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q217698",
+          "url": "https://www.wikidata.org/wiki/Q217698"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q217698"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791673/",
+      "name": "Weihai",
+      "latitude": 37.50914,
+      "longitude": 122.11356,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791673",
+          "url": "https://www.geonames.org/1791673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q373023",
+          "url": "https://www.wikidata.org/wiki/Q373023"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q373023"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791544/",
+      "name": "Wenchang",
+      "latitude": 19.55158,
+      "longitude": 110.80279,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q42200"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791544",
+          "url": "https://www.geonames.org/1791544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q997767",
+          "url": "https://www.wikidata.org/wiki/Q997767"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q997767"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791388/",
+      "name": "Wenzhou",
+      "latitude": 27.99942,
+      "longitude": 120.66682,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791388",
+          "url": "https://www.geonames.org/1791388"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42635",
+          "url": "https://www.wikidata.org/wiki/Q42635"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42635"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791247/",
+      "name": "Wuhan",
+      "latitude": 30.58333,
+      "longitude": 114.26667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46862"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791247",
+          "url": "https://www.geonames.org/1791247"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11746",
+          "url": "https://www.wikidata.org/wiki/Q11746"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11746"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791236/",
+      "name": "Wuhu",
+      "latitude": 31.35259,
+      "longitude": 118.42947,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q40956"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1791236",
+          "url": "https://www.geonames.org/1791236"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q359990",
+          "url": "https://www.wikidata.org/wiki/Q359990"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q359990"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790923/",
+      "name": "Wuxi",
+      "latitude": 31.56887,
+      "longitude": 120.28857,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790923",
+          "url": "https://www.geonames.org/1790923"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42651",
+          "url": "https://www.wikidata.org/wiki/Q42651"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42651"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790902/",
+      "name": "Wuxi Shi",
+      "latitude": 31.44669,
+      "longitude": 120.20944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790902",
+          "url": "https://www.geonames.org/1790902"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795350",
+          "url": "https://www.wikidata.org/wiki/Q28795350"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795350"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790645/",
+      "name": "Xiamen",
+      "latitude": 24.47979,
+      "longitude": 118.08187,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q41705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790645",
+          "url": "https://www.geonames.org/1790645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68744",
+          "url": "https://www.wikidata.org/wiki/Q68744"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68744"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790492/",
+      "name": "Xiangtan",
+      "latitude": 27.85,
+      "longitude": 112.9,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45761"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790492",
+          "url": "https://www.geonames.org/1790492"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28795380",
+          "url": "https://www.wikidata.org/wiki/Q28795380"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28795380"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790587/",
+      "name": "Xiangyang",
+      "latitude": 32.0422,
+      "longitude": 112.14479,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46862"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790587",
+          "url": "https://www.geonames.org/1790587"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71284",
+          "url": "https://www.wikidata.org/wiki/Q71284"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q71284"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790353/",
+      "name": "Xianyang",
+      "latitude": 34.33778,
+      "longitude": 108.70261,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47974"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790353",
+          "url": "https://www.geonames.org/1790353"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q497341",
+          "url": "https://www.wikidata.org/wiki/Q497341"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q497341"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790254/",
+      "name": "Xiaogan",
+      "latitude": 30.92689,
+      "longitude": 113.92221,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46862"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790254",
+          "url": "https://www.geonames.org/1790254"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71339",
+          "url": "https://www.wikidata.org/wiki/Q71339"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q71339"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2033766/",
+      "name": "Xingcheng",
+      "latitude": 40.61667,
+      "longitude": 120.71667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2033766",
+          "url": "https://www.geonames.org/2033766"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1375638",
+          "url": "https://www.wikidata.org/wiki/Q1375638"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1375638"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1788852/",
+      "name": "Xining",
+      "latitude": 36.62554,
+      "longitude": 101.75739,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45833"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1788852",
+          "url": "https://www.geonames.org/1788852"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q69060",
+          "url": "https://www.wikidata.org/wiki/Q69060"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q69060"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1788572/",
+      "name": "Xinxiang",
+      "latitude": 35.19033,
+      "longitude": 113.80151,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1788572",
+          "url": "https://www.geonames.org/1788572"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49279215",
+          "url": "https://www.wikidata.org/wiki/Q49279215"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49279215"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8403878/",
+      "name": "Xinxiang",
+      "latitude": 30.49999,
+      "longitude": 108.27278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11725"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8403878",
+          "url": "https://www.geonames.org/8403878"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13657873",
+          "url": "https://www.wikidata.org/wiki/Q13657873"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13657873"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1788571/",
+      "name": "Xinxiang Shi",
+      "latitude": 35.23333,
+      "longitude": 114.15,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1788571",
+          "url": "https://www.geonames.org/1788571"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q404362",
+          "url": "https://www.wikidata.org/wiki/Q404362"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q404362"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/",
+      "name": "Xi’an",
+      "latitude": 34.25833,
+      "longitude": 108.92861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47974"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790630",
+          "url": "https://www.geonames.org/1790630"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5826",
+          "url": "https://www.wikidata.org/wiki/Q5826"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5826"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10630003/",
+      "name": "Xuzhou",
+      "latitude": 34.20442,
+      "longitude": 117.28386,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10630003",
+          "url": "https://www.geonames.org/10630003"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31856553",
+          "url": "https://www.wikidata.org/wiki/Q31856553"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31856553"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787746/",
+      "name": "Yancheng",
+      "latitude": 33.3575,
+      "longitude": 120.1573,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787746",
+          "url": "https://www.geonames.org/1787746"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49631287",
+          "url": "https://www.wikidata.org/wiki/Q49631287"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49631287"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787458/",
+      "name": "Yangling",
+      "latitude": 34.27173,
+      "longitude": 108.07891,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q47974"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787458",
+          "url": "https://www.geonames.org/1787458"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1201570",
+          "url": "https://www.wikidata.org/wiki/Q1201570"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1201570"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787375/",
+      "name": "Yangpu",
+      "latitude": 31.26193,
+      "longitude": 121.51904,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787375",
+          "url": "https://www.geonames.org/1787375"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787227/",
+      "name": "Yangzhou",
+      "latitude": 32.39722,
+      "longitude": 119.43583,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787227",
+          "url": "https://www.geonames.org/1787227"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57906",
+          "url": "https://www.wikidata.org/wiki/Q57906"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q57906"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1787093/",
+      "name": "Yantai",
+      "latitude": 37.47649,
+      "longitude": 121.44081,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1787093",
+          "url": "https://www.geonames.org/1787093"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210493",
+          "url": "https://www.wikidata.org/wiki/Q210493"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210493"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1786764/",
+      "name": "Yichang",
+      "latitude": 30.71444,
+      "longitude": 111.28472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46862"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1786764",
+          "url": "https://www.geonames.org/1786764"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71266",
+          "url": "https://www.wikidata.org/wiki/Q71266"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q71266"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1786657/",
+      "name": "Yinchuan",
+      "latitude": 38.46806,
+      "longitude": 106.27306,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57448"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1786657",
+          "url": "https://www.geonames.org/1786657"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211243",
+          "url": "https://www.wikidata.org/wiki/Q211243"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q211243"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1784658/",
+      "name": "Zhengzhou",
+      "latitude": 34.75778,
+      "longitude": 113.64861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1784658",
+          "url": "https://www.geonames.org/1784658"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30340",
+          "url": "https://www.wikidata.org/wiki/Q30340"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30340"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1784642/",
+      "name": "Zhenjiang",
+      "latitude": 32.21086,
+      "longitude": 119.45508,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16963"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1784642",
+          "url": "https://www.geonames.org/1784642"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57958",
+          "url": "https://www.wikidata.org/wiki/Q57958"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q57958"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6986104/",
+      "name": "Zhongshan",
+      "latitude": 22.52306,
+      "longitude": 113.37912,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6986104",
+          "url": "https://www.geonames.org/6986104"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295387",
+          "url": "https://www.wikidata.org/wiki/Q49295387"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295387"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1784130/",
+      "name": "Zhoukou",
+      "latitude": 33.63333,
+      "longitude": 114.63333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43684"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1784130",
+          "url": "https://www.geonames.org/1784130"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q198061",
+          "url": "https://www.wikidata.org/wiki/Q198061"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q198061"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1886762/",
+      "name": "Zhoushan",
+      "latitude": 29.98869,
+      "longitude": 122.20488,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q16967"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1886762",
+          "url": "https://www.geonames.org/1886762"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58324",
+          "url": "https://www.wikidata.org/wiki/Q58324"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q58324"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790437/",
+      "name": "Zhuhai",
+      "latitude": 22.27694,
+      "longitude": 113.56778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q15175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1790437",
+          "url": "https://www.geonames.org/1790437"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59095",
+          "url": "https://www.wikidata.org/wiki/Q59095"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q59095"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1783763/",
+      "name": "Zhuzhou",
+      "latitude": 27.83333,
+      "longitude": 113.15,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45761"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1783763",
+          "url": "https://www.geonames.org/1783763"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q198266",
+          "url": "https://www.wikidata.org/wiki/Q198266"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q198266"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1785286/",
+      "name": "Zibo",
+      "latitude": 36.79056,
+      "longitude": 118.06333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43407"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1785286",
+          "url": "https://www.geonames.org/1785286"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q198370",
+          "url": "https://www.wikidata.org/wiki/Q198370"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q198370"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1783745/",
+      "name": "Zigong",
+      "latitude": 29.34162,
+      "longitude": 104.77689,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1783745",
+          "url": "https://www.geonames.org/1783745"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29015",
+          "url": "https://www.wikidata.org/wiki/Q29015"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q29015"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1529102/",
+      "name": "Ürümqi",
+      "latitude": 43.80096,
+      "longitude": 87.60046,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q34800"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q148"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1529102",
+          "url": "https://www.geonames.org/1529102"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16959",
+          "url": "https://www.wikidata.org/wiki/Q16959"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16959"
+      }
+    }
+  ]
+}

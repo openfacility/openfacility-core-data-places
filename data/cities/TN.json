@@ -1,0 +1,316 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2472706/",
+      "name": "Bizerte",
+      "latitude": 37.27442,
+      "longitude": 9.87391,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q241129"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2472706",
+          "url": "https://www.geonames.org/2472706"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189546",
+          "url": "https://www.wikidata.org/wiki/Q189546"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q189546"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2468369/",
+      "name": "Gabès",
+      "latitude": 33.88146,
+      "longitude": 10.0982,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q242263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2468369",
+          "url": "https://www.geonames.org/2468369"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q215661",
+          "url": "https://www.wikidata.org/wiki/Q215661"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q215661"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2470588/",
+      "name": "Hammam-Lif",
+      "latitude": 36.72866,
+      "longitude": 10.34163,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q238555"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2470588",
+          "url": "https://www.geonames.org/2470588"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1573684",
+          "url": "https://www.wikidata.org/wiki/Q1573684"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1573684"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2473493/",
+      "name": "Monastir",
+      "latitude": 35.77799,
+      "longitude": 10.82617,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q318102"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2473493",
+          "url": "https://www.geonames.org/2473493"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208715",
+          "url": "https://www.wikidata.org/wiki/Q208715"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208715"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2468579/",
+      "name": "Nabeul",
+      "latitude": 36.45606,
+      "longitude": 10.73763,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q328145"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2468579",
+          "url": "https://www.geonames.org/2468579"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867615",
+          "url": "https://www.wikidata.org/wiki/Q867615"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q867615"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2467344/",
+      "name": "Salammbô",
+      "latitude": 36.84196,
+      "longitude": 10.32274,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q328109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2467344",
+          "url": "https://www.geonames.org/2467344"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2467454/",
+      "name": "Sfax",
+      "latitude": 34.74056,
+      "longitude": 10.76028,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q241145"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2467454",
+          "url": "https://www.geonames.org/2467454"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46325",
+          "url": "https://www.wikidata.org/wiki/Q46325"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q46325"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2464953/",
+      "name": "Soliman",
+      "latitude": 36.69639,
+      "longitude": 10.49167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q328145"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464953",
+          "url": "https://www.geonames.org/2464953"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q726858",
+          "url": "https://www.wikidata.org/wiki/Q726858"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q726858"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2464915/",
+      "name": "Sousse",
+      "latitude": 35.82539,
+      "longitude": 10.63699,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q276565"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464915",
+          "url": "https://www.geonames.org/2464915"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180717",
+          "url": "https://www.wikidata.org/wiki/Q180717"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q180717"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2464470/",
+      "name": "Tunis",
+      "latitude": 36.81897,
+      "longitude": 10.16579,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q328109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q948"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2464470",
+          "url": "https://www.geonames.org/2464470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3572",
+          "url": "https://www.wikidata.org/wiki/Q3572"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3572"
+      }
+    }
+  ]
+}

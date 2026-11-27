@@ -1,0 +1,997 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2624886/",
+      "name": "Aalborg",
+      "latitude": 57.048,
+      "longitude": 9.9187,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26067"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2624886",
+          "url": "https://www.geonames.org/2624886"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25410",
+          "url": "https://www.wikidata.org/wiki/Q25410"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25410"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2624341/",
+      "name": "Ballerup",
+      "latitude": 55.73165,
+      "longitude": 12.36328,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2624341",
+          "url": "https://www.geonames.org/2624341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28143",
+          "url": "https://www.wikidata.org/wiki/Q28143"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28143"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2623340/",
+      "name": "Brøndbyvester",
+      "latitude": 55.6455,
+      "longitude": 12.41008,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2623340",
+          "url": "https://www.geonames.org/2623340"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q979259",
+          "url": "https://www.wikidata.org/wiki/Q979259"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q979259"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/",
+      "name": "Copenhagen",
+      "latitude": 55.67594,
+      "longitude": 12.56553,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2618425",
+          "url": "https://www.geonames.org/2618425"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1748",
+          "url": "https://www.wikidata.org/wiki/Q1748"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1748"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2620473/",
+      "name": "Elsinore",
+      "latitude": 56.03606,
+      "longitude": 12.6136,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2620473",
+          "url": "https://www.geonames.org/2620473"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26881",
+          "url": "https://www.wikidata.org/wiki/Q26881"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26881"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2622447/",
+      "name": "Esbjerg",
+      "latitude": 55.47028,
+      "longitude": 8.45187,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2622447",
+          "url": "https://www.geonames.org/2622447"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26234",
+          "url": "https://www.wikidata.org/wiki/Q26234"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26234"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2622306/",
+      "name": "Farum",
+      "latitude": 55.80858,
+      "longitude": 12.36066,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2622306",
+          "url": "https://www.geonames.org/2622306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3554742",
+          "url": "https://www.wikidata.org/wiki/Q3554742"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3554742"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2621942/",
+      "name": "Frederiksberg",
+      "latitude": 55.67938,
+      "longitude": 12.53463,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2621942",
+          "url": "https://www.geonames.org/2621942"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30096",
+          "url": "https://www.wikidata.org/wiki/Q30096"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30096"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2621912/",
+      "name": "Frederikssund",
+      "latitude": 55.83956,
+      "longitude": 12.06896,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2621912",
+          "url": "https://www.geonames.org/2621912"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3223801",
+          "url": "https://www.wikidata.org/wiki/Q3223801"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3223801"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2621356/",
+      "name": "Glostrup",
+      "latitude": 55.6666,
+      "longitude": 12.40377,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2621356",
+          "url": "https://www.geonames.org/2621356"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3226599",
+          "url": "https://www.wikidata.org/wiki/Q3226599"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3226599"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2620431/",
+      "name": "Herlev",
+      "latitude": 55.72366,
+      "longitude": 12.43998,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2620431",
+          "url": "https://www.geonames.org/2620431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3646715",
+          "url": "https://www.wikidata.org/wiki/Q3646715"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3646715"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2619528/",
+      "name": "Hvidovre",
+      "latitude": 55.64297,
+      "longitude": 12.47708,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2619528",
+          "url": "https://www.geonames.org/2619528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3590079",
+          "url": "https://www.wikidata.org/wiki/Q3590079"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3590079"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2619856/",
+      "name": "Hørsholm",
+      "latitude": 55.88098,
+      "longitude": 12.50111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2619856",
+          "url": "https://www.geonames.org/2619856"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20835",
+          "url": "https://www.wikidata.org/wiki/Q20835"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20835"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2619216/",
+      "name": "Jyllinge",
+      "latitude": 55.75295,
+      "longitude": 12.10315,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26589"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2619216",
+          "url": "https://www.geonames.org/2619216"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2546789",
+          "url": "https://www.wikidata.org/wiki/Q2546789"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2546789"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2619068/",
+      "name": "Karup",
+      "latitude": 56.30673,
+      "longitude": 9.16835,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26586"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2619068",
+          "url": "https://www.geonames.org/2619068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1734691",
+          "url": "https://www.wikidata.org/wiki/Q1734691"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1734691"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618468/",
+      "name": "Kongens Lyngby",
+      "latitude": 55.77044,
+      "longitude": 12.50378,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2618468",
+          "url": "https://www.geonames.org/2618468"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2239",
+          "url": "https://www.wikidata.org/wiki/Q2239"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2239"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618091/",
+      "name": "Kvistgård",
+      "latitude": 55.99348,
+      "longitude": 12.50446,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2618091",
+          "url": "https://www.geonames.org/2618091"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2236093",
+          "url": "https://www.wikidata.org/wiki/Q2236093"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2236093"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618415/",
+      "name": "Køge",
+      "latitude": 55.45802,
+      "longitude": 12.18214,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26589"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2618415",
+          "url": "https://www.geonames.org/2618415"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21184",
+          "url": "https://www.wikidata.org/wiki/Q21184"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q21184"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2617112/",
+      "name": "Måløv",
+      "latitude": 55.75528,
+      "longitude": 12.32327,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2617112",
+          "url": "https://www.geonames.org/2617112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6950010",
+          "url": "https://www.wikidata.org/wiki/Q6950010"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6950010"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2616176/",
+      "name": "Nordborg",
+      "latitude": 55.05732,
+      "longitude": 9.7408,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2616176",
+          "url": "https://www.geonames.org/2616176"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1997687",
+          "url": "https://www.wikidata.org/wiki/Q1997687"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1997687"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2615876/",
+      "name": "Odense",
+      "latitude": 55.39594,
+      "longitude": 10.38831,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2615876",
+          "url": "https://www.geonames.org/2615876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25331",
+          "url": "https://www.wikidata.org/wiki/Q25331"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25331"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2614764/",
+      "name": "Ringsted",
+      "latitude": 55.4426,
+      "longitude": 11.79011,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26589"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2614764",
+          "url": "https://www.geonames.org/2614764"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q283658",
+          "url": "https://www.wikidata.org/wiki/Q283658"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q283658"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2614481/",
+      "name": "Roskilde",
+      "latitude": 55.64152,
+      "longitude": 12.08035,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26589"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2614481",
+          "url": "https://www.geonames.org/2614481"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26563",
+          "url": "https://www.wikidata.org/wiki/Q26563"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26563"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2614600/",
+      "name": "Rødovre",
+      "latitude": 55.68062,
+      "longitude": 12.45373,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2614600",
+          "url": "https://www.geonames.org/2614600"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28230",
+          "url": "https://www.wikidata.org/wiki/Q28230"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28230"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2613102/",
+      "name": "Sønderborg",
+      "latitude": 54.90896,
+      "longitude": 9.78917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2613102",
+          "url": "https://www.geonames.org/2613102"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21179",
+          "url": "https://www.wikidata.org/wiki/Q21179"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q21179"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2611828/",
+      "name": "Taastrup",
+      "latitude": 55.65006,
+      "longitude": 12.3016,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2611828",
+          "url": "https://www.geonames.org/2611828"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20999",
+          "url": "https://www.wikidata.org/wiki/Q20999"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20999"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2611862/",
+      "name": "Tårnby",
+      "latitude": 55.6303,
+      "longitude": 12.60035,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2611862",
+          "url": "https://www.geonames.org/2611862"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28173",
+          "url": "https://www.wikidata.org/wiki/Q28173"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28173"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2611852/",
+      "name": "Tårs",
+      "latitude": 57.38333,
+      "longitude": 10.11667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26067"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2611852",
+          "url": "https://www.geonames.org/2611852"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2086166",
+          "url": "https://www.wikidata.org/wiki/Q2086166"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2086166"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2610802/",
+      "name": "Valby",
+      "latitude": 55.66613,
+      "longitude": 12.51388,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2610802",
+          "url": "https://www.geonames.org/2610802"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1932118",
+          "url": "https://www.wikidata.org/wiki/Q1932118"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1932118"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2610734/",
+      "name": "Vanløse",
+      "latitude": 55.68361,
+      "longitude": 12.48713,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2610734",
+          "url": "https://www.geonames.org/2610734"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1281756",
+          "url": "https://www.wikidata.org/wiki/Q1281756"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1281756"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2624652/",
+      "name": "Århus",
+      "latitude": 56.15674,
+      "longitude": 10.21076,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26586"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q35"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2624652",
+          "url": "https://www.geonames.org/2624652"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25319",
+          "url": "https://www.wikidata.org/wiki/Q25319"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25319"
+      }
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q854",
+      "name": "Sri Lanka",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1227603",
+          "url": "https://www.geonames.org/1227603"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LKA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "144"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q854",
+          "url": "https://www.wikidata.org/wiki/Q854"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1227603/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856686",
+      "name": "Western Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1223421",
+          "url": "https://www.geonames.org/1223421"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856686",
+          "url": "https://www.wikidata.org/wiki/Q856686"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1223421/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190716",
+      "name": "Central Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1249296",
+          "url": "https://www.geonames.org/1249296"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190716",
+          "url": "https://www.wikidata.org/wiki/Q190716"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1249296/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876308",
+      "name": "Southern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1227618",
+          "url": "https://www.geonames.org/1227618"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876308",
+          "url": "https://www.wikidata.org/wiki/Q876308"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1227618/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q598745",
+      "name": "Northern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7671049",
+          "url": "https://www.geonames.org/7671049"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q598745",
+          "url": "https://www.wikidata.org/wiki/Q598745"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7671049/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1046126",
+      "name": "Eastern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8133521",
+          "url": "https://www.geonames.org/8133521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1046126",
+          "url": "https://www.wikidata.org/wiki/Q1046126"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8133521/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876339",
+      "name": "North Western Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1232860",
+          "url": "https://www.geonames.org/1232860"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876339",
+          "url": "https://www.wikidata.org/wiki/Q876339"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1232860/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1057124",
+      "name": "North Central Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1232870",
+          "url": "https://www.geonames.org/1232870"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1057124",
+          "url": "https://www.wikidata.org/wiki/Q1057124"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1232870/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876293",
+      "name": "Uva Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1225265",
+          "url": "https://www.geonames.org/1225265"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876293",
+          "url": "https://www.wikidata.org/wiki/Q876293"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1225265/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q853272",
+      "name": "Sabaragamuwa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q854"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1228435",
+          "url": "https://www.geonames.org/1228435"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LK-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q853272",
+          "url": "https://www.wikidata.org/wiki/Q853272"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1228435/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q754",
+      "name": "Trinidad and Tobago",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3573591",
+          "url": "https://www.geonames.org/3573591"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TTO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "780"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q754",
+          "url": "https://www.wikidata.org/wiki/Q754"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3573591/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q661405",
+      "name": "Arima",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3575052",
+          "url": "https://www.geonames.org/3575052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-ARI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q661405",
+          "url": "https://www.wikidata.org/wiki/Q661405"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3575052/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1444575",
+      "name": "Chaguanas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521937",
+          "url": "https://www.geonames.org/7521937"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-CHA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1444575",
+          "url": "https://www.wikidata.org/wiki/Q1444575"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521937/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2679127",
+      "name": "Couva-Tabaquite-Talparo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521938",
+          "url": "https://www.geonames.org/7521938"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-CTT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2679127",
+          "url": "https://www.wikidata.org/wiki/Q2679127"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521938/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2679107",
+      "name": "Diego Martin Regional Corporation",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521939",
+          "url": "https://www.geonames.org/7521939"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-DMN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2679107",
+          "url": "https://www.wikidata.org/wiki/Q2679107"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521939/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2487249",
+      "name": "Mayaro-Rio Claro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3574155",
+          "url": "https://www.geonames.org/3574155"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-MRC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2487249",
+          "url": "https://www.wikidata.org/wiki/Q2487249"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3574155/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2056273",
+      "name": "Penal-Debe Regional Corporation",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521941",
+          "url": "https://www.geonames.org/7521941"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-PED"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2056273",
+          "url": "https://www.wikidata.org/wiki/Q2056273"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521941/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39178",
+      "name": "Port of Spain",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3573891",
+          "url": "https://www.geonames.org/3573891"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-POS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39178",
+          "url": "https://www.wikidata.org/wiki/Q39178"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3573891/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2228167",
+      "name": "Princes Town",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521942",
+          "url": "https://www.geonames.org/7521942"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-PRT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2228167",
+          "url": "https://www.wikidata.org/wiki/Q2228167"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521942/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q786957",
+      "name": "Point Fortin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521943",
+          "url": "https://www.geonames.org/7521943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-PTF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q786957",
+          "url": "https://www.wikidata.org/wiki/Q786957"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521943/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1023712",
+      "name": "San Fernando",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3573739",
+          "url": "https://www.geonames.org/3573739"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-SFO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1023712",
+          "url": "https://www.wikidata.org/wiki/Q1023712"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3573739/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q290292",
+      "name": "Sangre Grande Regional Corporation",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521944",
+          "url": "https://www.geonames.org/7521944"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-SGE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q290292",
+          "url": "https://www.wikidata.org/wiki/Q290292"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521944/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2679119",
+      "name": "Siparia Regional Corporation",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521945",
+          "url": "https://www.geonames.org/7521945"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-SIP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2679119",
+          "url": "https://www.wikidata.org/wiki/Q2679119"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521945/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q979608",
+      "name": "San Juan–Laventille",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521946",
+          "url": "https://www.geonames.org/7521946"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-SJL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q979608",
+          "url": "https://www.wikidata.org/wiki/Q979608"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521946/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185111",
+      "name": "Tobago",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3573606",
+          "url": "https://www.geonames.org/3573606"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-TOB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185111",
+          "url": "https://www.wikidata.org/wiki/Q185111"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3573606/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1899163",
+      "name": "Tunapuna–Piarco",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q754"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521947",
+          "url": "https://www.geonames.org/7521947"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TT-TUP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1899163",
+          "url": "https://www.wikidata.org/wiki/Q1899163"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521947/"
+      }
+    }
+  ]
+}

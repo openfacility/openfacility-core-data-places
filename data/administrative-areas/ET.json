@@ -1,0 +1,414 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q115",
+      "name": "Ethiopia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:337996",
+          "url": "https://www.geonames.org/337996"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "ET"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ETH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115",
+          "url": "https://www.wikidata.org/wiki/Q115"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/337996/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3624",
+      "name": "Addis Ababa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444178",
+          "url": "https://www.geonames.org/444178"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-AA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3624",
+          "url": "https://www.wikidata.org/wiki/Q3624"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444178/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193494",
+      "name": "Afar Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444179",
+          "url": "https://www.geonames.org/444179"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-AF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193494",
+          "url": "https://www.wikidata.org/wiki/Q193494"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444179/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q203009",
+      "name": "Amhara Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444180",
+          "url": "https://www.geonames.org/444180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-AM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203009",
+          "url": "https://www.wikidata.org/wiki/Q203009"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444180/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207635",
+      "name": "Benishangul-Gumuz Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444181",
+          "url": "https://www.geonames.org/444181"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207635",
+          "url": "https://www.wikidata.org/wiki/Q207635"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444181/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193486",
+      "name": "Dire Dawa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444182",
+          "url": "https://www.geonames.org/444182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-DD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193486",
+          "url": "https://www.wikidata.org/wiki/Q193486"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444182/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207638",
+      "name": "Gambela Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444183",
+          "url": "https://www.geonames.org/444183"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207638",
+          "url": "https://www.wikidata.org/wiki/Q207638"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444183/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1033855",
+      "name": "Harari Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444184",
+          "url": "https://www.geonames.org/444184"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-HA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1033855",
+          "url": "https://www.wikidata.org/wiki/Q1033855"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444184/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202107",
+      "name": "Oromia Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444185",
+          "url": "https://www.geonames.org/444185"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-OR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202107",
+          "url": "https://www.wikidata.org/wiki/Q202107"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444185/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1070673",
+      "name": "Sidama Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299784",
+          "url": "https://www.geonames.org/8299784"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-SI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1070673",
+          "url": "https://www.wikidata.org/wiki/Q1070673"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299784/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q203193",
+      "name": "Southern Nations, Nationalities, and Peoples' Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203193",
+          "url": "https://www.wikidata.org/wiki/Q203193"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202800",
+      "name": "Somali Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444186",
+          "url": "https://www.geonames.org/444186"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202800",
+          "url": "https://www.wikidata.org/wiki/Q202800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444186/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q109788993",
+      "name": "Southwest Ethiopia Regional State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-SW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q109788993",
+          "url": "https://www.wikidata.org/wiki/Q109788993"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200127",
+      "name": "Tigray Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q115"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444187",
+          "url": "https://www.geonames.org/444187"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ET-TI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200127",
+          "url": "https://www.wikidata.org/wiki/Q200127"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444187/"
+      }
+    }
+  ]
+}

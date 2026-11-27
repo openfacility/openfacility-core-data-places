@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/616877/",
+      "name": "Ashtarak",
+      "latitude": 40.2976,
+      "longitude": 44.36152,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17915"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q399"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:616877",
+          "url": "https://www.geonames.org/616877"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39510",
+          "url": "https://www.wikidata.org/wiki/Q39510"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q39510"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/616052/",
+      "name": "Yerevan",
+      "latitude": 40.17765,
+      "longitude": 44.5126,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1953"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q399"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:616052",
+          "url": "https://www.geonames.org/616052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49755180",
+          "url": "https://www.wikidata.org/wiki/Q49755180"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49755180"
+      }
+    }
+  ]
+}

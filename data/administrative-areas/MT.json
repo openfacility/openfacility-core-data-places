@@ -1,0 +1,2082 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q233",
+      "name": "Malta",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2562770",
+          "url": "https://www.geonames.org/2562770"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MLT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233",
+          "url": "https://www.wikidata.org/wiki/Q233"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2562770/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44557",
+      "name": "Attard",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299700",
+          "url": "https://www.geonames.org/8299700"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44557",
+          "url": "https://www.wikidata.org/wiki/Q44557"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299700/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q789794",
+      "name": "Balzan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299701",
+          "url": "https://www.geonames.org/8299701"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q789794",
+          "url": "https://www.wikidata.org/wiki/Q789794"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299701/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q752346",
+      "name": "Birgu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299702",
+          "url": "https://www.geonames.org/8299702"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q752346",
+          "url": "https://www.wikidata.org/wiki/Q752346"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299702/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39583",
+      "name": "Birkirkara",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299703",
+          "url": "https://www.geonames.org/8299703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39583",
+          "url": "https://www.wikidata.org/wiki/Q39583"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299703/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q258028",
+      "name": "Birżebbuġa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299704",
+          "url": "https://www.geonames.org/8299704"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q258028",
+          "url": "https://www.wikidata.org/wiki/Q258028"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299704/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q757225",
+      "name": "Cospicua",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299705",
+          "url": "https://www.geonames.org/8299705"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q757225",
+          "url": "https://www.wikidata.org/wiki/Q757225"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299705/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q905641",
+      "name": "Dingli",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299706",
+          "url": "https://www.geonames.org/8299706"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q905641",
+          "url": "https://www.wikidata.org/wiki/Q905641"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299706/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44388",
+      "name": "Fgura",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299707",
+          "url": "https://www.geonames.org/8299707"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44388",
+          "url": "https://www.wikidata.org/wiki/Q44388"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299707/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q832807",
+      "name": "Floriana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299708",
+          "url": "https://www.geonames.org/8299708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q832807",
+          "url": "https://www.wikidata.org/wiki/Q832807"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299708/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1002742",
+      "name": "Fontana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299709",
+          "url": "https://www.geonames.org/8299709"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1002742",
+          "url": "https://www.wikidata.org/wiki/Q1002742"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299709/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1018153",
+      "name": "Gudja",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299715",
+          "url": "https://www.geonames.org/8299715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1018153",
+          "url": "https://www.wikidata.org/wiki/Q1018153"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299715/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q632097",
+      "name": "Gżira",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299716",
+          "url": "https://www.geonames.org/8299716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q632097",
+          "url": "https://www.wikidata.org/wiki/Q632097"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299716/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q761675",
+      "name": "Għajnsielem",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299710",
+          "url": "https://www.geonames.org/8299710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q761675",
+          "url": "https://www.wikidata.org/wiki/Q761675"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1026487",
+      "name": "Għarb",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299711",
+          "url": "https://www.geonames.org/8299711"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1026487",
+          "url": "https://www.wikidata.org/wiki/Q1026487"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299711/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1018111",
+      "name": "Għargħur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299712",
+          "url": "https://www.geonames.org/8299712"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1018111",
+          "url": "https://www.wikidata.org/wiki/Q1018111"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299712/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1017339",
+      "name": "Għasri",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299713",
+          "url": "https://www.geonames.org/8299713"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1017339",
+          "url": "https://www.wikidata.org/wiki/Q1017339"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299713/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q426385",
+      "name": "Għaxaq",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299714",
+          "url": "https://www.geonames.org/8299714"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q426385",
+          "url": "https://www.wikidata.org/wiki/Q426385"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299714/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q343001",
+      "name": "Ħamrun",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299717",
+          "url": "https://www.geonames.org/8299717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q343001",
+          "url": "https://www.wikidata.org/wiki/Q343001"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299717/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q304589",
+      "name": "Iklin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299718",
+          "url": "https://www.geonames.org/8299718"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q304589",
+          "url": "https://www.wikidata.org/wiki/Q304589"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299718/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q846593",
+      "name": "Senglea",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299724",
+          "url": "https://www.geonames.org/8299724"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q846593",
+          "url": "https://www.wikidata.org/wiki/Q846593"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299724/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q533257",
+      "name": "Kalkara",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299725",
+          "url": "https://www.geonames.org/8299725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q533257",
+          "url": "https://www.wikidata.org/wiki/Q533257"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q674679",
+      "name": "Kerċem",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299726",
+          "url": "https://www.geonames.org/8299726"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q674679",
+          "url": "https://www.wikidata.org/wiki/Q674679"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299726/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q597464",
+      "name": "Kirkop",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299727",
+          "url": "https://www.geonames.org/8299727"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q597464",
+          "url": "https://www.wikidata.org/wiki/Q597464"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299727/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q782049",
+      "name": "Lija",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299728",
+          "url": "https://www.geonames.org/8299728"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q782049",
+          "url": "https://www.wikidata.org/wiki/Q782049"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299728/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q475585",
+      "name": "Luqa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299729",
+          "url": "https://www.geonames.org/8299729"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q475585",
+          "url": "https://www.wikidata.org/wiki/Q475585"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299729/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q267431",
+      "name": "Marsa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299730",
+          "url": "https://www.geonames.org/8299730"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q267431",
+          "url": "https://www.wikidata.org/wiki/Q267431"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299730/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q534571",
+      "name": "Marsaskala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299731",
+          "url": "https://www.geonames.org/8299731"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q534571",
+          "url": "https://www.wikidata.org/wiki/Q534571"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299731/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q781921",
+      "name": "Marsaxlokk",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299732",
+          "url": "https://www.geonames.org/8299732"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q781921",
+          "url": "https://www.wikidata.org/wiki/Q781921"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299732/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207277",
+      "name": "Mdina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299719",
+          "url": "https://www.geonames.org/8299719"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207277",
+          "url": "https://www.wikidata.org/wiki/Q207277"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299719/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q755979",
+      "name": "Mellieħa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299733",
+          "url": "https://www.geonames.org/8299733"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q755979",
+          "url": "https://www.wikidata.org/wiki/Q755979"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299733/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q691220",
+      "name": "Mġarr",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299720",
+          "url": "https://www.geonames.org/8299720"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q691220",
+          "url": "https://www.wikidata.org/wiki/Q691220"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299720/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39520",
+      "name": "Mosta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299734",
+          "url": "https://www.geonames.org/8299734"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39520",
+          "url": "https://www.wikidata.org/wiki/Q39520"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299734/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1017953",
+      "name": "Mqabba",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299721",
+          "url": "https://www.geonames.org/8299721"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-33"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1017953",
+          "url": "https://www.wikidata.org/wiki/Q1017953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299721/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q585187",
+      "name": "Msida",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299722",
+          "url": "https://www.geonames.org/8299722"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q585187",
+          "url": "https://www.wikidata.org/wiki/Q585187"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299722/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q656837",
+      "name": "Mtarfa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299723",
+          "url": "https://www.geonames.org/8299723"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q656837",
+          "url": "https://www.wikidata.org/wiki/Q656837"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299723/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q587462",
+      "name": "Munxar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299735",
+          "url": "https://www.geonames.org/8299735"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-36"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q587462",
+          "url": "https://www.wikidata.org/wiki/Q587462"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299735/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q929969",
+      "name": "Nadur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299736",
+          "url": "https://www.geonames.org/8299736"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-37"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q929969",
+          "url": "https://www.wikidata.org/wiki/Q929969"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299736/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44397",
+      "name": "Naxxar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299737",
+          "url": "https://www.geonames.org/8299737"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-38"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44397",
+          "url": "https://www.wikidata.org/wiki/Q44397"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299737/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q846589",
+      "name": "Paola",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299738",
+          "url": "https://www.geonames.org/8299738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-39"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q846589",
+          "url": "https://www.wikidata.org/wiki/Q846589"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299738/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q775756",
+      "name": "Pembroke",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299739",
+          "url": "https://www.geonames.org/8299739"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-40"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q775756",
+          "url": "https://www.wikidata.org/wiki/Q775756"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299739/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q744070",
+      "name": "Pietà, Malta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299740",
+          "url": "https://www.geonames.org/8299740"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q744070",
+          "url": "https://www.wikidata.org/wiki/Q744070"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299740/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1088033",
+      "name": "Qala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299741",
+          "url": "https://www.geonames.org/8299741"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1088033",
+          "url": "https://www.wikidata.org/wiki/Q1088033"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299741/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39578",
+      "name": "Qormi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299742",
+          "url": "https://www.geonames.org/8299742"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39578",
+          "url": "https://www.wikidata.org/wiki/Q39578"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299742/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q282203",
+      "name": "Qrendi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299743",
+          "url": "https://www.geonames.org/8299743"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-44"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q282203",
+          "url": "https://www.wikidata.org/wiki/Q282203"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299743/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q752348",
+      "name": "Rabat",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299745",
+          "url": "https://www.geonames.org/8299745"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q752348",
+          "url": "https://www.wikidata.org/wiki/Q752348"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299745/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44381",
+      "name": "Rabat",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299744",
+          "url": "https://www.geonames.org/8299744"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44381",
+          "url": "https://www.wikidata.org/wiki/Q44381"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299744/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q658903",
+      "name": "Safi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299746",
+          "url": "https://www.geonames.org/8299746"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-47"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q658903",
+          "url": "https://www.wikidata.org/wiki/Q658903"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299746/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q669979",
+      "name": "St. Julian's",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299748",
+          "url": "https://www.geonames.org/8299748"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-48"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q669979",
+          "url": "https://www.wikidata.org/wiki/Q669979"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299748/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39507",
+      "name": "San Ġwann",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299747",
+          "url": "https://www.geonames.org/8299747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-49"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39507",
+          "url": "https://www.wikidata.org/wiki/Q39507"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299747/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q537308",
+      "name": "San Lawrenz",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299749",
+          "url": "https://www.geonames.org/8299749"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-50"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q537308",
+          "url": "https://www.wikidata.org/wiki/Q537308"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299749/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39521",
+      "name": "St. Paul's Bay",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299751",
+          "url": "https://www.geonames.org/8299751"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-51"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39521",
+          "url": "https://www.wikidata.org/wiki/Q39521"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299751/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q602037",
+      "name": "Sannat",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299753",
+          "url": "https://www.geonames.org/8299753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q602037",
+          "url": "https://www.wikidata.org/wiki/Q602037"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299753/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1087776",
+      "name": "Santa Luċija",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299750",
+          "url": "https://www.geonames.org/8299750"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-53"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1087776",
+          "url": "https://www.wikidata.org/wiki/Q1087776"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299750/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q585420",
+      "name": "Santa Venera",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299752",
+          "url": "https://www.geonames.org/8299752"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-54"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q585420",
+          "url": "https://www.wikidata.org/wiki/Q585420"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299752/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q919908",
+      "name": "Siġġiewi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299754",
+          "url": "https://www.geonames.org/8299754"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-55"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q919908",
+          "url": "https://www.wikidata.org/wiki/Q919908"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299754/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39526",
+      "name": "Sliema",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299755",
+          "url": "https://www.geonames.org/8299755"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-56"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39526",
+          "url": "https://www.wikidata.org/wiki/Q39526"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299755/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q220667",
+      "name": "Swieqi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299756",
+          "url": "https://www.geonames.org/8299756"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-57"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220667",
+          "url": "https://www.wikidata.org/wiki/Q220667"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299756/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1017348",
+      "name": "Ta' Xbiex",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299758",
+          "url": "https://www.geonames.org/8299758"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-58"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1017348",
+          "url": "https://www.wikidata.org/wiki/Q1017348"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299758/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q744001",
+      "name": "Tarxien",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299757",
+          "url": "https://www.geonames.org/8299757"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-59"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q744001",
+          "url": "https://www.wikidata.org/wiki/Q744001"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299757/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q23800",
+      "name": "Valletta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8334638",
+          "url": "https://www.geonames.org/8334638"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-60"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23800",
+          "url": "https://www.wikidata.org/wiki/Q23800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8334638/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q605343",
+      "name": "Xagħra",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299759",
+          "url": "https://www.geonames.org/8299759"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-61"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q605343",
+          "url": "https://www.wikidata.org/wiki/Q605343"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299759/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q919921",
+      "name": "Xewkija",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299760",
+          "url": "https://www.geonames.org/8299760"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-62"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q919921",
+          "url": "https://www.wikidata.org/wiki/Q919921"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299760/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q520962",
+      "name": "Xgħajra",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299761",
+          "url": "https://www.geonames.org/8299761"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-63"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q520962",
+          "url": "https://www.wikidata.org/wiki/Q520962"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299761/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q39518",
+      "name": "Żabbar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299762",
+          "url": "https://www.geonames.org/8299762"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-64"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39518",
+          "url": "https://www.wikidata.org/wiki/Q39518"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299762/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179243",
+      "name": "Żebbuġ (Gozo)",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299764",
+          "url": "https://www.geonames.org/8299764"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-65"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179243",
+          "url": "https://www.wikidata.org/wiki/Q179243"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299764/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44573",
+      "name": "Żebbuġ",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299763",
+          "url": "https://www.geonames.org/8299763"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-66"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44573",
+          "url": "https://www.wikidata.org/wiki/Q44573"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299763/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44392",
+      "name": "Żejtun",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299765",
+          "url": "https://www.geonames.org/8299765"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-67"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44392",
+          "url": "https://www.wikidata.org/wiki/Q44392"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299765/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44417",
+      "name": "Żurrieq",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q233"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8299766",
+          "url": "https://www.geonames.org/8299766"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MT-68"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44417",
+          "url": "https://www.wikidata.org/wiki/Q44417"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8299766/"
+      }
+    }
+  ]
+}

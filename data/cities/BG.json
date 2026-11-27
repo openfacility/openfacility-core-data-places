@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/733191/",
+      "name": "Blagoevgrad",
+      "latitude": 42.01457,
+      "longitude": 23.09804,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q804311"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q219"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:733191",
+          "url": "https://www.geonames.org/733191"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173277",
+          "url": "https://www.wikidata.org/wiki/Q173277"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q173277"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/728330/",
+      "name": "Pernik",
+      "latitude": 42.59671,
+      "longitude": 23.03318,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2012234"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q219"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:728330",
+          "url": "https://www.geonames.org/728330"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185289",
+          "url": "https://www.wikidata.org/wiki/Q185289"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q185289"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/728193/",
+      "name": "Plovdiv",
+      "latitude": 42.15387,
+      "longitude": 24.75001,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187874"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q219"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:728193",
+          "url": "https://www.geonames.org/728193"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q459",
+          "url": "https://www.wikidata.org/wiki/Q459"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q459"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/",
+      "name": "Sofia",
+      "latitude": 42.69751,
+      "longitude": 23.32415,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1585725"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q219"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:727011",
+          "url": "https://www.geonames.org/727011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q472",
+          "url": "https://www.wikidata.org/wiki/Q472"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q472"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/726050/",
+      "name": "Varna",
+      "latitude": 43.21912,
+      "longitude": 27.91024,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q183487"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q219"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:726050",
+          "url": "https://www.geonames.org/726050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6506",
+          "url": "https://www.wikidata.org/wiki/Q6506"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6506"
+      }
+    }
+  ]
+}

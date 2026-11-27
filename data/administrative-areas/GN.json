@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1006",
+      "name": "Guinea",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2420477",
+          "url": "https://www.geonames.org/2420477"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GIN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "324"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1006",
+          "url": "https://www.wikidata.org/wiki/Q1006"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2420477/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q862611",
+      "name": "Boké Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335085",
+          "url": "https://www.geonames.org/8335085"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q862611",
+          "url": "https://www.wikidata.org/wiki/Q862611"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335085/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3733",
+      "name": "Conakry",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2422464",
+          "url": "https://www.geonames.org/2422464"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3733",
+          "url": "https://www.wikidata.org/wiki/Q3733"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2422464/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q868520",
+      "name": "Kindia Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335088",
+          "url": "https://www.geonames.org/8335088"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q868520",
+          "url": "https://www.wikidata.org/wiki/Q868520"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335088/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q870166",
+      "name": "Faranah Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335086",
+          "url": "https://www.geonames.org/8335086"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q870166",
+          "url": "https://www.wikidata.org/wiki/Q870166"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335086/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q870191",
+      "name": "Kankan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335087",
+          "url": "https://www.geonames.org/8335087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q870191",
+          "url": "https://www.wikidata.org/wiki/Q870191"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335087/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q868515",
+      "name": "Labé Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335089",
+          "url": "https://www.geonames.org/8335089"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q868515",
+          "url": "https://www.wikidata.org/wiki/Q868515"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335089/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1043650",
+      "name": "Mamou Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335090",
+          "url": "https://www.geonames.org/8335090"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1043650",
+          "url": "https://www.wikidata.org/wiki/Q1043650"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335090/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q870146",
+      "name": "Nzérékoré Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1006"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8335091",
+          "url": "https://www.geonames.org/8335091"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GN-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q870146",
+          "url": "https://www.wikidata.org/wiki/Q870146"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8335091/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q902",
+      "name": "Bangladesh",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1210997",
+          "url": "https://www.geonames.org/1210997"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BGD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q902",
+          "url": "https://www.wikidata.org/wiki/Q902"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1210997/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q459723",
+      "name": "Barisal Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1337229",
+          "url": "https://www.geonames.org/1337229"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q459723",
+          "url": "https://www.wikidata.org/wiki/Q459723"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1337229/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q158087",
+      "name": "Chattogram Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1337200",
+          "url": "https://www.geonames.org/1337200"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q158087",
+          "url": "https://www.wikidata.org/wiki/Q158087"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1337200/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q330158",
+      "name": "Dhaka Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1337179",
+          "url": "https://www.geonames.org/1337179"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330158",
+          "url": "https://www.wikidata.org/wiki/Q330158"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1337179/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q501696",
+      "name": "Khulna Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1337210",
+          "url": "https://www.geonames.org/1337210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q501696",
+          "url": "https://www.wikidata.org/wiki/Q501696"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1337210/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q379382",
+      "name": "Rajshahi Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1337166",
+          "url": "https://www.geonames.org/1337166"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q379382",
+          "url": "https://www.wikidata.org/wiki/Q379382"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1337166/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876023",
+      "name": "Rangpur Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7671048",
+          "url": "https://www.geonames.org/7671048"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876023",
+          "url": "https://www.wikidata.org/wiki/Q876023"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7671048/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q459732",
+      "name": "Sylhet Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1477362",
+          "url": "https://www.geonames.org/1477362"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q459732",
+          "url": "https://www.wikidata.org/wiki/Q459732"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1477362/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19594930",
+      "name": "Mymensingh Division",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q902"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11287936",
+          "url": "https://www.geonames.org/11287936"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BD-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19594930",
+          "url": "https://www.wikidata.org/wiki/Q19594930"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11287936/"
+      }
+    }
+  ]
+}

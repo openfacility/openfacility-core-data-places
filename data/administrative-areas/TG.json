@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q945",
+      "name": "Togo",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2363686",
+          "url": "https://www.geonames.org/2363686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TGO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "768"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q945",
+          "url": "https://www.wikidata.org/wiki/Q945"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2363686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q316220",
+      "name": "Centrale Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q945"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2367237",
+          "url": "https://www.geonames.org/2367237"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TG-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q316220",
+          "url": "https://www.wikidata.org/wiki/Q316220"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2367237/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q316216",
+      "name": "Kara Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q945"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597439",
+          "url": "https://www.geonames.org/2597439"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TG-K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q316216",
+          "url": "https://www.wikidata.org/wiki/Q316216"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597439/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q316291",
+      "name": "Maritime",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q945"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2365173",
+          "url": "https://www.geonames.org/2365173"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TG-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q316291",
+          "url": "https://www.wikidata.org/wiki/Q316291"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2365173/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q316306",
+      "name": "Plateaux Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q945"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2364370",
+          "url": "https://www.geonames.org/2364370"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TG-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q316306",
+          "url": "https://www.wikidata.org/wiki/Q316306"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2364370/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q279945",
+      "name": "Savanes Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q945"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2364205",
+          "url": "https://www.geonames.org/2364205"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TG-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q279945",
+          "url": "https://www.wikidata.org/wiki/Q279945"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2364205/"
+      }
+    }
+  ]
+}

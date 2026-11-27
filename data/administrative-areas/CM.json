@@ -1,0 +1,342 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1009",
+      "name": "Cameroon",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2233387",
+          "url": "https://www.geonames.org/2233387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CMR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "120"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1009",
+          "url": "https://www.wikidata.org/wiki/Q1009"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2233387/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q351514",
+      "name": "Adamawa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2236015",
+          "url": "https://www.geonames.org/2236015"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-AD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q351514",
+          "url": "https://www.wikidata.org/wiki/Q351514"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2236015/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q739951",
+      "name": "Centre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2233376",
+          "url": "https://www.geonames.org/2233376"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-CE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q739951",
+          "url": "https://www.wikidata.org/wiki/Q739951"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2233376/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823976",
+      "name": "Far North",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2231755",
+          "url": "https://www.geonames.org/2231755"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-EN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823976",
+          "url": "https://www.wikidata.org/wiki/Q823976"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2231755/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q845168",
+      "name": "East",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2231835",
+          "url": "https://www.geonames.org/2231835"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-ES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q845168",
+          "url": "https://www.wikidata.org/wiki/Q845168"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2231835/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q845172",
+      "name": "Littoral",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2229336",
+          "url": "https://www.geonames.org/2229336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-LT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q845172",
+          "url": "https://www.wikidata.org/wiki/Q845172"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2229336/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502341",
+      "name": "North",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2223603",
+          "url": "https://www.geonames.org/2223603"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-NO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502341",
+          "url": "https://www.wikidata.org/wiki/Q502341"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2223603/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823946",
+      "name": "Northwest",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2223602",
+          "url": "https://www.geonames.org/2223602"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823946",
+          "url": "https://www.wikidata.org/wiki/Q823946"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2223602/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165784",
+      "name": "West",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2222934",
+          "url": "https://www.geonames.org/2222934"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-OU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165784",
+          "url": "https://www.wikidata.org/wiki/Q165784"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2222934/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q857122",
+      "name": "South",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2221789",
+          "url": "https://www.geonames.org/2221789"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-SU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q857122",
+          "url": "https://www.wikidata.org/wiki/Q857122"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2221789/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q607499",
+      "name": "Southwest",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1009"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2221788",
+          "url": "https://www.geonames.org/2221788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CM-SW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q607499",
+          "url": "https://www.wikidata.org/wiki/Q607499"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2221788/"
+      }
+    }
+  ]
+}

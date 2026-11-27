@@ -1,0 +1,312 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q258",
+      "name": "South Africa",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:953987",
+          "url": "https://www.geonames.org/953987"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "ZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ZAF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q258",
+          "url": "https://www.wikidata.org/wiki/Q258"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/953987/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130840",
+      "name": "Eastern Cape",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085593",
+          "url": "https://www.geonames.org/1085593"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-EC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130840",
+          "url": "https://www.wikidata.org/wiki/Q130840"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085593/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q160284",
+      "name": "Free State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:967573",
+          "url": "https://www.geonames.org/967573"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-FS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q160284",
+          "url": "https://www.wikidata.org/wiki/Q160284"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/967573/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q133083",
+      "name": "Gauteng",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085594",
+          "url": "https://www.geonames.org/1085594"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-GP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133083",
+          "url": "https://www.wikidata.org/wiki/Q133083"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085594/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q81725",
+      "name": "KwaZulu-Natal",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:972062",
+          "url": "https://www.geonames.org/972062"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-KZN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q81725",
+          "url": "https://www.wikidata.org/wiki/Q81725"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/972062/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134907",
+      "name": "Limpopo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085597",
+          "url": "https://www.geonames.org/1085597"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-LP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134907",
+          "url": "https://www.wikidata.org/wiki/Q134907"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085597/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132410",
+      "name": "Mpumalanga",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085595",
+          "url": "https://www.geonames.org/1085595"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-MP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132410",
+          "url": "https://www.wikidata.org/wiki/Q132410"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085595/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132418",
+      "name": "Northern Cape",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085596",
+          "url": "https://www.geonames.org/1085596"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-NC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132418",
+          "url": "https://www.wikidata.org/wiki/Q132418"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085596/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165956",
+      "name": "North West",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085598",
+          "url": "https://www.geonames.org/1085598"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165956",
+          "url": "https://www.wikidata.org/wiki/Q165956"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085598/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q127167",
+      "name": "Western Cape",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q258"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1085599",
+          "url": "https://www.geonames.org/1085599"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZA-WC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127167",
+          "url": "https://www.wikidata.org/wiki/Q127167"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1085599/"
+      }
+    }
+  ]
+}

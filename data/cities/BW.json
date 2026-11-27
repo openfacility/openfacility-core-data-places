@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/933773/",
+      "name": "Gaborone",
+      "latitude": -24.65451,
+      "longitude": 25.90859,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3919"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q963"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933773",
+          "url": "https://www.geonames.org/933773"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3919",
+          "url": "https://www.wikidata.org/wiki/Q3919"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3919"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/933182/",
+      "name": "Palapye",
+      "latitude": -22.54605,
+      "longitude": 27.12507,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q57525"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q963"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:933182",
+          "url": "https://www.geonames.org/933182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170711",
+          "url": "https://www.wikidata.org/wiki/Q170711"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170711"
+      }
+    }
+  ]
+}

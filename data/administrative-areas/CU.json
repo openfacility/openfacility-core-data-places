@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q241",
+      "name": "Cuba",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3562981",
+          "url": "https://www.geonames.org/3562981"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CUB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "192"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241",
+          "url": "https://www.wikidata.org/wiki/Q241"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3562981/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115497",
+      "name": "Pinar del Río Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3544088",
+          "url": "https://www.geonames.org/3544088"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115497",
+          "url": "https://www.wikidata.org/wiki/Q115497"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3544088/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12588",
+      "name": "Havana Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3564073",
+          "url": "https://www.geonames.org/3564073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12588",
+          "url": "https://www.wikidata.org/wiki/Q12588"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3564073/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115438",
+      "name": "Matanzas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3547394",
+          "url": "https://www.geonames.org/3547394"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115438",
+          "url": "https://www.wikidata.org/wiki/Q115438"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3547394/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115434",
+      "name": "Villa Clara Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3534168",
+          "url": "https://www.geonames.org/3534168"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115434",
+          "url": "https://www.wikidata.org/wiki/Q115434"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3534168/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115444",
+      "name": "Cienfuegos Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3564120",
+          "url": "https://www.geonames.org/3564120"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115444",
+          "url": "https://www.wikidata.org/wiki/Q115444"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3564120/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115441",
+      "name": "Sancti Spíritus Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3540665",
+          "url": "https://www.geonames.org/3540665"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115441",
+          "url": "https://www.wikidata.org/wiki/Q115441"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3540665/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q220692",
+      "name": "Ciego de Ávila Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3564175",
+          "url": "https://www.geonames.org/3564175"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220692",
+          "url": "https://www.wikidata.org/wiki/Q220692"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3564175/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q215147",
+      "name": "Camagüey Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3566062",
+          "url": "https://www.geonames.org/3566062"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q215147",
+          "url": "https://www.wikidata.org/wiki/Q215147"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3566062/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115334",
+      "name": "Las Tunas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3550595",
+          "url": "https://www.geonames.org/3550595"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115334",
+          "url": "https://www.wikidata.org/wiki/Q115334"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3550595/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115302",
+      "name": "Holguín Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3556965",
+          "url": "https://www.geonames.org/3556965"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115302",
+          "url": "https://www.wikidata.org/wiki/Q115302"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3556965/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115046",
+      "name": "Granma Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3558052",
+          "url": "https://www.geonames.org/3558052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115046",
+          "url": "https://www.wikidata.org/wiki/Q115046"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3558052/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234200",
+      "name": "Santiago de Cuba Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3536725",
+          "url": "https://www.geonames.org/3536725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234200",
+          "url": "https://www.wikidata.org/wiki/Q234200"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3536725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115319",
+      "name": "Guantánamo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3557685",
+          "url": "https://www.geonames.org/3557685"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115319",
+          "url": "https://www.wikidata.org/wiki/Q115319"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3557685/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115325",
+      "name": "Artemisa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7668824",
+          "url": "https://www.geonames.org/7668824"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115325",
+          "url": "https://www.wikidata.org/wiki/Q115325"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7668824/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115310",
+      "name": "Mayabeque Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7668827",
+          "url": "https://www.geonames.org/7668827"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115310",
+          "url": "https://www.wikidata.org/wiki/Q115310"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7668827/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q115027",
+      "name": "Isla de la Juventud",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q241"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3556608",
+          "url": "https://www.geonames.org/3556608"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CU-99"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115027",
+          "url": "https://www.wikidata.org/wiki/Q115027"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3556608/"
+      }
+    }
+  ]
+}

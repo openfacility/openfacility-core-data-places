@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1821274/",
+      "name": "Macao",
+      "latitude": 22.20056,
+      "longitude": 113.54611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q14773"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821274",
+          "url": "https://www.geonames.org/1821274"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14773",
+          "url": "https://www.wikidata.org/wiki/Q14773"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q14773"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1821263/",
+      "name": "Taipa",
+      "latitude": 22.15583,
+      "longitude": 113.55694,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q14773"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821263",
+          "url": "https://www.geonames.org/1821263"
+        }
+      ]
+    }
+  ]
+}

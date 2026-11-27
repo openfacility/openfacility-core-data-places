@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q229",
+      "name": "Cyprus",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146669",
+          "url": "https://www.geonames.org/146669"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CYP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "196"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q229",
+          "url": "https://www.wikidata.org/wiki/Q229"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146669/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59147",
+      "name": "Nicosia District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q229"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146267",
+          "url": "https://www.geonames.org/146267"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CY-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59147",
+          "url": "https://www.wikidata.org/wiki/Q59147"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146267/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59150",
+      "name": "Limassol District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q229"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146383",
+          "url": "https://www.geonames.org/146383"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CY-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59150",
+          "url": "https://www.wikidata.org/wiki/Q59150"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146383/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59153",
+      "name": "Larnaca District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q229"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146398",
+          "url": "https://www.geonames.org/146398"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CY-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59153",
+          "url": "https://www.wikidata.org/wiki/Q59153"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146398/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59148",
+      "name": "Famagusta District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q229"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146615",
+          "url": "https://www.geonames.org/146615"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CY-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59148",
+          "url": "https://www.wikidata.org/wiki/Q59148"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146615/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59133",
+      "name": "Paphos District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q229"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146213",
+          "url": "https://www.geonames.org/146213"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CY-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59133",
+          "url": "https://www.wikidata.org/wiki/Q59133"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146213/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59146",
+      "name": "Kyrenia District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q229"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146411",
+          "url": "https://www.geonames.org/146411"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CY-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59146",
+          "url": "https://www.wikidata.org/wiki/Q59146"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/146411/"
+      }
+    }
+  ]
+}

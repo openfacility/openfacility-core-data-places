@@ -1,0 +1,258 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/99131/",
+      "name": "Al-Kut",
+      "latitude": 32.5128,
+      "longitude": 45.81817,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189747"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99131",
+          "url": "https://www.geonames.org/99131"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328030",
+          "url": "https://www.wikidata.org/wiki/Q328030"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q328030"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/98182/",
+      "name": "Baghdad",
+      "latitude": 33.34058,
+      "longitude": 44.40088,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191075"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:98182",
+          "url": "https://www.geonames.org/98182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1530",
+          "url": "https://www.wikidata.org/wiki/Q1530"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1530"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/99532/",
+      "name": "Basrah",
+      "latitude": 30.50852,
+      "longitude": 47.7804,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193551"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99532",
+          "url": "https://www.geonames.org/99532"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48195",
+          "url": "https://www.wikidata.org/wiki/Q48195"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q48195"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/95446/",
+      "name": "Erbil",
+      "latitude": 36.19117,
+      "longitude": 44.00943,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:95446",
+          "url": "https://www.geonames.org/95446"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132754",
+          "url": "https://www.wikidata.org/wiki/Q132754"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q132754"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/94787/",
+      "name": "Kirkuk",
+      "latitude": 35.46806,
+      "longitude": 44.39222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193268"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:94787",
+          "url": "https://www.geonames.org/94787"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173310",
+          "url": "https://www.wikidata.org/wiki/Q173310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q173310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/99072/",
+      "name": "Mosul",
+      "latitude": 36.335,
+      "longitude": 43.11889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189352"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99072",
+          "url": "https://www.geonames.org/99072"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q83317",
+          "url": "https://www.wikidata.org/wiki/Q83317"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q83317"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/98860/",
+      "name": "Najaf",
+      "latitude": 32.02594,
+      "longitude": 44.34625,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192882"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:98860",
+          "url": "https://www.geonames.org/98860"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168193",
+          "url": "https://www.wikidata.org/wiki/Q168193"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168193"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/90150/",
+      "name": "Tikrīt",
+      "latitude": 34.61581,
+      "longitude": 43.67861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190131"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q796"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:90150",
+          "url": "https://www.geonames.org/90150"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165444",
+          "url": "https://www.wikidata.org/wiki/Q165444"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q165444"
+      }
+    }
+  ]
+}

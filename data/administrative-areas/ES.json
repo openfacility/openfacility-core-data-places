@@ -1,0 +1,612 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q29",
+      "name": "Spain",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2510769",
+          "url": "https://www.geonames.org/2510769"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "ES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ESP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "724"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29",
+          "url": "https://www.wikidata.org/wiki/Q29"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2510769/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5783",
+      "name": "Andalusia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593109",
+          "url": "https://www.geonames.org/2593109"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5783",
+          "url": "https://www.wikidata.org/wiki/Q5783"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593109/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4040",
+      "name": "Aragon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336899",
+          "url": "https://www.geonames.org/3336899"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4040",
+          "url": "https://www.wikidata.org/wiki/Q4040"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336899/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3934",
+      "name": "Asturias",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3114710",
+          "url": "https://www.geonames.org/3114710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-AS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3934",
+          "url": "https://www.wikidata.org/wiki/Q3934"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3114710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3946",
+      "name": "Cantabria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336898",
+          "url": "https://www.geonames.org/3336898"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-CB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3946",
+          "url": "https://www.wikidata.org/wiki/Q3946"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336898/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5823",
+      "name": "Ceuta",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2519582",
+          "url": "https://www.geonames.org/2519582"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-CE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5823",
+          "url": "https://www.wikidata.org/wiki/Q5823"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2519582/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5739",
+      "name": "Castile and León",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336900",
+          "url": "https://www.geonames.org/3336900"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-CL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5739",
+          "url": "https://www.wikidata.org/wiki/Q5739"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336900/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5748",
+      "name": "Castilla–La Mancha",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593111",
+          "url": "https://www.geonames.org/2593111"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-CM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5748",
+          "url": "https://www.wikidata.org/wiki/Q5748"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593111/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5813",
+      "name": "Canary Islands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593110",
+          "url": "https://www.geonames.org/2593110"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-CN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5813",
+          "url": "https://www.wikidata.org/wiki/Q5813"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593110/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5705",
+      "name": "Catalonia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336901",
+          "url": "https://www.geonames.org/3336901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-CT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5705",
+          "url": "https://www.wikidata.org/wiki/Q5705"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336901/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5777",
+      "name": "Extremadura",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593112",
+          "url": "https://www.geonames.org/2593112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-EX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5777",
+          "url": "https://www.wikidata.org/wiki/Q5777"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593112/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3908",
+      "name": "Galicia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336902",
+          "url": "https://www.geonames.org/3336902"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3908",
+          "url": "https://www.wikidata.org/wiki/Q3908"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336902/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q107356467",
+      "name": "Balearic Islands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2521383",
+          "url": "https://www.geonames.org/2521383"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-IB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q107356467",
+          "url": "https://www.wikidata.org/wiki/Q107356467"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2521383/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5772",
+      "name": "Region of Murcia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2513413",
+          "url": "https://www.geonames.org/2513413"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-MC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5772",
+          "url": "https://www.wikidata.org/wiki/Q5772"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2513413/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5756",
+      "name": "Community of Madrid",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3117732",
+          "url": "https://www.geonames.org/3117732"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-MD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5756",
+          "url": "https://www.wikidata.org/wiki/Q5756"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3117732/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5831",
+      "name": "Melilla",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6362988",
+          "url": "https://www.geonames.org/6362988"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-ML"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5831",
+          "url": "https://www.wikidata.org/wiki/Q5831"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6362988/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4018",
+      "name": "Navarre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3115609",
+          "url": "https://www.geonames.org/3115609"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-NC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4018",
+          "url": "https://www.wikidata.org/wiki/Q4018"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3115609/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3995",
+      "name": "Basque Country",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336903",
+          "url": "https://www.geonames.org/3336903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-PV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3995",
+          "url": "https://www.wikidata.org/wiki/Q3995"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336903/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5727",
+      "name": "La Rioja",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3336897",
+          "url": "https://www.geonames.org/3336897"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-RI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5727",
+          "url": "https://www.wikidata.org/wiki/Q5727"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3336897/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q5720",
+      "name": "Valencian Community",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593113",
+          "url": "https://www.geonames.org/2593113"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ES-VC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5720",
+          "url": "https://www.wikidata.org/wiki/Q5720"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593113/"
+      }
+    }
+  ]
+}

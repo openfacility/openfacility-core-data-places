@@ -1,0 +1,2159 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5886182/",
+      "name": "Antigonish",
+      "latitude": 45.61685,
+      "longitude": -61.99858,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1952"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5886182",
+          "url": "https://www.geonames.org/5886182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q575483",
+          "url": "https://www.wikidata.org/wiki/Q575483"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q575483"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5897884/",
+      "name": "Belleville",
+      "latitude": 44.16682,
+      "longitude": -77.38277,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5897884",
+          "url": "https://www.geonames.org/5897884"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34227",
+          "url": "https://www.wikidata.org/wiki/Q34227"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34227"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5906267/",
+      "name": "Boucherville",
+      "latitude": 45.59104,
+      "longitude": -73.43605,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5906267",
+          "url": "https://www.geonames.org/5906267"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141924",
+          "url": "https://www.wikidata.org/wiki/Q141924"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q141924"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5911606/",
+      "name": "Burnaby",
+      "latitude": 49.26636,
+      "longitude": -122.95263,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5911606",
+          "url": "https://www.geonames.org/5911606"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244025",
+          "url": "https://www.wikidata.org/wiki/Q244025"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q244025"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5913490/",
+      "name": "Calgary",
+      "latitude": 51.05011,
+      "longitude": -114.08529,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1951"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5913490",
+          "url": "https://www.geonames.org/5913490"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36312",
+          "url": "https://www.wikidata.org/wiki/Q36312"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36312"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5919483/",
+      "name": "Chalk River",
+      "latitude": 46.01682,
+      "longitude": -77.44948,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5919483",
+          "url": "https://www.geonames.org/5919483"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5068811",
+          "url": "https://www.wikidata.org/wiki/Q5068811"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5068811"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13580696/",
+      "name": "Columbia",
+      "latitude": 43.48468,
+      "longitude": -80.53349,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13580696",
+          "url": "https://www.geonames.org/13580696"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5937073/",
+      "name": "Deep River",
+      "latitude": 46.10012,
+      "longitude": -77.49949,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5937073",
+          "url": "https://www.geonames.org/5937073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3267284",
+          "url": "https://www.wikidata.org/wiki/Q3267284"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3267284"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5941925/",
+      "name": "Dorval",
+      "latitude": 45.4473,
+      "longitude": -73.75335,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5941925",
+          "url": "https://www.geonames.org/5941925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141963",
+          "url": "https://www.wikidata.org/wiki/Q141963"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q141963"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5942798/",
+      "name": "Drumheller",
+      "latitude": 51.46171,
+      "longitude": -112.71011,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1951"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5942798",
+          "url": "https://www.geonames.org/5942798"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1012991",
+          "url": "https://www.wikidata.org/wiki/Q1012991"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1012991"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5943865/",
+      "name": "Duncan",
+      "latitude": 48.78293,
+      "longitude": -123.70266,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5943865",
+          "url": "https://www.geonames.org/5943865"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1265347",
+          "url": "https://www.wikidata.org/wiki/Q1265347"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1265347"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5946768/",
+      "name": "Edmonton",
+      "latitude": 53.55014,
+      "longitude": -113.46871,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1951"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5946768",
+          "url": "https://www.geonames.org/5946768"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2096",
+          "url": "https://www.wikidata.org/wiki/Q2096"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2096"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5957776/",
+      "name": "Fredericton",
+      "latitude": 45.94541,
+      "longitude": -66.66558,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5957776",
+          "url": "https://www.geonames.org/5957776"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2138",
+          "url": "https://www.wikidata.org/wiki/Q2138"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2138"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5959974/",
+      "name": "Gatineau",
+      "latitude": 45.47723,
+      "longitude": -75.70164,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5959974",
+          "url": "https://www.geonames.org/5959974"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141844",
+          "url": "https://www.wikidata.org/wiki/Q141844"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q141844"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5964700/",
+      "name": "Greater Sudbury",
+      "latitude": 46.49,
+      "longitude": -80.99001,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5964700",
+          "url": "https://www.geonames.org/5964700"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q383434",
+          "url": "https://www.wikidata.org/wiki/Q383434"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q383434"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5967629/",
+      "name": "Guelph",
+      "latitude": 43.54594,
+      "longitude": -80.25599,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5967629",
+          "url": "https://www.geonames.org/5967629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q504114",
+          "url": "https://www.wikidata.org/wiki/Q504114"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q504114"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6324729/",
+      "name": "Halifax",
+      "latitude": 44.64269,
+      "longitude": -63.57688,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1952"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6324729",
+          "url": "https://www.geonames.org/6324729"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3246744",
+          "url": "https://www.wikidata.org/wiki/Q3246744"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3246744"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5969782/",
+      "name": "Hamilton",
+      "latitude": 43.25011,
+      "longitude": -79.84963,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5969782",
+          "url": "https://www.geonames.org/5969782"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133116",
+          "url": "https://www.wikidata.org/wiki/Q133116"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q133116"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5989045/",
+      "name": "Kamloops",
+      "latitude": 50.66648,
+      "longitude": -120.3192,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5989045",
+          "url": "https://www.geonames.org/5989045"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q473209",
+          "url": "https://www.wikidata.org/wiki/Q473209"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q473209"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5990579/",
+      "name": "Kelowna",
+      "latitude": 49.88307,
+      "longitude": -119.48568,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5990579",
+          "url": "https://www.geonames.org/5990579"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q232226",
+          "url": "https://www.wikidata.org/wiki/Q232226"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q232226"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5992180/",
+      "name": "King",
+      "latitude": 43.96514,
+      "longitude": -79.59011,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5992180",
+          "url": "https://www.geonames.org/5992180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q483483",
+          "url": "https://www.wikidata.org/wiki/Q483483"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q483483"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5992500/",
+      "name": "Kingston",
+      "latitude": 44.22976,
+      "longitude": -76.48098,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5992500",
+          "url": "https://www.geonames.org/5992500"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202973",
+          "url": "https://www.wikidata.org/wiki/Q202973"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q202973"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6050610/",
+      "name": "Laval",
+      "latitude": 45.56995,
+      "longitude": -73.692,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6050610",
+          "url": "https://www.geonames.org/6050610"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141810",
+          "url": "https://www.wikidata.org/wiki/Q141810"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q141810"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6053154/",
+      "name": "Lethbridge",
+      "latitude": 49.69999,
+      "longitude": -112.81856,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1951"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6053154",
+          "url": "https://www.geonames.org/6053154"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q270887",
+          "url": "https://www.wikidata.org/wiki/Q270887"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q270887"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6058560/",
+      "name": "London",
+      "latitude": 42.98339,
+      "longitude": -81.23304,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6058560",
+          "url": "https://www.geonames.org/6058560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q92561",
+          "url": "https://www.wikidata.org/wiki/Q92561"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q92561"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6059891/",
+      "name": "Longueuil",
+      "latitude": 45.5152,
+      "longitude": -73.46818,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6059891",
+          "url": "https://www.geonames.org/6059891"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139398",
+          "url": "https://www.wikidata.org/wiki/Q139398"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q139398"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6325521/",
+      "name": "Lévis",
+      "latitude": 46.80326,
+      "longitude": -71.17793,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6325521",
+          "url": "https://www.geonames.org/6325521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139208",
+          "url": "https://www.wikidata.org/wiki/Q139208"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q139208"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6066513/",
+      "name": "Markham",
+      "latitude": 43.86682,
+      "longitude": -79.2663,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6066513",
+          "url": "https://www.geonames.org/6066513"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44016",
+          "url": "https://www.wikidata.org/wiki/Q44016"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q44016"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6073363/",
+      "name": "Midland",
+      "latitude": 44.7501,
+      "longitude": -79.88296,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6073363",
+          "url": "https://www.geonames.org/6073363"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1931996",
+          "url": "https://www.wikidata.org/wiki/Q1931996"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1931996"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6075357/",
+      "name": "Mississauga",
+      "latitude": 43.5789,
+      "longitude": -79.6583,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6075357",
+          "url": "https://www.geonames.org/6075357"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q50816",
+          "url": "https://www.wikidata.org/wiki/Q50816"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q50816"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6076211/",
+      "name": "Moncton",
+      "latitude": 46.09454,
+      "longitude": -64.7965,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6076211",
+          "url": "https://www.geonames.org/6076211"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457334",
+          "url": "https://www.wikidata.org/wiki/Q457334"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q457334"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/",
+      "name": "Montréal",
+      "latitude": 45.50884,
+      "longitude": -73.58781,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6077243",
+          "url": "https://www.geonames.org/6077243"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q340",
+          "url": "https://www.wikidata.org/wiki/Q340"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q340"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6085772/",
+      "name": "Nanaimo",
+      "latitude": 49.16638,
+      "longitude": -123.94003,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6085772",
+          "url": "https://www.geonames.org/6085772"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16461",
+          "url": "https://www.wikidata.org/wiki/Q16461"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16461"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6086871/",
+      "name": "Nelson",
+      "latitude": 49.49985,
+      "longitude": -117.28553,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6086871",
+          "url": "https://www.geonames.org/6086871"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1779015",
+          "url": "https://www.wikidata.org/wiki/Q1779015"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1779015"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6094817/",
+      "name": "Ottawa",
+      "latitude": 45.41117,
+      "longitude": -75.69812,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6094817",
+          "url": "https://www.geonames.org/6094817"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1930",
+          "url": "https://www.wikidata.org/wiki/Q1930"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1930"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6101645/",
+      "name": "Peterborough",
+      "latitude": 44.30012,
+      "longitude": -78.31623,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6101645",
+          "url": "https://www.geonames.org/6101645"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q776930",
+          "url": "https://www.wikidata.org/wiki/Q776930"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q776930"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6113365/",
+      "name": "Prince George",
+      "latitude": 53.9166,
+      "longitude": -122.75301,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6113365",
+          "url": "https://www.geonames.org/6113365"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q590205",
+          "url": "https://www.wikidata.org/wiki/Q590205"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q590205"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6325494/",
+      "name": "Québec",
+      "latitude": 46.81228,
+      "longitude": -71.21454,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6325494",
+          "url": "https://www.geonames.org/6325494"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2145",
+          "url": "https://www.wikidata.org/wiki/Q2145"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2145"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6119109/",
+      "name": "Regina",
+      "latitude": 50.45008,
+      "longitude": -104.6178,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1989"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6119109",
+          "url": "https://www.geonames.org/6119109"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2123",
+          "url": "https://www.wikidata.org/wiki/Q2123"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2123"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6122085/",
+      "name": "Richmond",
+      "latitude": 49.17003,
+      "longitude": -123.13683,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6122085",
+          "url": "https://www.geonames.org/6122085"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236837",
+          "url": "https://www.wikidata.org/wiki/Q236837"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q236837"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6354895/",
+      "name": "Rimouski",
+      "latitude": 48.44879,
+      "longitude": -68.52396,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6354895",
+          "url": "https://www.geonames.org/6354895"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1336",
+          "url": "https://www.wikidata.org/wiki/Q1336"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1336"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6128577/",
+      "name": "Rouyn-Noranda",
+      "latitude": 48.23656,
+      "longitude": -79.02311,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6128577",
+          "url": "https://www.geonames.org/6128577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141804",
+          "url": "https://www.wikidata.org/wiki/Q141804"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q141804"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6137063/",
+      "name": "Sackville",
+      "latitude": 45.89868,
+      "longitude": -64.36836,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6137063",
+          "url": "https://www.geonames.org/6137063"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2028824",
+          "url": "https://www.wikidata.org/wiki/Q2028824"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2028824"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6137270/",
+      "name": "Saguenay",
+      "latitude": 48.41675,
+      "longitude": -71.06573,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6137270",
+          "url": "https://www.geonames.org/6137270"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139229",
+          "url": "https://www.wikidata.org/wiki/Q139229"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q139229"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6138517/",
+      "name": "Saint John",
+      "latitude": 45.27076,
+      "longitude": -66.05616,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6138517",
+          "url": "https://www.geonames.org/6138517"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203403",
+          "url": "https://www.wikidata.org/wiki/Q203403"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q203403"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6138374/",
+      "name": "Saint-Hyacinthe",
+      "latitude": 45.63076,
+      "longitude": -72.95699,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6138374",
+          "url": "https://www.geonames.org/6138374"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22382377",
+          "url": "https://www.wikidata.org/wiki/Q22382377"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22382377"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6141256/",
+      "name": "Saskatoon",
+      "latitude": 52.13238,
+      "longitude": -106.66892,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1989"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6141256",
+          "url": "https://www.geonames.org/6141256"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10566",
+          "url": "https://www.wikidata.org/wiki/Q10566"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10566"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6948711/",
+      "name": "Scarborough",
+      "latitude": 43.77223,
+      "longitude": -79.25666,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6948711",
+          "url": "https://www.geonames.org/6948711"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1025401",
+          "url": "https://www.wikidata.org/wiki/Q1025401"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1025401"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6146143/",
+      "name": "Sherbrooke",
+      "latitude": 45.40008,
+      "longitude": -71.89908,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6146143",
+          "url": "https://www.geonames.org/6146143"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139473",
+          "url": "https://www.wikidata.org/wiki/Q139473"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q139473"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11789760/",
+      "name": "Shippagan",
+      "latitude": 47.74424,
+      "longitude": -64.70804,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11789760",
+          "url": "https://www.geonames.org/11789760"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6155721/",
+      "name": "St. Catharines",
+      "latitude": 43.17126,
+      "longitude": -79.24267,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6155721",
+          "url": "https://www.geonames.org/6155721"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q126805",
+          "url": "https://www.wikidata.org/wiki/Q126805"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q126805"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6324733/",
+      "name": "St. John's",
+      "latitude": 47.56494,
+      "longitude": -52.70931,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2003"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6324733",
+          "url": "https://www.geonames.org/6324733"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2082",
+          "url": "https://www.wikidata.org/wiki/Q2082"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2082"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13495379/",
+      "name": "Sunset",
+      "latitude": 49.22104,
+      "longitude": -123.09546,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13495379",
+          "url": "https://www.geonames.org/13495379"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6166142/",
+      "name": "Thunder Bay",
+      "latitude": 48.38202,
+      "longitude": -89.25018,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6166142",
+          "url": "https://www.geonames.org/6166142"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34116",
+          "url": "https://www.wikidata.org/wiki/Q34116"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34116"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6167865/",
+      "name": "Toronto",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6167865",
+          "url": "https://www.geonames.org/6167865"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q172",
+          "url": "https://www.wikidata.org/wiki/Q172"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q172"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6168326/",
+      "name": "Trail",
+      "latitude": 49.09983,
+      "longitude": -117.70223,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6168326",
+          "url": "https://www.geonames.org/6168326"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1808502",
+          "url": "https://www.wikidata.org/wiki/Q1808502"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1808502"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6169141/",
+      "name": "Trois-Rivières",
+      "latitude": 46.34515,
+      "longitude": -72.5477,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6169141",
+          "url": "https://www.geonames.org/6169141"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44012",
+          "url": "https://www.wikidata.org/wiki/Q44012"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q44012"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6171633/",
+      "name": "Ucluelet",
+      "latitude": 48.94153,
+      "longitude": -125.54635,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6171633",
+          "url": "https://www.geonames.org/6171633"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q994047",
+          "url": "https://www.wikidata.org/wiki/Q994047"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q994047"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13561800/",
+      "name": "Univercity",
+      "latitude": 49.27849,
+      "longitude": -122.90503,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13561800",
+          "url": "https://www.geonames.org/13561800"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12156837/",
+      "name": "University",
+      "latitude": 43.66251,
+      "longitude": -79.40118,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12156837",
+          "url": "https://www.geonames.org/12156837"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13512547/",
+      "name": "University Endowment Lands",
+      "latitude": 49.26418,
+      "longitude": -123.239,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13512547",
+          "url": "https://www.geonames.org/13512547"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173331/",
+      "name": "Vancouver",
+      "latitude": 49.24966,
+      "longitude": -123.11934,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6173331",
+          "url": "https://www.geonames.org/6173331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24639",
+          "url": "https://www.wikidata.org/wiki/Q24639"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q24639"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173508/",
+      "name": "Varennes",
+      "latitude": 45.68338,
+      "longitude": -73.43246,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6173508",
+          "url": "https://www.geonames.org/6173508"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22410457",
+          "url": "https://www.wikidata.org/wiki/Q22410457"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22410457"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173577/",
+      "name": "Vaughan",
+      "latitude": 43.8361,
+      "longitude": -79.49827,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6173577",
+          "url": "https://www.geonames.org/6173577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44013",
+          "url": "https://www.wikidata.org/wiki/Q44013"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q44013"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6174041/",
+      "name": "Victoria",
+      "latitude": 48.4359,
+      "longitude": -123.35155,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6174041",
+          "url": "https://www.geonames.org/6174041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2132",
+          "url": "https://www.wikidata.org/wiki/Q2132"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2132"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6176823/",
+      "name": "Waterloo",
+      "latitude": 43.4668,
+      "longitude": -80.51639,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6176823",
+          "url": "https://www.geonames.org/6176823"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q639408",
+          "url": "https://www.wikidata.org/wiki/Q639408"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q639408"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8533869/",
+      "name": "West Vancouver",
+      "latitude": 49.3286,
+      "longitude": -123.16019,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1973"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8533869",
+          "url": "https://www.geonames.org/8533869"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q991329",
+          "url": "https://www.wikidata.org/wiki/Q991329"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q991329"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6182962/",
+      "name": "Windsor",
+      "latitude": 42.30008,
+      "longitude": -83.01654,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1904"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6182962",
+          "url": "https://www.geonames.org/6182962"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182625",
+          "url": "https://www.wikidata.org/wiki/Q182625"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q182625"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6183235/",
+      "name": "Winnipeg",
+      "latitude": 49.8844,
+      "longitude": -97.14704,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1948"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q16"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6183235",
+          "url": "https://www.geonames.org/6183235"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2135",
+          "url": "https://www.wikidata.org/wiki/Q2135"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2135"
+      }
+    }
+  ]
+}

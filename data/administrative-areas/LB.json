@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q822",
+      "name": "Lebanon",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:272103",
+          "url": "https://www.geonames.org/272103"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LBN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q822",
+          "url": "https://www.wikidata.org/wiki/Q822"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/272103/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q556146",
+      "name": "Akkar Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201370",
+          "url": "https://www.geonames.org/6201370"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-AK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q556146",
+          "url": "https://www.wikidata.org/wiki/Q556146"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201370/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q390267",
+      "name": "North Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:278297",
+          "url": "https://www.geonames.org/278297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-AS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q390267",
+          "url": "https://www.wikidata.org/wiki/Q390267"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/278297/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q651688",
+      "name": "Beirut Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:276780",
+          "url": "https://www.geonames.org/276780"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q651688",
+          "url": "https://www.wikidata.org/wiki/Q651688"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/276780/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q787753",
+      "name": "Baalbek-Hermel Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201371",
+          "url": "https://www.geonames.org/6201371"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-BH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q787753",
+          "url": "https://www.wikidata.org/wiki/Q787753"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201371/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q319632",
+      "name": "Beqaa Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:280282",
+          "url": "https://www.geonames.org/280282"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-BI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q319632",
+          "url": "https://www.wikidata.org/wiki/Q319632"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/280282/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q223643",
+      "name": "South Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:279894",
+          "url": "https://www.geonames.org/279894"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-JA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q223643",
+          "url": "https://www.wikidata.org/wiki/Q223643"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/279894/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q216945",
+      "name": "Mount Lebanon Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:273607",
+          "url": "https://www.geonames.org/273607"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-JL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q216945",
+          "url": "https://www.wikidata.org/wiki/Q216945"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/273607/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458417",
+      "name": "Nabatieh Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q822"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:444191",
+          "url": "https://www.geonames.org/444191"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LB-NA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458417",
+          "url": "https://www.wikidata.org/wiki/Q458417"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/444191/"
+      }
+    }
+  ]
+}

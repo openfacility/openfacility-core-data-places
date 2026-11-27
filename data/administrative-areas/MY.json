@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q833",
+      "name": "Malaysia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733045",
+          "url": "https://www.geonames.org/1733045"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MYS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "458"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q833",
+          "url": "https://www.wikidata.org/wiki/Q833"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733045/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q183032",
+      "name": "Johor",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733049",
+          "url": "https://www.geonames.org/1733049"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183032",
+          "url": "https://www.wikidata.org/wiki/Q183032"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733049/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188947",
+      "name": "Kedah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733048",
+          "url": "https://www.geonames.org/1733048"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188947",
+          "url": "https://www.wikidata.org/wiki/Q188947"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733048/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185944",
+      "name": "Kelantan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733044",
+          "url": "https://www.geonames.org/1733044"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185944",
+          "url": "https://www.wikidata.org/wiki/Q185944"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733044/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185221",
+      "name": "Malacca",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733035",
+          "url": "https://www.geonames.org/1733035"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185221",
+          "url": "https://www.wikidata.org/wiki/Q185221"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733035/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213893",
+      "name": "Negeri Sembilan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733043",
+          "url": "https://www.geonames.org/1733043"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213893",
+          "url": "https://www.wikidata.org/wiki/Q213893"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733043/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191346",
+      "name": "Pahang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733042",
+          "url": "https://www.geonames.org/1733042"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191346",
+          "url": "https://www.wikidata.org/wiki/Q191346"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733042/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188096",
+      "name": "Penang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733047",
+          "url": "https://www.geonames.org/1733047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188096",
+          "url": "https://www.wikidata.org/wiki/Q188096"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188953",
+      "name": "Perak",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733041",
+          "url": "https://www.geonames.org/1733041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188953",
+          "url": "https://www.wikidata.org/wiki/Q188953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733041/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213467",
+      "name": "Perlis",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733040",
+          "url": "https://www.geonames.org/1733040"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213467",
+          "url": "https://www.wikidata.org/wiki/Q213467"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733040/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189710",
+      "name": "Selangor",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733037",
+          "url": "https://www.geonames.org/1733037"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189710",
+          "url": "https://www.wikidata.org/wiki/Q189710"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733037/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189701",
+      "name": "Terengganu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733036",
+          "url": "https://www.geonames.org/1733036"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189701",
+          "url": "https://www.wikidata.org/wiki/Q189701"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733036/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179029",
+      "name": "Sabah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733039",
+          "url": "https://www.geonames.org/1733039"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179029",
+          "url": "https://www.wikidata.org/wiki/Q179029"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733039/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170462",
+      "name": "Sarawak",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733038",
+          "url": "https://www.geonames.org/1733038"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170462",
+          "url": "https://www.wikidata.org/wiki/Q170462"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733038/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1865",
+      "name": "Kuala Lumpur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1733046",
+          "url": "https://www.geonames.org/1733046"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1865",
+          "url": "https://www.wikidata.org/wiki/Q1865"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1733046/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q214504",
+      "name": "Labuan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1734240",
+          "url": "https://www.geonames.org/1734240"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214504",
+          "url": "https://www.wikidata.org/wiki/Q214504"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1734240/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q182378",
+      "name": "Putrajaya",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q833"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1996552",
+          "url": "https://www.geonames.org/1996552"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MY-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182378",
+          "url": "https://www.wikidata.org/wiki/Q182378"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1996552/"
+      }
+    }
+  ]
+}

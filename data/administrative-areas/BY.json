@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q184",
+      "name": "Belarus",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:630336",
+          "url": "https://www.geonames.org/630336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BLR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184",
+          "url": "https://www.wikidata.org/wiki/Q184"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/630336/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q173822",
+      "name": "Brest region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:629631",
+          "url": "https://www.geonames.org/629631"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-BR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173822",
+          "url": "https://www.wikidata.org/wiki/Q173822"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/629631/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2280",
+      "name": "Minsk",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:625143",
+          "url": "https://www.geonames.org/625143"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-HM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2280",
+          "url": "https://www.wikidata.org/wiki/Q2280"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/625143/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188732",
+      "name": "Gomel Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:628281",
+          "url": "https://www.geonames.org/628281"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-HO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188732",
+          "url": "https://www.wikidata.org/wiki/Q188732"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/628281/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191061",
+      "name": "Hrodna Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:628035",
+          "url": "https://www.geonames.org/628035"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-HR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191061",
+          "url": "https://www.wikidata.org/wiki/Q191061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/628035/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189822",
+      "name": "Mahilyow Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:625073",
+          "url": "https://www.geonames.org/625073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189822",
+          "url": "https://www.wikidata.org/wiki/Q189822"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/625073/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192959",
+      "name": "Minsk region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:625142",
+          "url": "https://www.geonames.org/625142"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-MI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192959",
+          "url": "https://www.wikidata.org/wiki/Q192959"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/625142/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185700",
+      "name": "Vitebsk Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q184"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:620134",
+          "url": "https://www.geonames.org/620134"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BY-VI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185700",
+          "url": "https://www.wikidata.org/wiki/Q185700"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/620134/"
+      }
+    }
+  ]
+}

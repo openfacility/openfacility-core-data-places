@@ -1,0 +1,582 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1049",
+      "name": "Sudan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:366755",
+          "url": "https://www.geonames.org/366755"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SDN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "729"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1049",
+          "url": "https://www.wikidata.org/wiki/Q1049"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/366755/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4116493",
+      "name": "Central Darfur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8394436",
+          "url": "https://www.geonames.org/8394436"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-DC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4116493",
+          "url": "https://www.wikidata.org/wiki/Q4116493"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8394436/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3545641",
+      "name": "East Darfur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8394435",
+          "url": "https://www.geonames.org/8394435"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-DE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3545641",
+          "url": "https://www.wikidata.org/wiki/Q3545641"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8394435/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q688306",
+      "name": "North Darfur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408666",
+          "url": "https://www.geonames.org/408666"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-DN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688306",
+          "url": "https://www.wikidata.org/wiki/Q688306"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408666/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q838778",
+      "name": "South Darfur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408660",
+          "url": "https://www.geonames.org/408660"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-DS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q838778",
+          "url": "https://www.wikidata.org/wiki/Q838778"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408660/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q846331",
+      "name": "West Darfur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408658",
+          "url": "https://www.geonames.org/408658"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-DW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q846331",
+          "url": "https://www.wikidata.org/wiki/Q846331"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408658/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q309478",
+      "name": "Al Qadarif",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408649",
+          "url": "https://www.geonames.org/408649"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-GD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309478",
+          "url": "https://www.wikidata.org/wiki/Q309478"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408649/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q536396",
+      "name": "West Kordofan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408659",
+          "url": "https://www.geonames.org/408659"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-GK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q536396",
+          "url": "https://www.wikidata.org/wiki/Q536396"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408659/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q309469",
+      "name": "Gezira",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408648",
+          "url": "https://www.geonames.org/408648"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-GZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309469",
+          "url": "https://www.wikidata.org/wiki/Q309469"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408648/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q954963",
+      "name": "Kassala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408663",
+          "url": "https://www.geonames.org/408663"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q954963",
+          "url": "https://www.wikidata.org/wiki/Q954963"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408663/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q310385",
+      "name": "Khartoum",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:379253",
+          "url": "https://www.geonames.org/379253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-KH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310385",
+          "url": "https://www.wikidata.org/wiki/Q310385"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/379253/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q864093",
+      "name": "North Kordofan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408667",
+          "url": "https://www.geonames.org/408667"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-KN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q864093",
+          "url": "https://www.wikidata.org/wiki/Q864093"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408667/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q465490",
+      "name": "South Kordofan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408661",
+          "url": "https://www.geonames.org/408661"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-KS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q465490",
+          "url": "https://www.wikidata.org/wiki/Q465490"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408661/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q309489",
+      "name": "Blue Nile State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408654",
+          "url": "https://www.geonames.org/408654"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-NB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q309489",
+          "url": "https://www.wikidata.org/wiki/Q309489"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408654/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q310118",
+      "name": "Northern State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:378389",
+          "url": "https://www.geonames.org/378389"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-NO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310118",
+          "url": "https://www.wikidata.org/wiki/Q310118"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/378389/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q849297",
+      "name": "River Nile",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408664",
+          "url": "https://www.geonames.org/408664"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-NR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q849297",
+          "url": "https://www.wikidata.org/wiki/Q849297"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408664/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q311371",
+      "name": "White Nile",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408653",
+          "url": "https://www.geonames.org/408653"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q311371",
+          "url": "https://www.wikidata.org/wiki/Q311371"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408653/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q310120",
+      "name": "Red Sea",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408646",
+          "url": "https://www.geonames.org/408646"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-RS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310120",
+          "url": "https://www.wikidata.org/wiki/Q310120"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408646/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q865534",
+      "name": "Sennar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1049"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:408669",
+          "url": "https://www.geonames.org/408669"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SD-SI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q865534",
+          "url": "https://www.wikidata.org/wiki/Q865534"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/408669/"
+      }
+    }
+  ]
+}

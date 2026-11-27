@@ -1,0 +1,402 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q962",
+      "name": "Benin",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2395170",
+          "url": "https://www.geonames.org/2395170"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BEN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "204"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q962",
+          "url": "https://www.wikidata.org/wiki/Q962"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2395170/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29154",
+      "name": "Atakora Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2395524",
+          "url": "https://www.geonames.org/2395524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-AK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29154",
+          "url": "https://www.wikidata.org/wiki/Q29154"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2395524/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29165",
+      "name": "Alibori Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597271",
+          "url": "https://www.geonames.org/2597271"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-AL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29165",
+          "url": "https://www.wikidata.org/wiki/Q29165"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597271/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29147",
+      "name": "Atlantique Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2395504",
+          "url": "https://www.geonames.org/2395504"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-AQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29147",
+          "url": "https://www.wikidata.org/wiki/Q29147"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2395504/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29136",
+      "name": "Borgou Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2394992",
+          "url": "https://www.geonames.org/2394992"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-BO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29136",
+          "url": "https://www.wikidata.org/wiki/Q29136"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2394992/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29141",
+      "name": "Collines department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597272",
+          "url": "https://www.geonames.org/2597272"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-CO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29141",
+          "url": "https://www.wikidata.org/wiki/Q29141"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597272/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29161",
+      "name": "Donga Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597274",
+          "url": "https://www.geonames.org/2597274"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-DO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29161",
+          "url": "https://www.wikidata.org/wiki/Q29161"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597274/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29173",
+      "name": "Kouffo Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597273",
+          "url": "https://www.geonames.org/2597273"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-KO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29173",
+          "url": "https://www.wikidata.org/wiki/Q29173"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597273/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29158",
+      "name": "Littoral",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597275",
+          "url": "https://www.geonames.org/2597275"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-LI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29158",
+          "url": "https://www.wikidata.org/wiki/Q29158"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597275/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29135",
+      "name": "Mono Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2392716",
+          "url": "https://www.geonames.org/2392716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-MO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29135",
+          "url": "https://www.wikidata.org/wiki/Q29135"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2392716/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29169",
+      "name": "Ouémé Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2392325",
+          "url": "https://www.geonames.org/2392325"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-OU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29169",
+          "url": "https://www.wikidata.org/wiki/Q29169"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2392325/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q32108",
+      "name": "Plateau Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597277",
+          "url": "https://www.geonames.org/2597277"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-PL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q32108",
+          "url": "https://www.wikidata.org/wiki/Q32108"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597277/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q29172",
+      "name": "Zou Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q962"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2390719",
+          "url": "https://www.geonames.org/2390719"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BJ-ZO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29172",
+          "url": "https://www.wikidata.org/wiki/Q29172"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2390719/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q35",
+      "name": "Denmark",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2623032",
+          "url": "https://www.geonames.org/2623032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "DK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "DNK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "208"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35",
+          "url": "https://www.wikidata.org/wiki/Q35"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2623032/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26067",
+      "name": "North Denmark Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6418540",
+          "url": "https://www.geonames.org/6418540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DK-81"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26067",
+          "url": "https://www.wikidata.org/wiki/Q26067"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6418540/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26586",
+      "name": "Central Denmark",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6418539",
+          "url": "https://www.geonames.org/6418539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DK-82"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26586",
+          "url": "https://www.wikidata.org/wiki/Q26586"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6418539/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26061",
+      "name": "Southern Denmark",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6418542",
+          "url": "https://www.geonames.org/6418542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DK-83"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26061",
+          "url": "https://www.wikidata.org/wiki/Q26061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6418542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26073",
+      "name": "Capital Region of Denmark",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6418538",
+          "url": "https://www.geonames.org/6418538"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DK-84"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26073",
+          "url": "https://www.wikidata.org/wiki/Q26073"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6418538/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26589",
+      "name": "Region Zealand",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6418541",
+          "url": "https://www.geonames.org/6418541"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DK-85"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26589",
+          "url": "https://www.wikidata.org/wiki/Q26589"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6418541/"
+      }
+    }
+  ]
+}

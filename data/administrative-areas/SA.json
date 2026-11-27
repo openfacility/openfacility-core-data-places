@@ -1,0 +1,432 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q851",
+      "name": "Saudi Arabia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:102358",
+          "url": "https://www.geonames.org/102358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SAU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "682"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q851",
+          "url": "https://www.wikidata.org/wiki/Q851"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/102358/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1249255",
+      "name": "Riyadh Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:108411",
+          "url": "https://www.geonames.org/108411"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1249255",
+          "url": "https://www.wikidata.org/wiki/Q1249255"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/108411/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234167",
+      "name": "Mecca Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:104514",
+          "url": "https://www.geonames.org/104514"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234167",
+          "url": "https://www.wikidata.org/wiki/Q234167"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/104514/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236027",
+      "name": "Medina Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:109224",
+          "url": "https://www.geonames.org/109224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236027",
+          "url": "https://www.wikidata.org/wiki/Q236027"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/109224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q953508",
+      "name": "Eastern Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:108241",
+          "url": "https://www.geonames.org/108241"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q953508",
+          "url": "https://www.wikidata.org/wiki/Q953508"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/108241/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1105411",
+      "name": "Al-Qassim",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:108933",
+          "url": "https://www.geonames.org/108933"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1105411",
+          "url": "https://www.wikidata.org/wiki/Q1105411"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/108933/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q243656",
+      "name": "Ḥaʼil Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:106280",
+          "url": "https://www.geonames.org/106280"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q243656",
+          "url": "https://www.wikidata.org/wiki/Q243656"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/106280/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1315953",
+      "name": "Tabuk Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:101627",
+          "url": "https://www.geonames.org/101627"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1315953",
+          "url": "https://www.wikidata.org/wiki/Q1315953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/101627/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q201781",
+      "name": "Northern Borders Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:109579",
+          "url": "https://www.geonames.org/109579"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201781",
+          "url": "https://www.wikidata.org/wiki/Q201781"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/109579/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q269973",
+      "name": "Jazan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:105298",
+          "url": "https://www.geonames.org/105298"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q269973",
+          "url": "https://www.wikidata.org/wiki/Q269973"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/105298/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q464718",
+      "name": "Najran Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:103628",
+          "url": "https://www.geonames.org/103628"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q464718",
+          "url": "https://www.wikidata.org/wiki/Q464718"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/103628/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q852774",
+      "name": "Al-Baha Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:109954",
+          "url": "https://www.geonames.org/109954"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q852774",
+          "url": "https://www.wikidata.org/wiki/Q852774"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/109954/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1471266",
+      "name": "Al-Jowf Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:109470",
+          "url": "https://www.geonames.org/109470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1471266",
+          "url": "https://www.wikidata.org/wiki/Q1471266"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/109470/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q779855",
+      "name": "Asir Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q851"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:108179",
+          "url": "https://www.geonames.org/108179"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SA-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q779855",
+          "url": "https://www.wikidata.org/wiki/Q779855"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/108179/"
+      }
+    }
+  ]
+}

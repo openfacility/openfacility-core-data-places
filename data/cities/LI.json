@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3042052/",
+      "name": "Nendeln",
+      "latitude": 47.19846,
+      "longitude": 9.543,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q4540"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q347"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042052",
+          "url": "https://www.geonames.org/3042052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q991615",
+          "url": "https://www.wikidata.org/wiki/Q991615"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q991615"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3042041/",
+      "name": "Schaan",
+      "latitude": 47.16498,
+      "longitude": 9.50867,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q49657"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q347"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3042041",
+          "url": "https://www.geonames.org/3042041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33714985",
+          "url": "https://www.wikidata.org/wiki/Q33714985"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33714985"
+      }
+    }
+  ]
+}

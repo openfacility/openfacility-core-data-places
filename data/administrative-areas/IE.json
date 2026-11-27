@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q27",
+      "name": "Ireland",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2963597",
+          "url": "https://www.geonames.org/2963597"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "IRL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "372"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27",
+          "url": "https://www.wikidata.org/wiki/Q27"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2963597/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q164421",
+      "name": "Connacht",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521313",
+          "url": "https://www.geonames.org/7521313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IE-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q164421",
+          "url": "https://www.wikidata.org/wiki/Q164421"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521313/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q159736",
+      "name": "Leinster",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521314",
+          "url": "https://www.geonames.org/7521314"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IE-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q159736",
+          "url": "https://www.wikidata.org/wiki/Q159736"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521314/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131438",
+      "name": "Munster",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521315",
+          "url": "https://www.geonames.org/7521315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IE-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131438",
+          "url": "https://www.wikidata.org/wiki/Q131438"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521315/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q93195",
+      "name": "Ulster",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521316",
+          "url": "https://www.geonames.org/7521316"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IE-U"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q93195",
+          "url": "https://www.wikidata.org/wiki/Q93195"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521316/"
+      }
+    }
+  ]
+}

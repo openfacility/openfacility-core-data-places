@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3947322/",
+      "name": "Arequipa",
+      "latitude": -16.39899,
+      "longitude": -71.53747,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q205068"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q419"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3947322",
+          "url": "https://www.geonames.org/3947322"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q159273",
+          "url": "https://www.wikidata.org/wiki/Q159273"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q159273"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3936456/",
+      "name": "Lima",
+      "latitude": -12.04318,
+      "longitude": -77.02824,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q579240"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q419"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3936456",
+          "url": "https://www.geonames.org/3936456"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2868",
+          "url": "https://www.wikidata.org/wiki/Q2868"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2868"
+      }
+    }
+  ]
+}

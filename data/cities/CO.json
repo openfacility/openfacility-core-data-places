@@ -1,0 +1,421 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3689147/",
+      "name": "Barranquilla",
+      "latitude": 10.96854,
+      "longitude": -74.78132,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q230882"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3689147",
+          "url": "https://www.geonames.org/3689147"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696589",
+          "url": "https://www.wikidata.org/wiki/Q23696589"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696589"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3688689/",
+      "name": "Bogotá",
+      "latitude": 4.60971,
+      "longitude": -74.08175,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2841"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688689",
+          "url": "https://www.geonames.org/3688689"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2841",
+          "url": "https://www.wikidata.org/wiki/Q2841"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2841"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3688656/",
+      "name": "Bolívar",
+      "latitude": 5.9893,
+      "longitude": -73.77058,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235166"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688656",
+          "url": "https://www.geonames.org/3688656"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696378",
+          "url": "https://www.wikidata.org/wiki/Q23696378"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696378"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3688539/",
+      "name": "Boyacá",
+      "latitude": 5.45371,
+      "longitude": -73.3625,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q121233"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688539",
+          "url": "https://www.geonames.org/3688539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696428",
+          "url": "https://www.wikidata.org/wiki/Q23696428"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696428"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3688465/",
+      "name": "Bucaramanga",
+      "latitude": 7.125,
+      "longitude": -73.11895,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235166"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3688465",
+          "url": "https://www.geonames.org/3688465"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696461",
+          "url": "https://www.wikidata.org/wiki/Q23696461"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696461"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3687925/",
+      "name": "Cali",
+      "latitude": 3.43054,
+      "longitude": -76.5199,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q13990"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3687925",
+          "url": "https://www.geonames.org/3687925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696223",
+          "url": "https://www.wikidata.org/wiki/Q23696223"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696223"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3687238/",
+      "name": "Cartagena",
+      "latitude": 10.39817,
+      "longitude": -75.49328,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q230597"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3687238",
+          "url": "https://www.geonames.org/3687238"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696017",
+          "url": "https://www.wikidata.org/wiki/Q23696017"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696017"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3678186/",
+      "name": "La Paz",
+      "latitude": 10.38439,
+      "longitude": -73.17332,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q234916"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3678186",
+          "url": "https://www.geonames.org/3678186"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23688579",
+          "url": "https://www.wikidata.org/wiki/Q23688579"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23688579"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3675443/",
+      "name": "Manizales",
+      "latitude": 5.0668,
+      "longitude": -75.50684,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q230607"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3675443",
+          "url": "https://www.geonames.org/3675443"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235190",
+          "url": "https://www.wikidata.org/wiki/Q235190"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q235190"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3674962/",
+      "name": "Medellín",
+      "latitude": 6.245,
+      "longitude": -75.57151,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123304"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3674962",
+          "url": "https://www.geonames.org/3674962"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23686302",
+          "url": "https://www.wikidata.org/wiki/Q23686302"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23686302"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3674453/",
+      "name": "Montería",
+      "latitude": 8.75081,
+      "longitude": -75.87823,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q234912"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3674453",
+          "url": "https://www.geonames.org/3674453"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23686742",
+          "url": "https://www.wikidata.org/wiki/Q23686742"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23686742"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3689816/",
+      "name": "Santa Fe de Antioquia",
+      "latitude": 6.55687,
+      "longitude": -75.82806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123304"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3689816",
+          "url": "https://www.geonames.org/3689816"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23696905",
+          "url": "https://www.wikidata.org/wiki/Q23696905"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23696905"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3666608/",
+      "name": "Tunja",
+      "latitude": 5.54481,
+      "longitude": -73.35756,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q121233"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q739"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3666608",
+          "url": "https://www.geonames.org/3666608"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31945583",
+          "url": "https://www.wikidata.org/wiki/Q31945583"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31945583"
+      }
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q219060",
+      "name": "Palestine",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6254930",
+          "url": "https://www.geonames.org/6254930"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "PSE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "275"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q219060",
+          "url": "https://www.wikidata.org/wiki/Q219060"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6254930/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q247037",
+      "name": "Bethlehem Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-BTH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q247037",
+          "url": "https://www.wikidata.org/wiki/Q247037"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q592249",
+      "name": "Deir al-Balah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-DEB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q592249",
+          "url": "https://www.wikidata.org/wiki/Q592249"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q762573",
+      "name": "Gaza Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-GZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q762573",
+          "url": "https://www.wikidata.org/wiki/Q762573"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q264180",
+      "name": "Hebron Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-HBN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q264180",
+          "url": "https://www.wikidata.org/wiki/Q264180"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q941828",
+      "name": "Quds Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-JEM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q941828",
+          "url": "https://www.wikidata.org/wiki/Q941828"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q519311",
+      "name": "Jenin Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-JEN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q519311",
+          "url": "https://www.wikidata.org/wiki/Q519311"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q658527",
+      "name": "Jericho Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-JRH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q658527",
+          "url": "https://www.wikidata.org/wiki/Q658527"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q948026",
+      "name": "Khan Yunis Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-KYS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q948026",
+          "url": "https://www.wikidata.org/wiki/Q948026"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1074138",
+      "name": "Nablus Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-NBS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1074138",
+          "url": "https://www.wikidata.org/wiki/Q1074138"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181636",
+      "name": "North Gaza Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-NGZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181636",
+          "url": "https://www.wikidata.org/wiki/Q181636"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1074443",
+      "name": "Qalqilya Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-QQA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1074443",
+          "url": "https://www.wikidata.org/wiki/Q1074443"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1093166",
+      "name": "Ramallah and al-Bireh Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-RBH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1093166",
+          "url": "https://www.wikidata.org/wiki/Q1093166"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1074341",
+      "name": "Rafah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-RFH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1074341",
+          "url": "https://www.wikidata.org/wiki/Q1074341"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q926530",
+      "name": "Salfit Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-SLT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q926530",
+          "url": "https://www.wikidata.org/wiki/Q926530"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q948228",
+      "name": "Tubas Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-TBS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q948228",
+          "url": "https://www.wikidata.org/wiki/Q948228"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1093157",
+      "name": "Tulkarm Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219060"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PS-TKM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1093157",
+          "url": "https://www.wikidata.org/wiki/Q1093157"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3039163/",
+      "name": "Sant Julià de Lòria",
+      "latitude": 42.46372,
+      "longitude": 1.49129,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q24282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q228"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3039163",
+          "url": "https://www.geonames.org/3039163"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1120573",
+          "url": "https://www.wikidata.org/wiki/Q1120573"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1120573"
+      }
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q219",
+      "name": "Bulgaria",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:732800",
+          "url": "https://www.geonames.org/732800"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BGR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "100"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q219",
+          "url": "https://www.wikidata.org/wiki/Q219"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/732800/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q804311",
+      "name": "Blagoevgrad",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:733192",
+          "url": "https://www.geonames.org/733192"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q804311",
+          "url": "https://www.wikidata.org/wiki/Q804311"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/733192/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q369220",
+      "name": "Burgas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:732771",
+          "url": "https://www.geonames.org/732771"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q369220",
+          "url": "https://www.wikidata.org/wiki/Q369220"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/732771/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q183487",
+      "name": "Varna",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:726051",
+          "url": "https://www.geonames.org/726051"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183487",
+          "url": "https://www.wikidata.org/wiki/Q183487"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/726051/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012621",
+      "name": "Veliko Tarnovo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864561",
+          "url": "https://www.geonames.org/864561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012621",
+          "url": "https://www.wikidata.org/wiki/Q2012621"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864561/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012772",
+      "name": "Vidin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864562",
+          "url": "https://www.geonames.org/864562"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012772",
+          "url": "https://www.wikidata.org/wiki/Q2012772"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864562/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012785",
+      "name": "Vratsa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:725713",
+          "url": "https://www.geonames.org/725713"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012785",
+          "url": "https://www.wikidata.org/wiki/Q2012785"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/725713/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1007272",
+      "name": "Gabrovo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864552",
+          "url": "https://www.geonames.org/864552"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1007272",
+          "url": "https://www.wikidata.org/wiki/Q1007272"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864552/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q907395",
+      "name": "Dobrich",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:726419",
+          "url": "https://www.geonames.org/726419"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q907395",
+          "url": "https://www.wikidata.org/wiki/Q907395"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/726419/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1104675",
+      "name": "Kardzhali",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864553",
+          "url": "https://www.geonames.org/864553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1104675",
+          "url": "https://www.wikidata.org/wiki/Q1104675"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864553/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1112985",
+      "name": "Kyustendil",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864554",
+          "url": "https://www.geonames.org/864554"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1112985",
+          "url": "https://www.wikidata.org/wiki/Q1112985"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864554/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q6587068",
+      "name": "Lovech",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:729560",
+          "url": "https://www.geonames.org/729560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6587068",
+          "url": "https://www.wikidata.org/wiki/Q6587068"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/729560/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012057",
+      "name": "Montana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:453753",
+          "url": "https://www.geonames.org/453753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012057",
+          "url": "https://www.wikidata.org/wiki/Q2012057"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/453753/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012227",
+      "name": "Pazardzhik",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:728379",
+          "url": "https://www.geonames.org/728379"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012227",
+          "url": "https://www.wikidata.org/wiki/Q2012227"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/728379/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012234",
+      "name": "Pernik",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:728331",
+          "url": "https://www.geonames.org/728331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012234",
+          "url": "https://www.wikidata.org/wiki/Q2012234"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/728331/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012242",
+      "name": "Pleven",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:728204",
+          "url": "https://www.geonames.org/728204"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012242",
+          "url": "https://www.wikidata.org/wiki/Q2012242"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/728204/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187874",
+      "name": "Plovdiv",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:728194",
+          "url": "https://www.geonames.org/728194"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187874",
+          "url": "https://www.wikidata.org/wiki/Q187874"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/728194/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2790675",
+      "name": "Razgrad",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:453751",
+          "url": "https://www.geonames.org/453751"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2790675",
+          "url": "https://www.wikidata.org/wiki/Q2790675"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/453751/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1251933",
+      "name": "Ruse",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:727524",
+          "url": "https://www.geonames.org/727524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1251933",
+          "url": "https://www.wikidata.org/wiki/Q1251933"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/727524/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012423",
+      "name": "Silistra",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864556",
+          "url": "https://www.geonames.org/864556"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012423",
+          "url": "https://www.wikidata.org/wiki/Q2012423"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864556/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q113120",
+      "name": "Sliven",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864557",
+          "url": "https://www.geonames.org/864557"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q113120",
+          "url": "https://www.wikidata.org/wiki/Q113120"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864557/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012430",
+      "name": "Smolyan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864558",
+          "url": "https://www.geonames.org/864558"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012430",
+          "url": "https://www.wikidata.org/wiki/Q2012430"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864558/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1585725",
+      "name": "Sofia City",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:731061",
+          "url": "https://www.geonames.org/731061"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1585725",
+          "url": "https://www.wikidata.org/wiki/Q1585725"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/731061/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202904",
+      "name": "Sofia Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:727012",
+          "url": "https://www.geonames.org/727012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202904",
+          "url": "https://www.wikidata.org/wiki/Q202904"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/727012/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012583",
+      "name": "Stara Zagora",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864559",
+          "url": "https://www.geonames.org/864559"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012583",
+          "url": "https://www.wikidata.org/wiki/Q2012583"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864559/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012589",
+      "name": "Targovishte",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864560",
+          "url": "https://www.geonames.org/864560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012589",
+          "url": "https://www.wikidata.org/wiki/Q2012589"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864560/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q182809",
+      "name": "Haskovo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:730436",
+          "url": "https://www.geonames.org/730436"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182809",
+          "url": "https://www.wikidata.org/wiki/Q182809"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/730436/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q184981",
+      "name": "Shumen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864555",
+          "url": "https://www.geonames.org/864555"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184981",
+          "url": "https://www.wikidata.org/wiki/Q184981"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864555/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q220736",
+      "name": "Yambol",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q219"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864563",
+          "url": "https://www.geonames.org/864563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BG-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220736",
+          "url": "https://www.wikidata.org/wiki/Q220736"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864563/"
+      }
+    }
+  ]
+}

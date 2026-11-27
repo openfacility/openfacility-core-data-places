@@ -1,0 +1,402 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q810",
+      "name": "Jordan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:248816",
+          "url": "https://www.geonames.org/248816"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "JO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "JOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "400"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q810",
+          "url": "https://www.wikidata.org/wiki/Q810"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/248816/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q506658",
+      "name": "Ajloun Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443120",
+          "url": "https://www.geonames.org/443120"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-AJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q506658",
+          "url": "https://www.wikidata.org/wiki/Q506658"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443120/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q472788",
+      "name": "Amman Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250439",
+          "url": "https://www.geonames.org/250439"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-AM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q472788",
+          "url": "https://www.wikidata.org/wiki/Q472788"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/250439/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q260796",
+      "name": "Aqaba Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443122",
+          "url": "https://www.geonames.org/443122"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-AQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q260796",
+          "url": "https://www.wikidata.org/wiki/Q260796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443122/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q750259",
+      "name": "Tafilah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250199",
+          "url": "https://www.geonames.org/250199"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-AT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q750259",
+          "url": "https://www.wikidata.org/wiki/Q750259"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/250199/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q721445",
+      "name": "Zarqa Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250092",
+          "url": "https://www.geonames.org/250092"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-AZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q721445",
+          "url": "https://www.wikidata.org/wiki/Q721445"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/250092/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q721431",
+      "name": "Balqa Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250751",
+          "url": "https://www.geonames.org/250751"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q721431",
+          "url": "https://www.wikidata.org/wiki/Q721431"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/250751/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q721441",
+      "name": "Irbid Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:248944",
+          "url": "https://www.geonames.org/248944"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-IR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q721441",
+          "url": "https://www.wikidata.org/wiki/Q721441"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/248944/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q750270",
+      "name": "Jerash Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443121",
+          "url": "https://www.geonames.org/443121"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-JA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q750270",
+          "url": "https://www.wikidata.org/wiki/Q750270"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443121/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q735245",
+      "name": "Karak Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250625",
+          "url": "https://www.geonames.org/250625"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q735245",
+          "url": "https://www.wikidata.org/wiki/Q735245"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/250625/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q854871",
+      "name": "Mafraq Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:250583",
+          "url": "https://www.geonames.org/250583"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q854871",
+          "url": "https://www.wikidata.org/wiki/Q854871"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/250583/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q750447",
+      "name": "Madaba Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443123",
+          "url": "https://www.geonames.org/443123"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-MD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q750447",
+          "url": "https://www.wikidata.org/wiki/Q750447"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443123/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q606340",
+      "name": "Ma'an Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q810"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:248380",
+          "url": "https://www.geonames.org/248380"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JO-MN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q606340",
+          "url": "https://www.wikidata.org/wiki/Q606340"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/248380/"
+      }
+    }
+  ]
+}

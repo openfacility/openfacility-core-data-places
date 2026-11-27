@@ -1,0 +1,342 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q37",
+      "name": "Lithuania",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:597427",
+          "url": "https://www.geonames.org/597427"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LTU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "440"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q37",
+          "url": "https://www.wikidata.org/wiki/Q37"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/597427/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q669470",
+      "name": "Alytus County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864389",
+          "url": "https://www.geonames.org/864389"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-AL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q669470",
+          "url": "https://www.wikidata.org/wiki/Q669470"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864389/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q475207",
+      "name": "Klaipėda County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864478",
+          "url": "https://www.geonames.org/864478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-KL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q475207",
+          "url": "https://www.wikidata.org/wiki/Q475207"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864478/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q853861",
+      "name": "Kaunas County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864477",
+          "url": "https://www.geonames.org/864477"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-KU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q853861",
+          "url": "https://www.wikidata.org/wiki/Q853861"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864477/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q853948",
+      "name": "Marijampolė County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864479",
+          "url": "https://www.geonames.org/864479"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-MR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q853948",
+          "url": "https://www.wikidata.org/wiki/Q853948"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864479/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188085",
+      "name": "Panevėžys County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864480",
+          "url": "https://www.geonames.org/864480"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-PN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188085",
+          "url": "https://www.wikidata.org/wiki/Q188085"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864480/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q186410",
+      "name": "Šiauliai County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864481",
+          "url": "https://www.geonames.org/864481"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q186410",
+          "url": "https://www.wikidata.org/wiki/Q186410"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864481/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188960",
+      "name": "Tauragė County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864482",
+          "url": "https://www.geonames.org/864482"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188960",
+          "url": "https://www.wikidata.org/wiki/Q188960"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864482/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188963",
+      "name": "Telšiai County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864483",
+          "url": "https://www.geonames.org/864483"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-TE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188963",
+          "url": "https://www.wikidata.org/wiki/Q188963"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864483/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188659",
+      "name": "Utena County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864484",
+          "url": "https://www.geonames.org/864484"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-UT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188659",
+          "url": "https://www.wikidata.org/wiki/Q188659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864484/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188061",
+      "name": "Vilnius County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q37"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:864485",
+          "url": "https://www.geonames.org/864485"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LT-VL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188061",
+          "url": "https://www.wikidata.org/wiki/Q188061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/864485/"
+      }
+    }
+  ]
+}

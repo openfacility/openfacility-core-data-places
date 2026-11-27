@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1205733/",
+      "name": "Chattogram",
+      "latitude": 22.3384,
+      "longitude": 91.83168,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q158087"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q902"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1205733",
+          "url": "https://www.geonames.org/1205733"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q376749",
+          "url": "https://www.wikidata.org/wiki/Q376749"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q376749"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1185241/",
+      "name": "Dhaka",
+      "latitude": 23.7104,
+      "longitude": 90.40744,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q330158"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q902"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1185241",
+          "url": "https://www.geonames.org/1185241"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1354",
+          "url": "https://www.wikidata.org/wiki/Q1354"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1354"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7479153/",
+      "name": "Hāmipur",
+      "latitude": 23.15117,
+      "longitude": 89.2451,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q501696"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q902"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7479153",
+          "url": "https://www.geonames.org/7479153"
+        }
+      ]
+    }
+  ]
+}

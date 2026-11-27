@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285279/",
+      "name": "Abū Dīs",
+      "latitude": 31.76215,
+      "longitude": 35.26166,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219060"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285279",
+          "url": "https://www.geonames.org/285279"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q246590",
+          "url": "https://www.wikidata.org/wiki/Q246590"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q246590"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/284315/",
+      "name": "Bethlehem",
+      "latitude": 31.70487,
+      "longitude": 35.20376,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219060"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:284315",
+          "url": "https://www.geonames.org/284315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5776",
+          "url": "https://www.wikidata.org/wiki/Q5776"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5776"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7303419/",
+      "name": "East Jerusalem",
+      "latitude": 31.78336,
+      "longitude": 35.23388,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219060"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7303419",
+          "url": "https://www.geonames.org/7303419"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q212938",
+          "url": "https://www.wikidata.org/wiki/Q212938"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q212938"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/281133/",
+      "name": "Gaza",
+      "latitude": 31.50161,
+      "longitude": 34.46672,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219060"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:281133",
+          "url": "https://www.geonames.org/281133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47492",
+          "url": "https://www.wikidata.org/wiki/Q47492"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q47492"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285066/",
+      "name": "Hebron",
+      "latitude": 31.52935,
+      "longitude": 35.0938,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219060"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285066",
+          "url": "https://www.geonames.org/285066"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168225",
+          "url": "https://www.wikidata.org/wiki/Q168225"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168225"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/282615/",
+      "name": "Nablus",
+      "latitude": 32.22111,
+      "longitude": 35.25444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219060"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:282615",
+          "url": "https://www.geonames.org/282615"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214178",
+          "url": "https://www.wikidata.org/wiki/Q214178"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q214178"
+      }
+    }
+  ]
+}

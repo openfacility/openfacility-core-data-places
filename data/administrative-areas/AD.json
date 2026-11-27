@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q228",
+      "name": "Andorra",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3041565",
+          "url": "https://www.geonames.org/3041565"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "AND"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "020"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q228",
+          "url": "https://www.wikidata.org/wiki/Q228"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3041565/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24260",
+      "name": "Canillo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3041203",
+          "url": "https://www.geonames.org/3041203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24260",
+          "url": "https://www.wikidata.org/wiki/Q24260"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3041203/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24269",
+      "name": "Encamp",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3040684",
+          "url": "https://www.geonames.org/3040684"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24269",
+          "url": "https://www.wikidata.org/wiki/Q24269"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3040684/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24276",
+      "name": "La Massana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3040131",
+          "url": "https://www.geonames.org/3040131"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24276",
+          "url": "https://www.wikidata.org/wiki/Q24276"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3040131/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24272",
+      "name": "Ordino",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3039676",
+          "url": "https://www.geonames.org/3039676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24272",
+          "url": "https://www.wikidata.org/wiki/Q24272"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3039676/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24282",
+      "name": "Sant Julià de Lòria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3039162",
+          "url": "https://www.geonames.org/3039162"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24282",
+          "url": "https://www.wikidata.org/wiki/Q24282"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3039162/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2522163",
+      "name": "Andorra la Vella",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3041566",
+          "url": "https://www.geonames.org/3041566"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2522163",
+          "url": "https://www.wikidata.org/wiki/Q2522163"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3041566/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24286",
+      "name": "Escaldes-Engordany",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q228"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3338529",
+          "url": "https://www.geonames.org/3338529"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AD-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24286",
+          "url": "https://www.wikidata.org/wiki/Q24286"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3338529/"
+      }
+    }
+  ]
+}

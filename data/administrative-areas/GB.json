@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q145",
+      "name": "United Kingdom",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2635167",
+          "url": "https://www.geonames.org/2635167"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GBR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "826"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q145",
+          "url": "https://www.wikidata.org/wiki/Q145"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2635167/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21",
+      "name": "England",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q145"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6269131",
+          "url": "https://www.geonames.org/6269131"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GB-ENG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21",
+          "url": "https://www.wikidata.org/wiki/Q21"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6269131/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26",
+      "name": "Northern Ireland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q145"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2641364",
+          "url": "https://www.geonames.org/2641364"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GB-NIR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26",
+          "url": "https://www.wikidata.org/wiki/Q26"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2641364/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q22",
+      "name": "Scotland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q145"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2638360",
+          "url": "https://www.geonames.org/2638360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GB-SCT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22",
+          "url": "https://www.wikidata.org/wiki/Q22"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2638360/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25",
+      "name": "Wales",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q145"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2634895",
+          "url": "https://www.geonames.org/2634895"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GB-WLS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25",
+          "url": "https://www.wikidata.org/wiki/Q25"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2634895/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2652 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1512086/",
+      "name": "Akademgorodok",
+      "latitude": 54.8523,
+      "longitude": 83.106,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5851"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1512086",
+          "url": "https://www.geonames.org/1512086"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q83627",
+          "url": "https://www.wikidata.org/wiki/Q83627"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q83627"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/581357/",
+      "name": "Apatity",
+      "latitude": 67.58267,
+      "longitude": 33.41339,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1759"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:581357",
+          "url": "https://www.geonames.org/581357"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103661",
+          "url": "https://www.wikidata.org/wiki/Q103661"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q103661"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/581049/",
+      "name": "Arkhangel’sk",
+      "latitude": 64.5461,
+      "longitude": 40.55183,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1875"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:581049",
+          "url": "https://www.geonames.org/581049"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1851",
+          "url": "https://www.wikidata.org/wiki/Q1851"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1851"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/580497/",
+      "name": "Astrakhan",
+      "latitude": 46.34968,
+      "longitude": 48.04076,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3941"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:580497",
+          "url": "https://www.geonames.org/580497"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3927",
+          "url": "https://www.wikidata.org/wiki/Q3927"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3927"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1510853/",
+      "name": "Barnaul",
+      "latitude": 53.36199,
+      "longitude": 83.72786,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5942"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1510853",
+          "url": "https://www.geonames.org/1510853"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6014",
+          "url": "https://www.wikidata.org/wiki/Q6014"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6014"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/571476/",
+      "name": "Bryansk",
+      "latitude": 53.27096,
+      "longitude": 34.32143,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2810"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:571476",
+          "url": "https://www.geonames.org/571476"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2801",
+          "url": "https://www.wikidata.org/wiki/Q2801"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2801"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1508291/",
+      "name": "Chelyabinsk",
+      "latitude": 55.1611,
+      "longitude": 61.42877,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5714"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1508291",
+          "url": "https://www.geonames.org/1508291"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q906",
+          "url": "https://www.wikidata.org/wiki/Q906"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q906"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/568808/",
+      "name": "Chernogolovka",
+      "latitude": 56.00121,
+      "longitude": 38.36492,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:568808",
+          "url": "https://www.geonames.org/568808"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q198047",
+          "url": "https://www.wikidata.org/wiki/Q198047"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q198047"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/566199/",
+      "name": "Dimitrovgrad",
+      "latitude": 54.21386,
+      "longitude": 49.61838,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5634"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:566199",
+          "url": "https://www.geonames.org/566199"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q135285",
+          "url": "https://www.wikidata.org/wiki/Q135285"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q135285"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/566181/",
+      "name": "Dinskaya",
+      "latitude": 45.21672,
+      "longitude": 39.2259,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3680"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:566181",
+          "url": "https://www.geonames.org/566181"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q918477",
+          "url": "https://www.wikidata.org/wiki/Q918477"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q918477"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/565614/",
+      "name": "Dolgoprudnyy",
+      "latitude": 55.94958,
+      "longitude": 37.50183,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:565614",
+          "url": "https://www.geonames.org/565614"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q135394",
+          "url": "https://www.wikidata.org/wiki/Q135394"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q135394"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/564719/",
+      "name": "Dubna",
+      "latitude": 56.74049,
+      "longitude": 37.18648,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:564719",
+          "url": "https://www.geonames.org/564719"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q135466",
+          "url": "https://www.wikidata.org/wiki/Q135466"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q135466"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/561887/",
+      "name": "Gatchina",
+      "latitude": 59.57639,
+      "longitude": 30.12833,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:561887",
+          "url": "https://www.geonames.org/561887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7436",
+          "url": "https://www.wikidata.org/wiki/Q7436"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7436"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2023469/",
+      "name": "Irkutsk",
+      "latitude": 52.29566,
+      "longitude": 104.29076,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q6585"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2023469",
+          "url": "https://www.geonames.org/2023469"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6576",
+          "url": "https://www.wikidata.org/wiki/Q6576"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6576"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/555312/",
+      "name": "Ivanovo",
+      "latitude": 56.99988,
+      "longitude": 40.97257,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2654"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:555312",
+          "url": "https://www.geonames.org/555312"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2630",
+          "url": "https://www.wikidata.org/wiki/Q2630"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2630"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/554840/",
+      "name": "Izhevsk",
+      "latitude": 56.85225,
+      "longitude": 53.19862,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5422"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:554840",
+          "url": "https://www.geonames.org/554840"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5426",
+          "url": "https://www.wikidata.org/wiki/Q5426"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5426"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/554234/",
+      "name": "Kaliningrad",
+      "latitude": 54.70639,
+      "longitude": 20.51102,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1749"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:554234",
+          "url": "https://www.geonames.org/554234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1829",
+          "url": "https://www.wikidata.org/wiki/Q1829"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1829"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/553915/",
+      "name": "Kaluga",
+      "latitude": 54.53063,
+      "longitude": 36.27,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2842"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:553915",
+          "url": "https://www.geonames.org/553915"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2837",
+          "url": "https://www.wikidata.org/wiki/Q2837"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2837"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/551487/",
+      "name": "Kazan",
+      "latitude": 55.78874,
+      "longitude": 49.12214,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5481"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:551487",
+          "url": "https://www.geonames.org/551487"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q900",
+          "url": "https://www.wikidata.org/wiki/Q900"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q900"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1503901/",
+      "name": "Kemerovo",
+      "latitude": 55.35417,
+      "longitude": 86.10435,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q6076"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1503901",
+          "url": "https://www.geonames.org/1503901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6066",
+          "url": "https://www.wikidata.org/wiki/Q6066"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6066"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2022890/",
+      "name": "Khabarovsk",
+      "latitude": 48.46204,
+      "longitude": 135.0971,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q7788"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2022890",
+          "url": "https://www.geonames.org/2022890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4454",
+          "url": "https://www.wikidata.org/wiki/Q4454"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4454"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/548408/",
+      "name": "Kirov",
+      "latitude": 58.59809,
+      "longitude": 49.65783,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5387"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:548408",
+          "url": "https://www.geonames.org/548408"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5384",
+          "url": "https://www.wikidata.org/wiki/Q5384"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5384"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1502847/",
+      "name": "Kol’tsovo",
+      "latitude": 54.94204,
+      "longitude": 83.19192,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5851"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1502847",
+          "url": "https://www.geonames.org/1502847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1002766",
+          "url": "https://www.wikidata.org/wiki/Q1002766"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1002766"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/542420/",
+      "name": "Krasnodar",
+      "latitude": 45.04534,
+      "longitude": 38.98178,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3680"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:542420",
+          "url": "https://www.geonames.org/542420"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3646",
+          "url": "https://www.wikidata.org/wiki/Q3646"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3646"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1502026/",
+      "name": "Krasnoyarsk",
+      "latitude": 56.03742,
+      "longitude": 92.93136,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q6563"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1502026",
+          "url": "https://www.geonames.org/1502026"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q919",
+          "url": "https://www.wikidata.org/wiki/Q919"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q919"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/536200/",
+      "name": "Leningradskaya",
+      "latitude": 46.32143,
+      "longitude": 39.38551,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3680"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:536200",
+          "url": "https://www.geonames.org/536200"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q519788",
+          "url": "https://www.wikidata.org/wiki/Q519788"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q519788"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/536098/",
+      "name": "Leninskiye Gory",
+      "latitude": 55.7,
+      "longitude": 37.56667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:536098",
+          "url": "https://www.geonames.org/536098"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4258282",
+          "url": "https://www.wikidata.org/wiki/Q4258282"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4258282"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/534341/",
+      "name": "Lomonosov",
+      "latitude": 59.90612,
+      "longitude": 29.77253,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q656"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:534341",
+          "url": "https://www.geonames.org/534341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q157688",
+          "url": "https://www.wikidata.org/wiki/Q157688"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q157688"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/532096/",
+      "name": "Makhachkala",
+      "latitude": 42.97782,
+      "longitude": 47.50027,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5118"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:532096",
+          "url": "https://www.geonames.org/532096"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5168",
+          "url": "https://www.wikidata.org/wiki/Q5168"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5168"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/529073/",
+      "name": "Marks",
+      "latitude": 51.71018,
+      "longitude": 46.74553,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5334"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:529073",
+          "url": "https://www.geonames.org/529073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q158357",
+          "url": "https://www.wikidata.org/wiki/Q158357"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q158357"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/527581/",
+      "name": "Mendeleyevo",
+      "latitude": 56.03333,
+      "longitude": 37.21667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:527581",
+          "url": "https://www.geonames.org/527581"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1027065",
+          "url": "https://www.wikidata.org/wiki/Q1027065"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1027065"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1498894/",
+      "name": "Miass",
+      "latitude": 55.04552,
+      "longitude": 60.10756,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5714"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1498894",
+          "url": "https://www.geonames.org/1498894"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q105455",
+          "url": "https://www.wikidata.org/wiki/Q105455"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q105455"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/",
+      "name": "Moscow",
+      "latitude": 55.75204,
+      "longitude": 37.61781,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q649"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:524901",
+          "url": "https://www.geonames.org/524901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q649",
+          "url": "https://www.wikidata.org/wiki/Q649"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q649"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524305/",
+      "name": "Murmansk",
+      "latitude": 68.96778,
+      "longitude": 33.09922,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1759"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:524305",
+          "url": "https://www.geonames.org/524305"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1763",
+          "url": "https://www.wikidata.org/wiki/Q1763"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1763"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/520555/",
+      "name": "Nizhniy Novgorod",
+      "latitude": 56.32867,
+      "longitude": 44.00205,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2246"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:520555",
+          "url": "https://www.geonames.org/520555"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q891",
+          "url": "https://www.wikidata.org/wiki/Q891"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q891"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/518970/",
+      "name": "Novocherkassk",
+      "latitude": 47.4222,
+      "longitude": 40.09373,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3573"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:518970",
+          "url": "https://www.geonames.org/518970"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175452",
+          "url": "https://www.wikidata.org/wiki/Q175452"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q175452"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496747/",
+      "name": "Novosibirsk",
+      "latitude": 55.02259,
+      "longitude": 82.93175,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5851"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1496747",
+          "url": "https://www.geonames.org/1496747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q883",
+          "url": "https://www.wikidata.org/wiki/Q883"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q883"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/516436/",
+      "name": "Obninsk",
+      "latitude": 55.10993,
+      "longitude": 36.61238,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2842"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:516436",
+          "url": "https://www.geonames.org/516436"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175651",
+          "url": "https://www.wikidata.org/wiki/Q175651"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q175651"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6730265/",
+      "name": "Obolensk",
+      "latitude": 54.97741,
+      "longitude": 37.22449,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6730265",
+          "url": "https://www.geonames.org/6730265"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3880611",
+          "url": "https://www.wikidata.org/wiki/Q3880611"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3880611"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496153/",
+      "name": "Omsk",
+      "latitude": 54.99244,
+      "longitude": 73.36859,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5835"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1496153",
+          "url": "https://www.geonames.org/1496153"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q898",
+          "url": "https://www.wikidata.org/wiki/Q898"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q898"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/515003/",
+      "name": "Orenburg",
+      "latitude": 51.7727,
+      "longitude": 55.0988,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5338"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:515003",
+          "url": "https://www.geonames.org/515003"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5337",
+          "url": "https://www.wikidata.org/wiki/Q5337"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5337"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/515012/",
+      "name": "Orël",
+      "latitude": 52.96879,
+      "longitude": 36.0791,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3129"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:515012",
+          "url": "https://www.geonames.org/515012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3118",
+          "url": "https://www.wikidata.org/wiki/Q3118"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3118"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/511196/",
+      "name": "Perm",
+      "latitude": 58.01046,
+      "longitude": 56.25017,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5400"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:511196",
+          "url": "https://www.geonames.org/511196"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q915",
+          "url": "https://www.wikidata.org/wiki/Q915"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q915"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/510997/",
+      "name": "Pervomayskaya",
+      "latitude": 43.40331,
+      "longitude": 45.52343,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5187"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:510997",
+          "url": "https://www.geonames.org/510997"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4349287",
+          "url": "https://www.wikidata.org/wiki/Q4349287"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4349287"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/510291/",
+      "name": "Peterhof",
+      "latitude": 59.88333,
+      "longitude": 29.9,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q656"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:510291",
+          "url": "https://www.geonames.org/510291"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178310",
+          "url": "https://www.wikidata.org/wiki/Q178310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q178310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/510225/",
+      "name": "Petrodvorets",
+      "latitude": 59.89565,
+      "longitude": 29.80145,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q656"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:510225",
+          "url": "https://www.geonames.org/510225"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178310",
+          "url": "https://www.wikidata.org/wiki/Q178310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q178310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2122104/",
+      "name": "Petropavlovsk-Kamchatskiy",
+      "latitude": 53.06393,
+      "longitude": 158.62751,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q7948"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2122104",
+          "url": "https://www.geonames.org/2122104"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7951",
+          "url": "https://www.wikidata.org/wiki/Q7951"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7951"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/509820/",
+      "name": "Petrozavodsk",
+      "latitude": 61.78491,
+      "longitude": 34.34691,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1914"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:509820",
+          "url": "https://www.geonames.org/509820"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1895",
+          "url": "https://www.wikidata.org/wiki/Q1895"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1895"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2017626/",
+      "name": "Primorskiy",
+      "latitude": 43.09962,
+      "longitude": 131.58938,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q4341"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2017626",
+          "url": "https://www.geonames.org/2017626"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4378702",
+          "url": "https://www.wikidata.org/wiki/Q4378702"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4378702"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/504576/",
+      "name": "Protvino",
+      "latitude": 54.86821,
+      "longitude": 37.21583,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:504576",
+          "url": "https://www.geonames.org/504576"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184193",
+          "url": "https://www.wikidata.org/wiki/Q184193"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q184193"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/504042/",
+      "name": "Pushchino",
+      "latitude": 54.83373,
+      "longitude": 37.61138,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:504042",
+          "url": "https://www.geonames.org/504042"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184346",
+          "url": "https://www.wikidata.org/wiki/Q184346"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q184346"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501183/",
+      "name": "Rostov Veliky",
+      "latitude": 57.19081,
+      "longitude": 39.41307,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2448"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:501183",
+          "url": "https://www.geonames.org/501183"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193342",
+          "url": "https://www.wikidata.org/wiki/Q193342"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q193342"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501175/",
+      "name": "Rostov-on-Don",
+      "latitude": 47.21997,
+      "longitude": 39.70769,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3573"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:501175",
+          "url": "https://www.geonames.org/501175"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q908",
+          "url": "https://www.wikidata.org/wiki/Q908"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q908"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/500096/",
+      "name": "Ryazan’",
+      "latitude": 54.62696,
+      "longitude": 39.70415,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2753"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:500096",
+          "url": "https://www.geonames.org/500096"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2746",
+          "url": "https://www.wikidata.org/wiki/Q2746"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2746"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/",
+      "name": "Saint Petersburg",
+      "latitude": 59.93863,
+      "longitude": 30.31413,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q656"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:498817",
+          "url": "https://www.geonames.org/498817"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q656",
+          "url": "https://www.wikidata.org/wiki/Q656"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q656"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/499099/",
+      "name": "Samara",
+      "latitude": 53.20767,
+      "longitude": 50.13553,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1727"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:499099",
+          "url": "https://www.geonames.org/499099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q894",
+          "url": "https://www.wikidata.org/wiki/Q894"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q894"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498698/",
+      "name": "Saransk",
+      "latitude": 54.18485,
+      "longitude": 45.17166,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5340"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:498698",
+          "url": "https://www.geonames.org/498698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5343",
+          "url": "https://www.wikidata.org/wiki/Q5343"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5343"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498525/",
+      "name": "Sarov",
+      "latitude": 54.94802,
+      "longitude": 43.31521,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2246"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:498525",
+          "url": "https://www.geonames.org/498525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193522",
+          "url": "https://www.wikidata.org/wiki/Q193522"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q193522"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/495518/",
+      "name": "Shatura",
+      "latitude": 55.57259,
+      "longitude": 39.53417,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:495518",
+          "url": "https://www.geonames.org/495518"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q198190",
+          "url": "https://www.wikidata.org/wiki/Q198190"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q198190"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/492396/",
+      "name": "Skolkovo",
+      "latitude": 55.68784,
+      "longitude": 37.36836,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:492396",
+          "url": "https://www.geonames.org/492396"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1020388",
+          "url": "https://www.wikidata.org/wiki/Q1020388"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1020388"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1536289/",
+      "name": "Snezhinsk",
+      "latitude": 56.07834,
+      "longitude": 60.74785,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5714"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1536289",
+          "url": "https://www.geonames.org/1536289"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q196357",
+          "url": "https://www.wikidata.org/wiki/Q196357"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q196357"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/491422/",
+      "name": "Sochi",
+      "latitude": 43.59699,
+      "longitude": 39.72477,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3680"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:491422",
+          "url": "https://www.geonames.org/491422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39420",
+          "url": "https://www.wikidata.org/wiki/Q39420"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q39420"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/487227/",
+      "name": "Strel'na",
+      "latitude": 59.85189,
+      "longitude": 30.03611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q656"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:487227",
+          "url": "https://www.geonames.org/487227"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q258138",
+          "url": "https://www.wikidata.org/wiki/Q258138"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q258138"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/485239/",
+      "name": "Syktyvkar",
+      "latitude": 61.66393,
+      "longitude": 50.8163,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:485239",
+          "url": "https://www.geonames.org/485239"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2143",
+          "url": "https://www.wikidata.org/wiki/Q2143"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2143"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/484646/",
+      "name": "Tambov",
+      "latitude": 52.73632,
+      "longitude": 41.44102,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3550"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:484646",
+          "url": "https://www.geonames.org/484646"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3544",
+          "url": "https://www.wikidata.org/wiki/Q3544"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3544"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/482283/",
+      "name": "Tolyatti",
+      "latitude": 53.5303,
+      "longitude": 49.3461,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1727"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:482283",
+          "url": "https://www.geonames.org/482283"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1341",
+          "url": "https://www.wikidata.org/wiki/Q1341"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1341"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1489425/",
+      "name": "Tomsk",
+      "latitude": 56.50049,
+      "longitude": 84.98216,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5884"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1489425",
+          "url": "https://www.geonames.org/1489425"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q976",
+          "url": "https://www.wikidata.org/wiki/Q976"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q976"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1489246/",
+      "name": "Troitsk",
+      "latitude": 54.09224,
+      "longitude": 61.56756,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5714"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1489246",
+          "url": "https://www.geonames.org/1489246"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q196694",
+          "url": "https://www.wikidata.org/wiki/Q196694"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q196694"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/481608/",
+      "name": "Troitsk",
+      "latitude": 55.48498,
+      "longitude": 37.30736,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q649"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:481608",
+          "url": "https://www.geonames.org/481608"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q196691",
+          "url": "https://www.wikidata.org/wiki/Q196691"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q196691"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/480060/",
+      "name": "Tver",
+      "latitude": 56.85836,
+      "longitude": 35.90057,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2292"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:480060",
+          "url": "https://www.geonames.org/480060"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2288",
+          "url": "https://www.wikidata.org/wiki/Q2288"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2288"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/479561/",
+      "name": "Ufa",
+      "latitude": 54.74306,
+      "longitude": 55.96779,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5710"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:479561",
+          "url": "https://www.geonames.org/479561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q911",
+          "url": "https://www.wikidata.org/wiki/Q911"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q911"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2014407/",
+      "name": "Ulan-Ude",
+      "latitude": 51.82648,
+      "longitude": 107.59979,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q6809"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2014407",
+          "url": "https://www.geonames.org/2014407"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/479123/",
+      "name": "Ulyanovsk",
+      "latitude": 54.32824,
+      "longitude": 48.38657,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5634"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:479123",
+          "url": "https://www.geonames.org/479123"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5627",
+          "url": "https://www.wikidata.org/wiki/Q5627"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5627"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/519336/",
+      "name": "Velikiy Novgorod",
+      "latitude": 58.52131,
+      "longitude": 31.27104,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2240"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:519336",
+          "url": "https://www.geonames.org/519336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2235",
+          "url": "https://www.wikidata.org/wiki/Q2235"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2235"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2013348/",
+      "name": "Vladivostok",
+      "latitude": 43.10562,
+      "longitude": 131.87353,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q4341"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2013348",
+          "url": "https://www.geonames.org/2013348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q959",
+          "url": "https://www.wikidata.org/wiki/Q959"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q959"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/472757/",
+      "name": "Volgograd",
+      "latitude": 48.71378,
+      "longitude": 44.4976,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3819"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:472757",
+          "url": "https://www.geonames.org/472757"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q914",
+          "url": "https://www.wikidata.org/wiki/Q914"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q914"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/472045/",
+      "name": "Voronezh",
+      "latitude": 51.66833,
+      "longitude": 39.19204,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:472045",
+          "url": "https://www.geonames.org/472045"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3426",
+          "url": "https://www.wikidata.org/wiki/Q3426"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3426"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/471430/",
+      "name": "Votkinsk",
+      "latitude": 57.04867,
+      "longitude": 53.9872,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5422"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:471430",
+          "url": "https://www.geonames.org/471430"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133838",
+          "url": "https://www.wikidata.org/wiki/Q133838"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q133838"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/468902/",
+      "name": "Yaroslavl",
+      "latitude": 57.62987,
+      "longitude": 39.87368,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2448"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:468902",
+          "url": "https://www.geonames.org/468902"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2423",
+          "url": "https://www.wikidata.org/wiki/Q2423"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2423"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/",
+      "name": "Yekaterinburg",
+      "latitude": 56.85733,
+      "longitude": 60.61529,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1486209",
+          "url": "https://www.geonames.org/1486209"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q887",
+          "url": "https://www.wikidata.org/wiki/Q887"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q887"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486039/",
+      "name": "Yemanzhelinsk",
+      "latitude": 54.75472,
+      "longitude": 61.32083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5714"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1486039",
+          "url": "https://www.geonames.org/1486039"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q135665",
+          "url": "https://www.wikidata.org/wiki/Q135665"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q135665"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/463829/",
+      "name": "Zelenograd",
+      "latitude": 55.9825,
+      "longitude": 37.18139,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q649"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:463829",
+          "url": "https://www.geonames.org/463829"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207695",
+          "url": "https://www.wikidata.org/wiki/Q207695"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207695"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/463637/",
+      "name": "Zernograd",
+      "latitude": 46.84862,
+      "longitude": 40.31164,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3573"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q159"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:463637",
+          "url": "https://www.geonames.org/463637"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q139840",
+          "url": "https://www.wikidata.org/wiki/Q139840"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q139840"
+      }
+    }
+  ]
+}

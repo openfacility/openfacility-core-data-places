@@ -1,0 +1,702 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q805",
+      "name": "Yemen",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:69543",
+          "url": "https://www.geonames.org/69543"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "YE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "YEM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q805",
+          "url": "https://www.wikidata.org/wiki/Q805"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/69543/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241774",
+      "name": "Abyan Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:80425",
+          "url": "https://www.geonames.org/80425"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241774",
+          "url": "https://www.wikidata.org/wiki/Q241774"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/80425/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275729",
+      "name": "Aden Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:80412",
+          "url": "https://www.geonames.org/80412"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-AD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275729",
+          "url": "https://www.wikidata.org/wiki/Q275729"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/80412/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275720",
+      "name": "'Amran Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201194",
+          "url": "https://www.geonames.org/6201194"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-AM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275720",
+          "url": "https://www.wikidata.org/wiki/Q275720"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201194/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q221212",
+      "name": "Al Bayda' Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:79838",
+          "url": "https://www.geonames.org/79838"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q221212",
+          "url": "https://www.wikidata.org/wiki/Q221212"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/79838/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328187",
+      "name": "Dhale Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201193",
+          "url": "https://www.geonames.org/6201193"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-DA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328187",
+          "url": "https://www.wikidata.org/wiki/Q328187"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201193/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328193",
+      "name": "Dhamar Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:76183",
+          "url": "https://www.geonames.org/76183"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-DH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328193",
+          "url": "https://www.wikidata.org/wiki/Q328193"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/76183/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241135",
+      "name": "Hadhramaut Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:75411",
+          "url": "https://www.geonames.org/75411"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-HD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241135",
+          "url": "https://www.wikidata.org/wiki/Q241135"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/75411/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328158",
+      "name": "Hajjah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201195",
+          "url": "https://www.geonames.org/6201195"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-HJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328158",
+          "url": "https://www.wikidata.org/wiki/Q328158"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201195/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275755",
+      "name": "Al Hudaydah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:79416",
+          "url": "https://www.geonames.org/79416"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-HU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275755",
+          "url": "https://www.wikidata.org/wiki/Q275755"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/79416/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388274",
+      "name": "Ibb Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201196",
+          "url": "https://www.geonames.org/6201196"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-IB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388274",
+          "url": "https://www.wikidata.org/wiki/Q388274"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201196/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328128",
+      "name": "Al Jawf Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:74222",
+          "url": "https://www.geonames.org/74222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-JA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328128",
+          "url": "https://www.wikidata.org/wiki/Q328128"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/74222/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388318",
+      "name": "Lahij Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201197",
+          "url": "https://www.geonames.org/6201197"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-LA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388318",
+          "url": "https://www.wikidata.org/wiki/Q388318"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201197/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q498465",
+      "name": "Marib Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:72966",
+          "url": "https://www.geonames.org/72966"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498465",
+          "url": "https://www.wikidata.org/wiki/Q498465"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/72966/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275752",
+      "name": "Al Mahrah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:78985",
+          "url": "https://www.geonames.org/78985"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-MR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275752",
+          "url": "https://www.wikidata.org/wiki/Q275752"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/78985/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388280",
+      "name": "Al Mahwit Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:73200",
+          "url": "https://www.geonames.org/73200"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-MW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388280",
+          "url": "https://www.wikidata.org/wiki/Q388280"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/73200/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q475033",
+      "name": "Raymah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:71532",
+          "url": "https://www.geonames.org/71532"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-RA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q475033",
+          "url": "https://www.wikidata.org/wiki/Q475033"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/71532/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q32130189",
+      "name": "Amanat al-Asimah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6940571",
+          "url": "https://www.geonames.org/6940571"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q32130189",
+          "url": "https://www.wikidata.org/wiki/Q32130189"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6940571/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q275732",
+      "name": "Saada Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:71333",
+          "url": "https://www.geonames.org/71333"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q275732",
+          "url": "https://www.wikidata.org/wiki/Q275732"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/71333/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q328180",
+      "name": "Shabwah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:70935",
+          "url": "https://www.geonames.org/70935"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q328180",
+          "url": "https://www.wikidata.org/wiki/Q328180"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/70935/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388291",
+      "name": "Sanaa Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:71132",
+          "url": "https://www.geonames.org/71132"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388291",
+          "url": "https://www.wikidata.org/wiki/Q388291"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/71132/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15728745",
+      "name": "Socotra Archipelago Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:9645387",
+          "url": "https://www.geonames.org/9645387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-SU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15728745",
+          "url": "https://www.wikidata.org/wiki/Q15728745"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/9645387/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q388330",
+      "name": "Ta'izz Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q805"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:70222",
+          "url": "https://www.geonames.org/70222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "YE-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q388330",
+          "url": "https://www.wikidata.org/wiki/Q388330"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/70222/"
+      }
+    }
+  ]
+}

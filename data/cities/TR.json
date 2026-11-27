@@ -1,0 +1,1221 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/325363/",
+      "name": "Adana",
+      "latitude": 36.98615,
+      "longitude": 35.32531,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q40549"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:325363",
+          "url": "https://www.geonames.org/325363"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38545",
+          "url": "https://www.wikidata.org/wiki/Q38545"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q38545"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/752850/",
+      "name": "Adapazarı",
+      "latitude": 40.78056,
+      "longitude": 30.40333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83069"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:752850",
+          "url": "https://www.geonames.org/752850"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q175323",
+          "url": "https://www.wikidata.org/wiki/Q175323"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q175323"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/325330/",
+      "name": "Adıyaman",
+      "latitude": 37.76441,
+      "longitude": 38.27629,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43924"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:325330",
+          "url": "https://www.geonames.org/325330"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168197",
+          "url": "https://www.wikidata.org/wiki/Q168197"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168197"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/325303/",
+      "name": "Afyonkarahisar",
+      "latitude": 38.75667,
+      "longitude": 30.54333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q45220"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:325303",
+          "url": "https://www.geonames.org/325303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q166824",
+          "url": "https://www.wikidata.org/wiki/Q166824"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q166824"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/324496/",
+      "name": "Aksaray",
+      "latitude": 38.37255,
+      "longitude": 34.02537,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83073"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:324496",
+          "url": "https://www.geonames.org/324496"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182025",
+          "url": "https://www.wikidata.org/wiki/Q182025"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q182025"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/324190/",
+      "name": "Alanya",
+      "latitude": 36.54375,
+      "longitude": 31.99982,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q40249"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:324190",
+          "url": "https://www.geonames.org/324190"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171810",
+          "url": "https://www.wikidata.org/wiki/Q171810"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q171810"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/323786/",
+      "name": "Ankara",
+      "latitude": 39.91987,
+      "longitude": 32.85427,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2297724"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:323786",
+          "url": "https://www.geonames.org/323786"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3640",
+          "url": "https://www.wikidata.org/wiki/Q3640"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3640"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/323779/",
+      "name": "Antakya",
+      "latitude": 36.20655,
+      "longitude": 36.15722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83274"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:323779",
+          "url": "https://www.geonames.org/323779"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80561",
+          "url": "https://www.wikidata.org/wiki/Q80561"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q80561"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/323777/",
+      "name": "Antalya",
+      "latitude": 36.90812,
+      "longitude": 30.69556,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q40249"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:323777",
+          "url": "https://www.geonames.org/323777"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6487",
+          "url": "https://www.wikidata.org/wiki/Q6487"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6487"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/322830/",
+      "name": "Aydin",
+      "latitude": 37.84501,
+      "longitude": 27.83963,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q79846"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:322830",
+          "url": "https://www.geonames.org/322830"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170457",
+          "url": "https://www.wikidata.org/wiki/Q170457"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170457"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/750598/",
+      "name": "Bilecik",
+      "latitude": 40.14192,
+      "longitude": 29.97932,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46763"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:750598",
+          "url": "https://www.geonames.org/750598"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208006",
+          "url": "https://www.wikidata.org/wiki/Q208006"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208006"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/750516/",
+      "name": "Bolu",
+      "latitude": 40.73583,
+      "longitude": 31.60611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q82089"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:750516",
+          "url": "https://www.geonames.org/750516"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200951",
+          "url": "https://www.wikidata.org/wiki/Q200951"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200951"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/320857/",
+      "name": "Bornova",
+      "latitude": 38.47921,
+      "longitude": 27.2399,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q344490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:320857",
+          "url": "https://www.geonames.org/320857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q894012",
+          "url": "https://www.wikidata.org/wiki/Q894012"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q894012"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/750269/",
+      "name": "Bursa",
+      "latitude": 40.19559,
+      "longitude": 29.06013,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q43690"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:750269",
+          "url": "https://www.geonames.org/750269"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40738",
+          "url": "https://www.wikidata.org/wiki/Q40738"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q40738"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/315373/",
+      "name": "Erzincan",
+      "latitude": 39.73919,
+      "longitude": 39.49015,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q483173"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:315373",
+          "url": "https://www.geonames.org/315373"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q136217",
+          "url": "https://www.wikidata.org/wiki/Q136217"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q136217"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/315202/",
+      "name": "Eskişehir",
+      "latitude": 39.77667,
+      "longitude": 30.52056,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q483053"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:315202",
+          "url": "https://www.geonames.org/315202"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168866",
+          "url": "https://www.wikidata.org/wiki/Q168866"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168866"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/747014/",
+      "name": "Gebze",
+      "latitude": 40.80276,
+      "longitude": 29.43068,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:747014",
+          "url": "https://www.geonames.org/747014"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q206116",
+          "url": "https://www.wikidata.org/wiki/Q206116"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q206116"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/746881/",
+      "name": "Giresun",
+      "latitude": 40.91698,
+      "longitude": 38.38741,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q482779"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:746881",
+          "url": "https://www.geonames.org/746881"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201095",
+          "url": "https://www.wikidata.org/wiki/Q201095"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q201095"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/314133/",
+      "name": "Gölbaşı",
+      "latitude": 39.79043,
+      "longitude": 32.80903,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2297724"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:314133",
+          "url": "https://www.geonames.org/314133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1020643",
+          "url": "https://www.wikidata.org/wiki/Q1020643"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1020643"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/745044/",
+      "name": "Istanbul",
+      "latitude": 41.01384,
+      "longitude": 28.94966,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q534799"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:745044",
+          "url": "https://www.geonames.org/745044"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q406",
+          "url": "https://www.wikidata.org/wiki/Q406"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q406"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/310859/",
+      "name": "Kahramanmaraş",
+      "latitude": 37.5847,
+      "longitude": 36.92641,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q482834"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:310859",
+          "url": "https://www.geonames.org/310859"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134703",
+          "url": "https://www.wikidata.org/wiki/Q134703"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134703"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/309527/",
+      "name": "Karaman",
+      "latitude": 37.18111,
+      "longitude": 33.215,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q482975"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:309527",
+          "url": "https://www.geonames.org/309527"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q262579",
+          "url": "https://www.wikidata.org/wiki/Q262579"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q262579"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/308464/",
+      "name": "Kayseri",
+      "latitude": 38.73222,
+      "longitude": 35.48528,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q483472"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:308464",
+          "url": "https://www.geonames.org/308464"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48338",
+          "url": "https://www.wikidata.org/wiki/Q48338"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q48338"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/306571/",
+      "name": "Konya",
+      "latitude": 37.87135,
+      "longitude": 32.48464,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q81551"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:306571",
+          "url": "https://www.geonames.org/306571"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79857",
+          "url": "https://www.wikidata.org/wiki/Q79857"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q79857"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/742588/",
+      "name": "Köseköy",
+      "latitude": 40.74012,
+      "longitude": 30.00556,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:742588",
+          "url": "https://www.geonames.org/742588"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35706549",
+          "url": "https://www.wikidata.org/wiki/Q35706549"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35706549"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/304922/",
+      "name": "Malatya",
+      "latitude": 38.35018,
+      "longitude": 38.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q131384"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:304922",
+          "url": "https://www.geonames.org/304922"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165995",
+          "url": "https://www.wikidata.org/wiki/Q165995"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q165995"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/304184/",
+      "name": "Muğla",
+      "latitude": 37.21807,
+      "longitude": 28.3665,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q123934"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:304184",
+          "url": "https://www.geonames.org/304184"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q216912",
+          "url": "https://www.wikidata.org/wiki/Q216912"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q216912"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/303827/",
+      "name": "Niğde",
+      "latitude": 37.96583,
+      "longitude": 34.67935,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q155219"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:303827",
+          "url": "https://www.geonames.org/303827"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194146",
+          "url": "https://www.wikidata.org/wiki/Q194146"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q194146"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/303195/",
+      "name": "Osmaniye",
+      "latitude": 37.07417,
+      "longitude": 36.24778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q281206"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:303195",
+          "url": "https://www.geonames.org/303195"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181379",
+          "url": "https://www.wikidata.org/wiki/Q181379"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q181379"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/740483/",
+      "name": "Rize",
+      "latitude": 41.02083,
+      "longitude": 40.52194,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q483481"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:740483",
+          "url": "https://www.geonames.org/740483"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201101",
+          "url": "https://www.wikidata.org/wiki/Q201101"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q201101"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/740478/",
+      "name": "Rumelifeneri",
+      "latitude": 41.23345,
+      "longitude": 29.11068,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q534799"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:740478",
+          "url": "https://www.geonames.org/740478"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1891764",
+          "url": "https://www.wikidata.org/wiki/Q1891764"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1891764"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/300619/",
+      "name": "Sivas",
+      "latitude": 39.74833,
+      "longitude": 37.01611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q483100"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:300619",
+          "url": "https://www.geonames.org/300619"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q107401",
+          "url": "https://www.wikidata.org/wiki/Q107401"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q107401"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/738743/",
+      "name": "Tokat",
+      "latitude": 40.31389,
+      "longitude": 36.55444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q483195"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:738743",
+          "url": "https://www.geonames.org/738743"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183651",
+          "url": "https://www.wikidata.org/wiki/Q183651"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q183651"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/738648/",
+      "name": "Trabzon",
+      "latitude": 41.005,
+      "longitude": 39.72694,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q388995"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:738648",
+          "url": "https://www.geonames.org/738648"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45301",
+          "url": "https://www.wikidata.org/wiki/Q45301"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q45301"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/298117/",
+      "name": "Van",
+      "latitude": 38.49457,
+      "longitude": 43.38323,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q80550"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:298117",
+          "url": "https://www.geonames.org/298117"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q83061",
+          "url": "https://www.wikidata.org/wiki/Q83061"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q83061"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/296562/",
+      "name": "Yozgat",
+      "latitude": 39.82,
+      "longitude": 34.80444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q75445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:296562",
+          "url": "https://www.geonames.org/296562"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210292",
+          "url": "https://www.wikidata.org/wiki/Q210292"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210292"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/311046/",
+      "name": "İzmir",
+      "latitude": 38.41273,
+      "longitude": 27.13838,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q344490"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:311046",
+          "url": "https://www.geonames.org/311046"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35997",
+          "url": "https://www.wikidata.org/wiki/Q35997"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35997"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/745028/",
+      "name": "İzmit",
+      "latitude": 40.76499,
+      "longitude": 29.92928,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q83965"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q43"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:745028",
+          "url": "https://www.geonames.org/745028"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209349",
+          "url": "https://www.wikidata.org/wiki/Q209349"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q209349"
+      }
+    }
+  ]
+}

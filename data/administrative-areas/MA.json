@@ -1,0 +1,357 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1028",
+      "name": "Morocco",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2542007",
+          "url": "https://www.geonames.org/2542007"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MAR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "504"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1028",
+          "url": "https://www.wikidata.org/wiki/Q1028"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2542007/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19951300",
+      "name": "Tangier-Tetouan-Al Hoceima",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281874",
+          "url": "https://www.geonames.org/11281874"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19951300",
+          "url": "https://www.wikidata.org/wiki/Q19951300"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281874/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477968",
+      "name": "Gharb-Chrarda-Béni Hssen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477968",
+          "url": "https://www.wikidata.org/wiki/Q477968"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q818390",
+      "name": "Fez-Meknes",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281876",
+          "url": "https://www.geonames.org/11281876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q818390",
+          "url": "https://www.wikidata.org/wiki/Q818390"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281876/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q648160",
+      "name": "Oriental",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281875",
+          "url": "https://www.geonames.org/11281875"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q648160",
+          "url": "https://www.wikidata.org/wiki/Q648160"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281875/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q648249",
+      "name": "Fès-méknas-boulmane",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281878",
+          "url": "https://www.geonames.org/11281878"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q648249",
+          "url": "https://www.wikidata.org/wiki/Q648249"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281878/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q497006",
+      "name": "Fès Meknès",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281879",
+          "url": "https://www.geonames.org/11281879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q497006",
+          "url": "https://www.wikidata.org/wiki/Q497006"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477961",
+      "name": "Rabat-Salé-Zemmour-Zaër",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477961",
+          "url": "https://www.wikidata.org/wiki/Q477961"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q478222",
+      "name": "Grand Casablanca",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281881",
+          "url": "https://www.geonames.org/11281881"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q478222",
+          "url": "https://www.wikidata.org/wiki/Q478222"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281881/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q390331",
+      "name": "Chaouia-Ouardigha",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11281882",
+          "url": "https://www.geonames.org/11281882"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q390331",
+          "url": "https://www.wikidata.org/wiki/Q390331"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11281882/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q390366",
+      "name": "Doukkala-Abda",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q390366",
+          "url": "https://www.wikidata.org/wiki/Q390366"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477940",
+      "name": "Marrakesh-Tensift-El Haouz",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477940",
+          "url": "https://www.wikidata.org/wiki/Q477940"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477942",
+      "name": "Tadla-Azilal",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1028"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MA-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477942",
+          "url": "https://www.wikidata.org/wiki/Q477942"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/144448/",
+      "name": "Ahvaz",
+      "latitude": 31.31901,
+      "longitude": 48.6842,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q241119"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:144448",
+          "url": "https://www.geonames.org/144448"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170366",
+          "url": "https://www.wikidata.org/wiki/Q170366"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170366"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/142358/",
+      "name": "Bābolsar",
+      "latitude": 36.69929,
+      "longitude": 52.65011,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q308864"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:142358",
+          "url": "https://www.geonames.org/142358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q643187",
+          "url": "https://www.wikidata.org/wiki/Q643187"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q643187"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/133037/",
+      "name": "Golpāyegān",
+      "latitude": 33.4537,
+      "longitude": 50.28836,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1367759"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:133037",
+          "url": "https://www.geonames.org/133037"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q720421",
+          "url": "https://www.wikidata.org/wiki/Q720421"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q720421"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/132144/",
+      "name": "Hamadān",
+      "latitude": 34.79922,
+      "longitude": 48.51456,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q187373"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:132144",
+          "url": "https://www.geonames.org/132144"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q28587",
+          "url": "https://www.wikidata.org/wiki/Q28587"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q28587"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/418863/",
+      "name": "Isfahan",
+      "latitude": 32.65246,
+      "longitude": 51.67462,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1367759"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:418863",
+          "url": "https://www.geonames.org/418863"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42053",
+          "url": "https://www.wikidata.org/wiki/Q42053"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42053"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/128747/",
+      "name": "Karaj",
+      "latitude": 35.83266,
+      "longitude": 50.99155,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q392522"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:128747",
+          "url": "https://www.geonames.org/128747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36529",
+          "url": "https://www.wikidata.org/wiki/Q36529"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36529"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/128234/",
+      "name": "Kerman",
+      "latitude": 30.28321,
+      "longitude": 57.07879,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q165352"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:128234",
+          "url": "https://www.geonames.org/128234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171714",
+          "url": "https://www.wikidata.org/wiki/Q171714"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q171714"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/124877/",
+      "name": "Marāgheh",
+      "latitude": 37.39206,
+      "longitude": 46.23909,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q176081"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:124877",
+          "url": "https://www.geonames.org/124877"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q605021",
+          "url": "https://www.wikidata.org/wiki/Q605021"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q605021"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/124665/",
+      "name": "Mashhad",
+      "latitude": 36.29807,
+      "longitude": 59.60567,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q587090"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:124665",
+          "url": "https://www.geonames.org/124665"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q121157",
+          "url": "https://www.wikidata.org/wiki/Q121157"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q121157"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/118063/",
+      "name": "Sabzevar",
+      "latitude": 36.2126,
+      "longitude": 57.68191,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q587090"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:118063",
+          "url": "https://www.geonames.org/118063"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q765553",
+          "url": "https://www.wikidata.org/wiki/Q765553"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q765553"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/115770/",
+      "name": "Shahr-e Kord",
+      "latitude": 32.32612,
+      "longitude": 50.8572,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q171702"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:115770",
+          "url": "https://www.geonames.org/115770"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q386649",
+          "url": "https://www.wikidata.org/wiki/Q386649"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q386649"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/135423/",
+      "name": "Shahrud",
+      "latitude": 36.41819,
+      "longitude": 54.97628,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q168949"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:135423",
+          "url": "https://www.geonames.org/135423"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q605002",
+          "url": "https://www.wikidata.org/wiki/Q605002"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q605002"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/115019/",
+      "name": "Shiraz",
+      "latitude": 29.61031,
+      "longitude": 52.53113,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1004666"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:115019",
+          "url": "https://www.geonames.org/115019"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6397066",
+          "url": "https://www.wikidata.org/wiki/Q6397066"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6397066"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/112931/",
+      "name": "Tehran",
+      "latitude": 35.69439,
+      "longitude": 51.42151,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q590866"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:112931",
+          "url": "https://www.geonames.org/112931"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3616",
+          "url": "https://www.wikidata.org/wiki/Q3616"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3616"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/111822/",
+      "name": "Yazd",
+      "latitude": 31.89722,
+      "longitude": 54.3675,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q170568"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:111822",
+          "url": "https://www.geonames.org/111822"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182394",
+          "url": "https://www.wikidata.org/wiki/Q182394"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q182394"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/130802/",
+      "name": "Īlām",
+      "latitude": 33.6374,
+      "longitude": 46.4227,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q170570"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q794"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:130802",
+          "url": "https://www.geonames.org/130802"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q499470",
+          "url": "https://www.wikidata.org/wiki/Q499470"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q499470"
+      }
+    }
+  ]
+}

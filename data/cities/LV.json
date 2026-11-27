@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/456172/",
+      "name": "Riga",
+      "latitude": 56.946,
+      "longitude": 24.10589,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1773"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q211"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:456172",
+          "url": "https://www.geonames.org/456172"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1773",
+          "url": "https://www.wikidata.org/wiki/Q1773"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1773"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/455898/",
+      "name": "Salaspils",
+      "latitude": 56.86014,
+      "longitude": 24.36544,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2140753"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q211"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:455898",
+          "url": "https://www.geonames.org/455898"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q732986",
+          "url": "https://www.wikidata.org/wiki/Q732986"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q732986"
+      }
+    }
+  ]
+}

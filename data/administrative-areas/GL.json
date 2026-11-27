@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q223",
+      "name": "Greenland",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3425505",
+          "url": "https://www.geonames.org/3425505"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GRL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "304"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q223",
+          "url": "https://www.wikidata.org/wiki/Q223"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3425505/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44593409",
+      "name": "Avannaata",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q223"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11839537",
+          "url": "https://www.geonames.org/11839537"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GL-AV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44593409",
+          "url": "https://www.wikidata.org/wiki/Q44593409"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11839537/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q478813",
+      "name": "Kujalleq",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q223"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602005",
+          "url": "https://www.geonames.org/7602005"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GL-KU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q478813",
+          "url": "https://www.wikidata.org/wiki/Q478813"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602005/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q476233",
+      "name": "Qeqqata",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q223"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602006",
+          "url": "https://www.geonames.org/7602006"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GL-QE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q476233",
+          "url": "https://www.wikidata.org/wiki/Q476233"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602006/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44593337",
+      "name": "Qeqertalik",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q223"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11839534",
+          "url": "https://www.geonames.org/11839534"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GL-QT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44593337",
+          "url": "https://www.wikidata.org/wiki/Q44593337"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11839534/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q695387",
+      "name": "Sermersooq",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q223"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602007",
+          "url": "https://www.geonames.org/7602007"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GL-SM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q695387",
+          "url": "https://www.wikidata.org/wiki/Q695387"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602007/"
+      }
+    }
+  ]
+}

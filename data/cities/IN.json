@@ -1,0 +1,4920 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279390/",
+      "name": "Achalpur",
+      "latitude": 21.25665,
+      "longitude": 77.51006,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1279390",
+          "url": "https://www.geonames.org/1279390"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q490886",
+          "url": "https://www.wikidata.org/wiki/Q490886"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q490886"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279233/",
+      "name": "Ahmedabad",
+      "latitude": 23.02579,
+      "longitude": 72.58727,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1279233",
+          "url": "https://www.geonames.org/1279233"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1070",
+          "url": "https://www.wikidata.org/wiki/Q1070"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1070"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279186/",
+      "name": "Aizawl",
+      "latitude": 23.72894,
+      "longitude": 92.71791,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1502"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1279186",
+          "url": "https://www.geonames.org/1279186"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192379",
+          "url": "https://www.wikidata.org/wiki/Q192379"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q192379"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279159/",
+      "name": "Ajmer",
+      "latitude": 26.4521,
+      "longitude": 74.63867,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1279159",
+          "url": "https://www.geonames.org/1279159"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200049",
+          "url": "https://www.wikidata.org/wiki/Q200049"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200049"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279017/",
+      "name": "Alīgarh",
+      "latitude": 27.88145,
+      "longitude": 78.07464,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1279017",
+          "url": "https://www.geonames.org/1279017"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q201832",
+          "url": "https://www.wikidata.org/wiki/Q201832"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q201832"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12261477/",
+      "name": "Amaravati",
+      "latitude": 16.514,
+      "longitude": 80.516,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12261477",
+          "url": "https://www.geonames.org/12261477"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19881964",
+          "url": "https://www.wikidata.org/wiki/Q19881964"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q19881964"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1278806/",
+      "name": "Amethī",
+      "latitude": 26.15696,
+      "longitude": 81.80519,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278806",
+          "url": "https://www.geonames.org/1278806"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q588636",
+          "url": "https://www.wikidata.org/wiki/Q588636"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q588636"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1278710/",
+      "name": "Amritsar",
+      "latitude": 31.62234,
+      "longitude": 74.87534,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278710",
+          "url": "https://www.geonames.org/1278710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48403",
+          "url": "https://www.wikidata.org/wiki/Q48403"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q48403"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1278149/",
+      "name": "Aurangabad",
+      "latitude": 19.87757,
+      "longitude": 75.34226,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278149",
+          "url": "https://www.geonames.org/1278149"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200713",
+          "url": "https://www.wikidata.org/wiki/Q200713"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200713"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1278103/",
+      "name": "Awantipur",
+      "latitude": 33.91978,
+      "longitude": 75.01515,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q66278313"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278103",
+          "url": "https://www.geonames.org/1278103"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q584971",
+          "url": "https://www.wikidata.org/wiki/Q584971"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q584971"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1278094/",
+      "name": "Ayodhya",
+      "latitude": 26.79909,
+      "longitude": 82.2047,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278094",
+          "url": "https://www.geonames.org/1278094"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q186040",
+          "url": "https://www.wikidata.org/wiki/Q186040"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q186040"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13494608/",
+      "name": "Banasthali",
+      "latitude": 26.40404,
+      "longitude": 75.86958,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494608",
+          "url": "https://www.geonames.org/13494608"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1277324/",
+      "name": "Bangaon",
+      "latitude": 23.04553,
+      "longitude": 88.83084,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1277324",
+          "url": "https://www.geonames.org/1277324"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q622612",
+          "url": "https://www.wikidata.org/wiki/Q622612"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q622612"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1277029/",
+      "name": "Barddhamān",
+      "latitude": 23.25572,
+      "longitude": 87.85691,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1277029",
+          "url": "https://www.geonames.org/1277029"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q709267",
+          "url": "https://www.wikidata.org/wiki/Q709267"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q709267"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1276759/",
+      "name": "Basirhat City",
+      "latitude": 22.66142,
+      "longitude": 88.85477,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1276759",
+          "url": "https://www.geonames.org/1276759"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q712515",
+          "url": "https://www.wikidata.org/wiki/Q712515"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q712515"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1276070/",
+      "name": "Bathinda",
+      "latitude": 30.20747,
+      "longitude": 74.93893,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1276070",
+          "url": "https://www.geonames.org/1276070"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33424787",
+          "url": "https://www.wikidata.org/wiki/Q33424787"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33424787"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1276533/",
+      "name": "Belagavi",
+      "latitude": 15.85212,
+      "longitude": 74.50447,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1276533",
+          "url": "https://www.geonames.org/1276533"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q270176",
+          "url": "https://www.wikidata.org/wiki/Q270176"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q270176"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1277333/",
+      "name": "Bengaluru",
+      "latitude": 12.97194,
+      "longitude": 77.59369,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1277333",
+          "url": "https://www.geonames.org/1277333"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1355",
+          "url": "https://www.wikidata.org/wiki/Q1355"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1355"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10249440/",
+      "name": "Bhauri",
+      "latitude": 24.66094,
+      "longitude": 72.91401,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10249440",
+          "url": "https://www.geonames.org/10249440"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1276032/",
+      "name": "Bhavnagar",
+      "latitude": 21.76287,
+      "longitude": 72.15331,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1276032",
+          "url": "https://www.geonames.org/1276032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q242992",
+          "url": "https://www.wikidata.org/wiki/Q242992"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q242992"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275971/",
+      "name": "Bhilai",
+      "latitude": 21.20919,
+      "longitude": 81.4285,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1168"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275971",
+          "url": "https://www.geonames.org/1275971"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q242144",
+          "url": "https://www.wikidata.org/wiki/Q242144"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q242144"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275841/",
+      "name": "Bhopal",
+      "latitude": 23.25469,
+      "longitude": 77.40289,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1188"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275841",
+          "url": "https://www.geonames.org/1275841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80989",
+          "url": "https://www.wikidata.org/wiki/Q80989"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q80989"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275817/",
+      "name": "Bhubaneswar",
+      "latitude": 20.27241,
+      "longitude": 85.83385,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22048"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275817",
+          "url": "https://www.geonames.org/1275817"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171771",
+          "url": "https://www.wikidata.org/wiki/Q171771"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q171771"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275716/",
+      "name": "Bihār Sharīf",
+      "latitude": 25.20084,
+      "longitude": 85.52389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1165"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275716",
+          "url": "https://www.geonames.org/1275716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2308343",
+          "url": "https://www.wikidata.org/wiki/Q2308343"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2308343"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275665/",
+      "name": "Bikaner",
+      "latitude": 28.01762,
+      "longitude": 73.31495,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275665",
+          "url": "https://www.geonames.org/1275665"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200718",
+          "url": "https://www.wikidata.org/wiki/Q200718"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200718"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275198/",
+      "name": "Brahmapur",
+      "latitude": 19.31151,
+      "longitude": 84.7929,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22048"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275198",
+          "url": "https://www.geonames.org/1275198"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q860210",
+          "url": "https://www.wikidata.org/wiki/Q860210"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q860210"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1277065/",
+      "name": "Bārāsat",
+      "latitude": 22.72154,
+      "longitude": 88.48198,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1277065",
+          "url": "https://www.geonames.org/1277065"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q685315",
+          "url": "https://www.wikidata.org/wiki/Q685315"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q685315"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1274746/",
+      "name": "Chandigarh",
+      "latitude": 30.73629,
+      "longitude": 76.7884,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120971341"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1274746",
+          "url": "https://www.geonames.org/1274746"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43433",
+          "url": "https://www.wikidata.org/wiki/Q43433"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q43433"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1274430/",
+      "name": "Chengalpattu",
+      "latitude": 12.69184,
+      "longitude": 79.97661,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1274430",
+          "url": "https://www.geonames.org/1274430"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q888769",
+          "url": "https://www.wikidata.org/wiki/Q888769"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q888769"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264527/",
+      "name": "Chennai",
+      "latitude": 13.08784,
+      "longitude": 80.27847,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264527",
+          "url": "https://www.geonames.org/1264527"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1352",
+          "url": "https://www.wikidata.org/wiki/Q1352"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1352"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1274353/",
+      "name": "Chāpra",
+      "latitude": 25.78031,
+      "longitude": 84.74709,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1165"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1274353",
+          "url": "https://www.geonames.org/1274353"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1755440",
+          "url": "https://www.wikidata.org/wiki/Q1755440"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1755440"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1273865/",
+      "name": "Coimbatore",
+      "latitude": 11.00555,
+      "longitude": 76.96612,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1273865",
+          "url": "https://www.geonames.org/1273865"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9885",
+          "url": "https://www.wikidata.org/wiki/Q9885"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9885"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1273491/",
+      "name": "Darbhanga",
+      "latitude": 26.15216,
+      "longitude": 85.89707,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1165"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1273491",
+          "url": "https://www.geonames.org/1273491"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1136189",
+          "url": "https://www.wikidata.org/wiki/Q1136189"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1136189"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1273313/",
+      "name": "Dehradun",
+      "latitude": 30.32443,
+      "longitude": 78.03392,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1499"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1273313",
+          "url": "https://www.geonames.org/1273313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26791195",
+          "url": "https://www.wikidata.org/wiki/Q26791195"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26791195"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1273294/",
+      "name": "Delhi",
+      "latitude": 28.65195,
+      "longitude": 77.23149,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q9357528"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1273294",
+          "url": "https://www.geonames.org/1273294"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1353",
+          "url": "https://www.wikidata.org/wiki/Q1353"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1353"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1272979/",
+      "name": "Dhanbad",
+      "latitude": 23.79759,
+      "longitude": 86.42992,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1184"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1272979",
+          "url": "https://www.geonames.org/1272979"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244159",
+          "url": "https://www.wikidata.org/wiki/Q244159"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q244159"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1272797/",
+      "name": "Dharwad",
+      "latitude": 15.37,
+      "longitude": 75.14,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1272797",
+          "url": "https://www.geonames.org/1272797"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1790904",
+          "url": "https://www.wikidata.org/wiki/Q1790904"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1790904"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1272175/",
+      "name": "Durgapur",
+      "latitude": 23.51583,
+      "longitude": 87.30801,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1272175",
+          "url": "https://www.geonames.org/1272175"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5088",
+          "url": "https://www.wikidata.org/wiki/Q5088"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5088"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1273467/",
+      "name": "Dārjiling",
+      "latitude": 27.03333,
+      "longitude": 88.26667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1273467",
+          "url": "https://www.geonames.org/1273467"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q169997",
+          "url": "https://www.wikidata.org/wiki/Q169997"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q169997"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1271976/",
+      "name": "Faizabad",
+      "latitude": 26.77549,
+      "longitude": 82.15018,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271976",
+          "url": "https://www.geonames.org/1271976"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q842411",
+          "url": "https://www.wikidata.org/wiki/Q842411"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q842411"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1271951/",
+      "name": "Faridabad",
+      "latitude": 28.41124,
+      "longitude": 77.31316,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1174"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271951",
+          "url": "https://www.geonames.org/1271951"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200663",
+          "url": "https://www.wikidata.org/wiki/Q200663"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200663"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1271715/",
+      "name": "Gandhinagar",
+      "latitude": 23.21667,
+      "longitude": 72.68333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271715",
+          "url": "https://www.geonames.org/1271715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11910",
+          "url": "https://www.wikidata.org/wiki/Q11910"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11910"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1271319/",
+      "name": "Ghātsīla",
+      "latitude": 22.58531,
+      "longitude": 86.47682,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1184"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271319",
+          "url": "https://www.geonames.org/1271319"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12425262",
+          "url": "https://www.wikidata.org/wiki/Q12425262"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q12425262"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1271308/",
+      "name": "Ghāziābād",
+      "latitude": 28.66535,
+      "longitude": 77.43915,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271308",
+          "url": "https://www.geonames.org/1271308"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207098",
+          "url": "https://www.wikidata.org/wiki/Q207098"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207098"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6954929/",
+      "name": "Greater Noida",
+      "latitude": 28.49615,
+      "longitude": 77.53601,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6954929",
+          "url": "https://www.geonames.org/6954929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2711899",
+          "url": "https://www.wikidata.org/wiki/Q2711899"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2711899"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1270668/",
+      "name": "Guntur",
+      "latitude": 16.29974,
+      "longitude": 80.45729,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270668",
+          "url": "https://www.geonames.org/1270668"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3120966",
+          "url": "https://www.wikidata.org/wiki/Q3120966"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3120966"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1270647/",
+      "name": "Gurdaspur",
+      "latitude": 32.03933,
+      "longitude": 75.40318,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270647",
+          "url": "https://www.geonames.org/1270647"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1707629",
+          "url": "https://www.wikidata.org/wiki/Q1707629"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1707629"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1270642/",
+      "name": "Gurugram",
+      "latitude": 28.4601,
+      "longitude": 77.02635,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1174"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270642",
+          "url": "https://www.geonames.org/1270642"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238508",
+          "url": "https://www.wikidata.org/wiki/Q238508"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q238508"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1271476/",
+      "name": "Guwahati",
+      "latitude": 26.1844,
+      "longitude": 91.7458,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1164"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271476",
+          "url": "https://www.geonames.org/1271476"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199605",
+          "url": "https://www.wikidata.org/wiki/Q199605"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q199605"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1270455/",
+      "name": "Hamīrpur",
+      "latitude": 25.9553,
+      "longitude": 80.14842,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270455",
+          "url": "https://www.geonames.org/1270455"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2737448",
+          "url": "https://www.wikidata.org/wiki/Q2737448"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2737448"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269936/",
+      "name": "Hoskote",
+      "latitude": 13.0707,
+      "longitude": 77.79814,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269936",
+          "url": "https://www.geonames.org/1269936"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1708186",
+          "url": "https://www.wikidata.org/wiki/Q1708186"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1708186"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1270396/",
+      "name": "Howrah",
+      "latitude": 22.57688,
+      "longitude": 88.31857,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270396",
+          "url": "https://www.geonames.org/1270396"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q205697",
+          "url": "https://www.wikidata.org/wiki/Q205697"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q205697"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269910/",
+      "name": "Hugli",
+      "latitude": 22.90877,
+      "longitude": 88.39674,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269910",
+          "url": "https://www.geonames.org/1269910"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20099772",
+          "url": "https://www.wikidata.org/wiki/Q20099772"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20099772"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269843/",
+      "name": "Hyderabad",
+      "latitude": 17.38405,
+      "longitude": 78.45636,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q677037"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269843",
+          "url": "https://www.geonames.org/1269843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1361",
+          "url": "https://www.wikidata.org/wiki/Q1361"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1361"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269834/",
+      "name": "Ichalkaranji",
+      "latitude": 16.69117,
+      "longitude": 74.46054,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269834",
+          "url": "https://www.geonames.org/1269834"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q583818",
+          "url": "https://www.wikidata.org/wiki/Q583818"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q583818"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269743/",
+      "name": "Indore",
+      "latitude": 22.71792,
+      "longitude": 75.8333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1188"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269743",
+          "url": "https://www.geonames.org/1269743"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66616",
+          "url": "https://www.wikidata.org/wiki/Q66616"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q66616"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269655/",
+      "name": "Itanagar",
+      "latitude": 27.08694,
+      "longitude": 93.60987,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1162"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269655",
+          "url": "https://www.geonames.org/1269655"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41128",
+          "url": "https://www.wikidata.org/wiki/Q41128"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41128"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269515/",
+      "name": "Jaipur",
+      "latitude": 26.91962,
+      "longitude": 75.78781,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269515",
+          "url": "https://www.geonames.org/1269515"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66485",
+          "url": "https://www.wikidata.org/wiki/Q66485"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q66485"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269502/",
+      "name": "Jaisingpur",
+      "latitude": 16.77639,
+      "longitude": 74.55361,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269502",
+          "url": "https://www.geonames.org/1269502"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q547588",
+          "url": "https://www.wikidata.org/wiki/Q547588"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q547588"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268782/",
+      "name": "Jalandhar",
+      "latitude": 31.32556,
+      "longitude": 75.57917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268782",
+          "url": "https://www.geonames.org/1268782"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33377",
+          "url": "https://www.wikidata.org/wiki/Q33377"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33377"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269388/",
+      "name": "Jalpāiguri",
+      "latitude": 26.51667,
+      "longitude": 88.73333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269388",
+          "url": "https://www.geonames.org/1269388"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1949125",
+          "url": "https://www.wikidata.org/wiki/Q1949125"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1949125"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269321/",
+      "name": "Jammu",
+      "latitude": 32.73528,
+      "longitude": 74.86167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q66278313"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269321",
+          "url": "https://www.geonames.org/1269321"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q255455",
+          "url": "https://www.wikidata.org/wiki/Q255455"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q255455"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269300/",
+      "name": "Jamshedpur",
+      "latitude": 22.80278,
+      "longitude": 86.18545,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1184"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269300",
+          "url": "https://www.geonames.org/1269300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200054",
+          "url": "https://www.wikidata.org/wiki/Q200054"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200054"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269154/",
+      "name": "Jatani",
+      "latitude": 20.15975,
+      "longitude": 85.70742,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22048"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269154",
+          "url": "https://www.geonames.org/1269154"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2352196",
+          "url": "https://www.wikidata.org/wiki/Q2352196"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2352196"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268865/",
+      "name": "Jodhpur",
+      "latitude": 26.26841,
+      "longitude": 73.00594,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268865",
+          "url": "https://www.geonames.org/1268865"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200019",
+          "url": "https://www.wikidata.org/wiki/Q200019"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200019"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268820/",
+      "name": "Jorhat",
+      "latitude": 26.75751,
+      "longitude": 94.20306,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1164"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268820",
+          "url": "https://www.geonames.org/1268820"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1937201",
+          "url": "https://www.wikidata.org/wiki/Q1937201"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1937201"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268293/",
+      "name": "Kalyani",
+      "latitude": 22.9757,
+      "longitude": 88.4337,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268293",
+          "url": "https://www.geonames.org/1268293"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2734589",
+          "url": "https://www.wikidata.org/wiki/Q2734589"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2734589"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268159/",
+      "name": "Kanchipuram",
+      "latitude": 12.83515,
+      "longitude": 79.70006,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268159",
+          "url": "https://www.geonames.org/1268159"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q212332",
+          "url": "https://www.wikidata.org/wiki/Q212332"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q212332"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1274987/",
+      "name": "Kannur",
+      "latitude": 11.86752,
+      "longitude": 75.35763,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1274987",
+          "url": "https://www.geonames.org/1274987"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4789666",
+          "url": "https://www.wikidata.org/wiki/Q4789666"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4789666"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1267995/",
+      "name": "Kanpur",
+      "latitude": 26.46523,
+      "longitude": 80.34975,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1267995",
+          "url": "https://www.geonames.org/1267995"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66568",
+          "url": "https://www.wikidata.org/wiki/Q66568"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q66568"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1266976/",
+      "name": "Kharagpur",
+      "latitude": 22.33971,
+      "longitude": 87.32501,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1266976",
+          "url": "https://www.geonames.org/1266976"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q588477",
+          "url": "https://www.wikidata.org/wiki/Q588477"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q588477"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1266616/",
+      "name": "Khordha",
+      "latitude": 20.18268,
+      "longitude": 85.61629,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22048"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1266616",
+          "url": "https://www.geonames.org/1266616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2241122",
+          "url": "https://www.wikidata.org/wiki/Q2241122"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2241122"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1266486/",
+      "name": "Kishangarh",
+      "latitude": 26.59006,
+      "longitude": 74.85397,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1266486",
+          "url": "https://www.geonames.org/1266486"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q927794",
+          "url": "https://www.wikidata.org/wiki/Q927794"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q927794"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1266285/",
+      "name": "Kolhāpur",
+      "latitude": 16.69563,
+      "longitude": 74.23167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1266285",
+          "url": "https://www.geonames.org/1266285"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209698",
+          "url": "https://www.wikidata.org/wiki/Q209698"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q209698"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275004/",
+      "name": "Kolkata",
+      "latitude": 22.56263,
+      "longitude": 88.36304,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275004",
+          "url": "https://www.geonames.org/1275004"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1348",
+          "url": "https://www.wikidata.org/wiki/Q1348"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1348"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259091/",
+      "name": "Kollam",
+      "latitude": 8.88113,
+      "longitude": 76.58469,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259091",
+          "url": "https://www.geonames.org/1259091"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q321475",
+          "url": "https://www.wikidata.org/wiki/Q321475"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q321475"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1266305/",
+      "name": "Kolār",
+      "latitude": 13.13768,
+      "longitude": 78.12999,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1266305",
+          "url": "https://www.geonames.org/1266305"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q727181",
+          "url": "https://www.wikidata.org/wiki/Q727181"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q727181"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1266049/",
+      "name": "Kota",
+      "latitude": 25.18254,
+      "longitude": 75.83907,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1266049",
+          "url": "https://www.geonames.org/1266049"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q330531",
+          "url": "https://www.wikidata.org/wiki/Q330531"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q330531"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1265632/",
+      "name": "Kunda",
+      "latitude": 25.71702,
+      "longitude": 81.51396,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1265632",
+          "url": "https://www.geonames.org/1265632"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2413194",
+          "url": "https://www.wikidata.org/wiki/Q2413194"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2413194"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1265468/",
+      "name": "Kurukshetra",
+      "latitude": 30.0,
+      "longitude": 76.75,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1174"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1265468",
+          "url": "https://www.geonames.org/1265468"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q593256",
+          "url": "https://www.wikidata.org/wiki/Q593256"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q593256"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268328/",
+      "name": "Kālpākkam",
+      "latitude": 12.56375,
+      "longitude": 80.17364,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268328",
+          "url": "https://www.geonames.org/1268328"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1612550",
+          "url": "https://www.wikidata.org/wiki/Q1612550"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1612550"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268715/",
+      "name": "Kānchrāpāra",
+      "latitude": 22.95998,
+      "longitude": 88.42849,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268715",
+          "url": "https://www.geonames.org/1268715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2088474",
+          "url": "https://www.wikidata.org/wiki/Q2088474"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2088474"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268135/",
+      "name": "Kāndi",
+      "latitude": 23.95946,
+      "longitude": 88.04018,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1268135",
+          "url": "https://www.geonames.org/1268135"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1464395",
+          "url": "https://www.wikidata.org/wiki/Q1464395"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1464395"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1267885/",
+      "name": "Kāraikkudi",
+      "latitude": 10.06615,
+      "longitude": 78.76784,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1267885",
+          "url": "https://www.geonames.org/1267885"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1023693",
+          "url": "https://www.wikidata.org/wiki/Q1023693"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1023693"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1265354/",
+      "name": "Laxmangarh",
+      "latitude": 27.82294,
+      "longitude": 75.02754,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1265354",
+          "url": "https://www.geonames.org/1265354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2237414",
+          "url": "https://www.wikidata.org/wiki/Q2237414"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2237414"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264733/",
+      "name": "Lucknow",
+      "latitude": 26.83928,
+      "longitude": 80.92313,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264733",
+          "url": "https://www.geonames.org/1264733"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47916",
+          "url": "https://www.wikidata.org/wiki/Q47916"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q47916"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264728/",
+      "name": "Ludhiana",
+      "latitude": 30.91204,
+      "longitude": 75.85379,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264728",
+          "url": "https://www.geonames.org/1264728"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200123",
+          "url": "https://www.wikidata.org/wiki/Q200123"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200123"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264521/",
+      "name": "Madurai",
+      "latitude": 9.919,
+      "longitude": 78.11953,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264521",
+          "url": "https://www.geonames.org/1264521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q228405",
+          "url": "https://www.wikidata.org/wiki/Q228405"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q228405"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264154/",
+      "name": "Malappuram",
+      "latitude": 11.04199,
+      "longitude": 76.08154,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264154",
+          "url": "https://www.geonames.org/1264154"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q956893",
+          "url": "https://www.wikidata.org/wiki/Q956893"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q956893"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1263862/",
+      "name": "Mandi",
+      "latitude": 31.71194,
+      "longitude": 76.93273,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1177"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1263862",
+          "url": "https://www.geonames.org/1263862"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q195931",
+          "url": "https://www.wikidata.org/wiki/Q195931"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q195931"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1263797/",
+      "name": "Mangalagiri",
+      "latitude": 16.43083,
+      "longitude": 80.56815,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1263797",
+          "url": "https://www.geonames.org/1263797"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2349939",
+          "url": "https://www.wikidata.org/wiki/Q2349939"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2349939"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1263707/",
+      "name": "Manipal",
+      "latitude": 13.35,
+      "longitude": 74.78333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1263707",
+          "url": "https://www.geonames.org/1263707"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3764792",
+          "url": "https://www.wikidata.org/wiki/Q3764792"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3764792"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6992326/",
+      "name": "Mohali",
+      "latitude": 30.67995,
+      "longitude": 76.72211,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6992326",
+          "url": "https://www.geonames.org/6992326"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1949069",
+          "url": "https://www.wikidata.org/wiki/Q1949069"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1949069"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13156915/",
+      "name": "Mohanpur",
+      "latitude": 26.6053,
+      "longitude": 85.51795,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1165"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13156915",
+          "url": "https://www.geonames.org/13156915"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1263494/",
+      "name": "Mormugao",
+      "latitude": 15.38914,
+      "longitude": 73.81491,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1171"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1263494",
+          "url": "https://www.geonames.org/1263494"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1814480",
+          "url": "https://www.wikidata.org/wiki/Q1814480"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1814480"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275339/",
+      "name": "Mumbai",
+      "latitude": 19.07283,
+      "longitude": 72.88261,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275339",
+          "url": "https://www.geonames.org/1275339"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1156",
+          "url": "https://www.wikidata.org/wiki/Q1156"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1156"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7279735/",
+      "name": "Muvattupuzha",
+      "latitude": 9.97985,
+      "longitude": 76.57381,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7279735",
+          "url": "https://www.geonames.org/7279735"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2341743",
+          "url": "https://www.wikidata.org/wiki/Q2341743"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2341743"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1262330/",
+      "name": "Muzaffarpur",
+      "latitude": 26.12259,
+      "longitude": 85.39055,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1165"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262330",
+          "url": "https://www.geonames.org/1262330"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1453196",
+          "url": "https://www.wikidata.org/wiki/Q1453196"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1453196"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1262321/",
+      "name": "Mysuru",
+      "latitude": 12.29791,
+      "longitude": 76.63925,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262321",
+          "url": "https://www.geonames.org/1262321"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10086",
+          "url": "https://www.wikidata.org/wiki/Q10086"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10086"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1262253/",
+      "name": "Nagar",
+      "latitude": 27.42397,
+      "longitude": 77.09922,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262253",
+          "url": "https://www.geonames.org/1262253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1925183",
+          "url": "https://www.wikidata.org/wiki/Q1925183"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1925183"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1262180/",
+      "name": "Nagpur",
+      "latitude": 21.14631,
+      "longitude": 79.08491,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262180",
+          "url": "https://www.geonames.org/1262180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1513",
+          "url": "https://www.wikidata.org/wiki/Q1513"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1513"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1261669/",
+      "name": "Navadwīp",
+      "latitude": 23.4067,
+      "longitude": 88.36861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1261669",
+          "url": "https://www.geonames.org/1261669"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1006330",
+          "url": "https://www.wikidata.org/wiki/Q1006330"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1006330"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6619347/",
+      "name": "Navi Mumbai",
+      "latitude": 19.03681,
+      "longitude": 73.01582,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6619347",
+          "url": "https://www.geonames.org/6619347"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q61445",
+          "url": "https://www.wikidata.org/wiki/Q61445"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q61445"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1261481/",
+      "name": "New Delhi",
+      "latitude": 28.62137,
+      "longitude": 77.2148,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q9357528"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1261481",
+          "url": "https://www.geonames.org/1261481"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q987",
+          "url": "https://www.wikidata.org/wiki/Q987"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q987"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7279746/",
+      "name": "Noida",
+      "latitude": 28.58,
+      "longitude": 77.33,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7279746",
+          "url": "https://www.geonames.org/7279746"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q278204",
+          "url": "https://www.wikidata.org/wiki/Q278204"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q278204"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1262300/",
+      "name": "Nādaun",
+      "latitude": 31.78303,
+      "longitude": 76.3431,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1177"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262300",
+          "url": "https://www.geonames.org/1262300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2452658",
+          "url": "https://www.wikidata.org/wiki/Q2452658"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2452658"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1260434/",
+      "name": "Panvel",
+      "latitude": 18.98878,
+      "longitude": 73.11013,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1260434",
+          "url": "https://www.geonames.org/1260434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q297511",
+          "url": "https://www.wikidata.org/wiki/Q297511"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q297511"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1260107/",
+      "name": "Patiāla",
+      "latitude": 30.33625,
+      "longitude": 76.3922,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1260107",
+          "url": "https://www.geonames.org/1260107"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208162",
+          "url": "https://www.wikidata.org/wiki/Q208162"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208162"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1260086/",
+      "name": "Patna",
+      "latitude": 25.59408,
+      "longitude": 85.13563,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1165"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1260086",
+          "url": "https://www.geonames.org/1260086"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80484",
+          "url": "https://www.wikidata.org/wiki/Q80484"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q80484"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259994/",
+      "name": "Payyanur",
+      "latitude": 12.0935,
+      "longitude": 75.20249,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259994",
+          "url": "https://www.geonames.org/1259994"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q539909",
+          "url": "https://www.wikidata.org/wiki/Q539909"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q539909"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259827/",
+      "name": "Phagwāra",
+      "latitude": 31.22452,
+      "longitude": 75.77387,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259827",
+          "url": "https://www.geonames.org/1259827"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q338696",
+          "url": "https://www.wikidata.org/wiki/Q338696"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q338696"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259693/",
+      "name": "Pilāni",
+      "latitude": 28.36725,
+      "longitude": 75.60352,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259693",
+          "url": "https://www.geonames.org/1259693"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1936947",
+          "url": "https://www.wikidata.org/wiki/Q1936947"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1936947"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259429/",
+      "name": "Ponda",
+      "latitude": 15.40341,
+      "longitude": 74.01519,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1171"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259429",
+          "url": "https://www.geonames.org/1259429"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2287007",
+          "url": "https://www.wikidata.org/wiki/Q2287007"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2287007"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6324621/",
+      "name": "Powai",
+      "latitude": 19.1164,
+      "longitude": 72.90471,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6324621",
+          "url": "https://www.geonames.org/6324621"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13118508",
+          "url": "https://www.wikidata.org/wiki/Q13118508"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13118508"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1278994/",
+      "name": "Prayagraj",
+      "latitude": 25.44478,
+      "longitude": 81.84322,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278994",
+          "url": "https://www.geonames.org/1278994"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q162442",
+          "url": "https://www.wikidata.org/wiki/Q162442"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q162442"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259425/",
+      "name": "Puducherry",
+      "latitude": 11.93381,
+      "longitude": 79.82979,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q66743"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259425",
+          "url": "https://www.geonames.org/1259425"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q639421",
+          "url": "https://www.wikidata.org/wiki/Q639421"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q639421"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259229/",
+      "name": "Pune",
+      "latitude": 18.51957,
+      "longitude": 73.85535,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259229",
+          "url": "https://www.geonames.org/1259229"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1538",
+          "url": "https://www.wikidata.org/wiki/Q1538"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1538"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259163/",
+      "name": "Puruliya",
+      "latitude": 23.33062,
+      "longitude": 86.36303,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259163",
+          "url": "https://www.geonames.org/1259163"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q307442",
+          "url": "https://www.wikidata.org/wiki/Q307442"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q307442"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6621344/",
+      "name": "Puttaparthi",
+      "latitude": 14.1652,
+      "longitude": 77.8117,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6621344",
+          "url": "https://www.geonames.org/6621344"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1068595",
+          "url": "https://www.wikidata.org/wiki/Q1068595"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1068595"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259064/",
+      "name": "Raebareli",
+      "latitude": 26.2309,
+      "longitude": 81.23315,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259064",
+          "url": "https://www.geonames.org/1259064"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1000485",
+          "url": "https://www.wikidata.org/wiki/Q1000485"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1000485"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1258932/",
+      "name": "Rajamahendravaram",
+      "latitude": 17.00517,
+      "longitude": 81.77784,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1258932",
+          "url": "https://www.geonames.org/1258932"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1639492",
+          "url": "https://www.wikidata.org/wiki/Q1639492"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1639492"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1258526/",
+      "name": "Ranchi",
+      "latitude": 23.34316,
+      "longitude": 85.3094,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1184"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1258526",
+          "url": "https://www.geonames.org/1258526"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q174461",
+          "url": "https://www.wikidata.org/wiki/Q174461"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q174461"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1258044/",
+      "name": "Roorkee",
+      "latitude": 29.86632,
+      "longitude": 77.89118,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1499"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1258044",
+          "url": "https://www.geonames.org/1258044"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1020718",
+          "url": "https://www.wikidata.org/wiki/Q1020718"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1020718"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1257951/",
+      "name": "Ropar",
+      "latitude": 30.96896,
+      "longitude": 76.52695,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22424"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1257951",
+          "url": "https://www.geonames.org/1257951"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2341875",
+          "url": "https://www.wikidata.org/wiki/Q2341875"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2341875"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1258315/",
+      "name": "Rourkela",
+      "latitude": 22.22496,
+      "longitude": 84.86414,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22048"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1258315",
+          "url": "https://www.geonames.org/1258315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1012706",
+          "url": "https://www.wikidata.org/wiki/Q1012706"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1012706"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1258847/",
+      "name": "Rājkot",
+      "latitude": 22.29161,
+      "longitude": 70.79322,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1258847",
+          "url": "https://www.geonames.org/1258847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11854",
+          "url": "https://www.wikidata.org/wiki/Q11854"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11854"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1257629/",
+      "name": "Salem",
+      "latitude": 11.65376,
+      "longitude": 78.15538,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1257629",
+          "url": "https://www.geonames.org/1257629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9863",
+          "url": "https://www.wikidata.org/wiki/Q9863"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9863"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1257431/",
+      "name": "Sangāreddi",
+      "latitude": 17.62477,
+      "longitude": 78.08669,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q677037"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1257431",
+          "url": "https://www.geonames.org/1257431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59061593",
+          "url": "https://www.wikidata.org/wiki/Q59061593"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q59061593"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1256640/",
+      "name": "Santiniketan",
+      "latitude": 23.68228,
+      "longitude": 87.68637,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1256640",
+          "url": "https://www.geonames.org/1256640"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1026431",
+          "url": "https://www.wikidata.org/wiki/Q1026431"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1026431"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1349012/",
+      "name": "Sarisha",
+      "latitude": 22.24653,
+      "longitude": 88.18734,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1349012",
+          "url": "https://www.geonames.org/1349012"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1256523/",
+      "name": "Shillong",
+      "latitude": 25.56892,
+      "longitude": 91.88313,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1195"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1256523",
+          "url": "https://www.geonames.org/1256523"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207752",
+          "url": "https://www.wikidata.org/wiki/Q207752"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207752"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1256237/",
+      "name": "Shimla",
+      "latitude": 31.10442,
+      "longitude": 77.16662,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1177"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1256237",
+          "url": "https://www.geonames.org/1256237"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q83786",
+          "url": "https://www.wikidata.org/wiki/Q83786"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q83786"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1256515/",
+      "name": "Shivamogga",
+      "latitude": 13.93157,
+      "longitude": 75.56791,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1185"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1256515",
+          "url": "https://www.geonames.org/1256515"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q281796",
+          "url": "https://www.wikidata.org/wiki/Q281796"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q281796"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1256525/",
+      "name": "Siliguri",
+      "latitude": 26.71004,
+      "longitude": 88.42851,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1356"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1256525",
+          "url": "https://www.geonames.org/1256525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q5087",
+          "url": "https://www.wikidata.org/wiki/Q5087"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q5087"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255850/",
+      "name": "Solan",
+      "latitude": 30.90908,
+      "longitude": 77.10869,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1177"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255850",
+          "url": "https://www.geonames.org/1255850"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q462766",
+          "url": "https://www.wikidata.org/wiki/Q462766"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q462766"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255744/",
+      "name": "Sonīpat",
+      "latitude": 28.99478,
+      "longitude": 77.01937,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1174"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255744",
+          "url": "https://www.geonames.org/1255744"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41561",
+          "url": "https://www.wikidata.org/wiki/Q41561"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41561"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/11550198/",
+      "name": "Sri City Pvt Ltd-SEZ",
+      "latitude": 13.52992,
+      "longitude": 79.99519,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11550198",
+          "url": "https://www.geonames.org/11550198"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255634/",
+      "name": "Srinagar",
+      "latitude": 34.08565,
+      "longitude": 74.80555,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q66278313"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255634",
+          "url": "https://www.geonames.org/1255634"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170115",
+          "url": "https://www.wikidata.org/wiki/Q170115"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q170115"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255616/",
+      "name": "Srivilliputhur",
+      "latitude": 9.51272,
+      "longitude": 77.63369,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255616",
+          "url": "https://www.geonames.org/1255616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2562483",
+          "url": "https://www.wikidata.org/wiki/Q2562483"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2562483"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255635/",
+      "name": "Srīnagar",
+      "latitude": 30.22243,
+      "longitude": 78.78341,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1499"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255635",
+          "url": "https://www.geonames.org/1255635"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2548709",
+          "url": "https://www.wikidata.org/wiki/Q2548709"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2548709"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255364/",
+      "name": "Surat",
+      "latitude": 21.19594,
+      "longitude": 72.83023,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255364",
+          "url": "https://www.geonames.org/1255364"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4629",
+          "url": "https://www.wikidata.org/wiki/Q4629"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4629"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255131/",
+      "name": "Taleigao",
+      "latitude": 15.46915,
+      "longitude": 73.83285,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1171"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255131",
+          "url": "https://www.geonames.org/1255131"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7679155",
+          "url": "https://www.wikidata.org/wiki/Q7679155"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7679155"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254661/",
+      "name": "Thane",
+      "latitude": 19.19704,
+      "longitude": 72.96355,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1191"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254661",
+          "url": "https://www.geonames.org/1254661"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207749",
+          "url": "https://www.wikidata.org/wiki/Q207749"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207749"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254649/",
+      "name": "Thanjavur",
+      "latitude": 10.78523,
+      "longitude": 79.13909,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254649",
+          "url": "https://www.geonames.org/1254649"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41496",
+          "url": "https://www.wikidata.org/wiki/Q41496"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41496"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254163/",
+      "name": "Thiruvananthapuram",
+      "latitude": 8.4855,
+      "longitude": 76.94924,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254163",
+          "url": "https://www.geonames.org/1254163"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167715",
+          "url": "https://www.wikidata.org/wiki/Q167715"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q167715"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254589/",
+      "name": "Thiruvarur",
+      "latitude": 10.77269,
+      "longitude": 79.6368,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254589",
+          "url": "https://www.geonames.org/1254589"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1025399",
+          "url": "https://www.wikidata.org/wiki/Q1025399"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1025399"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254388/",
+      "name": "Tiruchirappalli",
+      "latitude": 10.8155,
+      "longitude": 78.69651,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254388",
+          "url": "https://www.geonames.org/1254388"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207754",
+          "url": "https://www.wikidata.org/wiki/Q207754"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q207754"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254360/",
+      "name": "Tirupati",
+      "latitude": 13.63551,
+      "longitude": 79.41989,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254360",
+          "url": "https://www.geonames.org/1254360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1436816",
+          "url": "https://www.wikidata.org/wiki/Q1436816"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1436816"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254354/",
+      "name": "Tirupattur",
+      "latitude": 12.49239,
+      "longitude": 78.56804,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254354",
+          "url": "https://www.geonames.org/1254354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1109865",
+          "url": "https://www.wikidata.org/wiki/Q1109865"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1109865"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1253986/",
+      "name": "Udaipur",
+      "latitude": 24.58584,
+      "longitude": 73.71346,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1437"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1253986",
+          "url": "https://www.geonames.org/1253986"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200340",
+          "url": "https://www.wikidata.org/wiki/Q200340"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200340"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1253482/",
+      "name": "Vallabh Vidyanagar",
+      "latitude": 22.53333,
+      "longitude": 72.9,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1061"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1253482",
+          "url": "https://www.geonames.org/1253482"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2234110",
+          "url": "https://www.wikidata.org/wiki/Q2234110"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2234110"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1253405/",
+      "name": "Varanasi",
+      "latitude": 25.31668,
+      "longitude": 83.01041,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1253405",
+          "url": "https://www.geonames.org/1253405"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79980",
+          "url": "https://www.wikidata.org/wiki/Q79980"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q79980"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1253286/",
+      "name": "Vellore",
+      "latitude": 12.9184,
+      "longitude": 79.13255,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1445"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1253286",
+          "url": "https://www.geonames.org/1253286"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q300577",
+          "url": "https://www.wikidata.org/wiki/Q300577"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q300577"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1253102/",
+      "name": "Visakhapatnam",
+      "latitude": 17.68009,
+      "longitude": 83.20161,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1253102",
+          "url": "https://www.geonames.org/1253102"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200016",
+          "url": "https://www.wikidata.org/wiki/Q200016"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200016"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1252948/",
+      "name": "Warangal",
+      "latitude": 18.0,
+      "longitude": 79.58333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q677037"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q668"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1252948",
+          "url": "https://www.geonames.org/1252948"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25563103",
+          "url": "https://www.wikidata.org/wiki/Q25563103"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25563103"
+      }
+    }
+  ]
+}

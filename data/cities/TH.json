@@ -1,0 +1,476 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609350/",
+      "name": "Bangkok",
+      "latitude": 13.75398,
+      "longitude": 100.50144,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1861"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1609350",
+          "url": "https://www.geonames.org/1609350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1861",
+          "url": "https://www.wikidata.org/wiki/Q1861"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1861"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1153671/",
+      "name": "Chiang Mai",
+      "latitude": 18.79038,
+      "longitude": 98.98468,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q233588"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1153671",
+          "url": "https://www.geonames.org/1153671"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q52028",
+          "url": "https://www.wikidata.org/wiki/Q52028"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q52028"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1611110/",
+      "name": "Chon Buri",
+      "latitude": 13.3622,
+      "longitude": 100.98345,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207068"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1611110",
+          "url": "https://www.geonames.org/1611110"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q138589",
+          "url": "https://www.wikidata.org/wiki/Q138589"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q138589"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609776/",
+      "name": "Khon Kaen",
+      "latitude": 16.44671,
+      "longitude": 102.833,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q327533"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1609776",
+          "url": "https://www.geonames.org/1609776"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876526",
+          "url": "https://www.wikidata.org/wiki/Q876526"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q876526"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1608900/",
+      "name": "Maha Sarakham",
+      "latitude": 16.18483,
+      "longitude": 103.30067,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q468554"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1608900",
+          "url": "https://www.geonames.org/1608900"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1210731",
+          "url": "https://www.wikidata.org/wiki/Q1210731"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1210731"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1608133/",
+      "name": "Mueang Nonthaburi",
+      "latitude": 13.86075,
+      "longitude": 100.51477,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q242932"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1608133",
+          "url": "https://www.geonames.org/1608133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q768864",
+          "url": "https://www.wikidata.org/wiki/Q768864"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q768864"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1608539/",
+      "name": "Nakhon Nayok",
+      "latitude": 14.20463,
+      "longitude": 101.21295,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q466212"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1608539",
+          "url": "https://www.geonames.org/1608539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q595853",
+          "url": "https://www.wikidata.org/wiki/Q595853"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q595853"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1608534/",
+      "name": "Nakhon Pathom",
+      "latitude": 13.8196,
+      "longitude": 100.04427,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q334841"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1608534",
+          "url": "https://www.geonames.org/1608534"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q520338",
+          "url": "https://www.wikidata.org/wiki/Q520338"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q520338"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1608529/",
+      "name": "Nakhon Ratchasima",
+      "latitude": 14.97066,
+      "longitude": 102.10196,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q271737"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1608529",
+          "url": "https://www.geonames.org/1608529"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q633036",
+          "url": "https://www.wikidata.org/wiki/Q633036"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q633036"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1151933/",
+      "name": "Nakhon Si Thammarat",
+      "latitude": 8.43333,
+      "longitude": 99.96667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244691"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1151933",
+          "url": "https://www.geonames.org/1151933"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1012424",
+          "url": "https://www.wikidata.org/wiki/Q1012424"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1012424"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1607983/",
+      "name": "Pathum Thani",
+      "latitude": 14.01346,
+      "longitude": 100.53049,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q459748"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1607983",
+          "url": "https://www.geonames.org/1607983"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1365723",
+          "url": "https://www.wikidata.org/wiki/Q1365723"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1365723"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1607708/",
+      "name": "Phitsanulok",
+      "latitude": 16.82481,
+      "longitude": 100.25858,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q275781"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1607708",
+          "url": "https://www.geonames.org/1607708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867579",
+          "url": "https://www.wikidata.org/wiki/Q867579"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q867579"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7026885/",
+      "name": "Ratchathewi",
+      "latitude": 13.759,
+      "longitude": 100.53358,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1861"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7026885",
+          "url": "https://www.geonames.org/7026885"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1607017/",
+      "name": "Rayong",
+      "latitude": 12.68095,
+      "longitude": 101.25798,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q335221"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1607017",
+          "url": "https://www.geonames.org/1607017"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1015123",
+          "url": "https://www.wikidata.org/wiki/Q1015123"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1015123"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1606147/",
+      "name": "Songkhla",
+      "latitude": 7.19882,
+      "longitude": 100.5951,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235574"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q869"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1606147",
+          "url": "https://www.geonames.org/1606147"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q795595",
+          "url": "https://www.wikidata.org/wiki/Q795595"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q795595"
+      }
+    }
+  ]
+}

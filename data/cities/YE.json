@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/71137/",
+      "name": "Sanaa",
+      "latitude": 15.35452,
+      "longitude": 44.20646,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q32130189"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q805"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:71137",
+          "url": "https://www.geonames.org/71137"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2471",
+          "url": "https://www.wikidata.org/wiki/Q2471"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2471"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/70225/",
+      "name": "Taiz",
+      "latitude": 13.57952,
+      "longitude": 44.02091,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q388330"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q805"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:70225",
+          "url": "https://www.geonames.org/70225"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466216",
+          "url": "https://www.wikidata.org/wiki/Q466216"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q466216"
+      }
+    }
+  ]
+}

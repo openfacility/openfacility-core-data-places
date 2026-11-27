@@ -1,0 +1,972 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q794",
+      "name": "Iran",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:130758",
+          "url": "https://www.geonames.org/130758"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "IRN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "364"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q794",
+          "url": "https://www.wikidata.org/wiki/Q794"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/130758/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134417",
+      "name": "Markazi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:124763",
+          "url": "https://www.geonames.org/124763"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-00"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134417",
+          "url": "https://www.wikidata.org/wiki/Q134417"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/124763/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q928828",
+      "name": "Gilan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:133349",
+          "url": "https://www.geonames.org/133349"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q928828",
+          "url": "https://www.wikidata.org/wiki/Q928828"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/133349/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q308864",
+      "name": "Mazandaran Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:124544",
+          "url": "https://www.geonames.org/124544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q308864",
+          "url": "https://www.wikidata.org/wiki/Q308864"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/124544/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q176081",
+      "name": "East Azerbaijan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:142549",
+          "url": "https://www.geonames.org/142549"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q176081",
+          "url": "https://www.wikidata.org/wiki/Q176081"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/142549/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134411",
+      "name": "West Azerbaijan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:142550",
+          "url": "https://www.geonames.org/142550"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134411",
+          "url": "https://www.wikidata.org/wiki/Q134411"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/142550/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q174010",
+      "name": "Kermanshah Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:128222",
+          "url": "https://www.geonames.org/128222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q174010",
+          "url": "https://www.wikidata.org/wiki/Q174010"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/128222/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241119",
+      "name": "Khuzestan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:127082",
+          "url": "https://www.geonames.org/127082"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241119",
+          "url": "https://www.wikidata.org/wiki/Q241119"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/127082/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1004666",
+      "name": "Fars Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:134766",
+          "url": "https://www.geonames.org/134766"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1004666",
+          "url": "https://www.wikidata.org/wiki/Q1004666"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/134766/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165352",
+      "name": "Kerman Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:128231",
+          "url": "https://www.geonames.org/128231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165352",
+          "url": "https://www.wikidata.org/wiki/Q165352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/128231/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q587090",
+      "name": "Razavi Khorasan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201375",
+          "url": "https://www.geonames.org/6201375"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q587090",
+          "url": "https://www.wikidata.org/wiki/Q587090"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201375/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1367759",
+      "name": "Isfahan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:418862",
+          "url": "https://www.geonames.org/418862"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1367759",
+          "url": "https://www.wikidata.org/wiki/Q1367759"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/418862/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q939575",
+      "name": "Sistan and Baluchestan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1159456",
+          "url": "https://www.geonames.org/1159456"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q939575",
+          "url": "https://www.wikidata.org/wiki/Q939575"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1159456/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134386",
+      "name": "Kurdistan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:126584",
+          "url": "https://www.geonames.org/126584"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134386",
+          "url": "https://www.wikidata.org/wiki/Q134386"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/126584/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187373",
+      "name": "Hamadan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:132142",
+          "url": "https://www.geonames.org/132142"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187373",
+          "url": "https://www.wikidata.org/wiki/Q187373"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/132142/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171702",
+      "name": "Chaharmahal and Bakhtiari Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:139677",
+          "url": "https://www.geonames.org/139677"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171702",
+          "url": "https://www.wikidata.org/wiki/Q171702"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/139677/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1131727",
+      "name": "Lorestan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:125605",
+          "url": "https://www.geonames.org/125605"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1131727",
+          "url": "https://www.wikidata.org/wiki/Q1131727"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/125605/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170570",
+      "name": "Ilam Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:130801",
+          "url": "https://www.geonames.org/130801"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170570",
+          "url": "https://www.wikidata.org/wiki/Q170570"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/130801/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180068",
+      "name": "Kohgiluyeh and Boyer-Ahmad Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:126878",
+          "url": "https://www.geonames.org/126878"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180068",
+          "url": "https://www.wikidata.org/wiki/Q180068"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/126878/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132945",
+      "name": "Bushehr Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:139816",
+          "url": "https://www.geonames.org/139816"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132945",
+          "url": "https://www.wikidata.org/wiki/Q132945"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/139816/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q146726",
+      "name": "Zanjan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:111452",
+          "url": "https://www.geonames.org/111452"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q146726",
+          "url": "https://www.wikidata.org/wiki/Q146726"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/111452/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q168949",
+      "name": "Semnan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:116401",
+          "url": "https://www.geonames.org/116401"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168949",
+          "url": "https://www.wikidata.org/wiki/Q168949"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/116401/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170568",
+      "name": "Yazd Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:111821",
+          "url": "https://www.geonames.org/111821"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170568",
+          "url": "https://www.wikidata.org/wiki/Q170568"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/111821/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q633659",
+      "name": "Hormozgan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:131222",
+          "url": "https://www.geonames.org/131222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q633659",
+          "url": "https://www.wikidata.org/wiki/Q633659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/131222/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q590866",
+      "name": "Tehran Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:110791",
+          "url": "https://www.geonames.org/110791"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q590866",
+          "url": "https://www.wikidata.org/wiki/Q590866"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/110791/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134228",
+      "name": "Ardabil Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:413931",
+          "url": "https://www.geonames.org/413931"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134228",
+          "url": "https://www.wikidata.org/wiki/Q134228"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/413931/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131664",
+      "name": "Qom Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443794",
+          "url": "https://www.geonames.org/443794"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131664",
+          "url": "https://www.wikidata.org/wiki/Q131664"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443794/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1105893",
+      "name": "Qazvin Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443793",
+          "url": "https://www.geonames.org/443793"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1105893",
+          "url": "https://www.wikidata.org/wiki/Q1105893"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443793/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170041",
+      "name": "Golestan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443792",
+          "url": "https://www.geonames.org/443792"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170041",
+          "url": "https://www.wikidata.org/wiki/Q170041"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443792/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180075",
+      "name": "North Khorasan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201376",
+          "url": "https://www.geonames.org/6201376"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180075",
+          "url": "https://www.wikidata.org/wiki/Q180075"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201376/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171551",
+      "name": "South Khorasan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6201374",
+          "url": "https://www.geonames.org/6201374"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171551",
+          "url": "https://www.wikidata.org/wiki/Q171551"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6201374/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q392522",
+      "name": "Alborz Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q794"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7648907",
+          "url": "https://www.geonames.org/7648907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IR-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q392522",
+          "url": "https://www.wikidata.org/wiki/Q392522"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7648907/"
+      }
+    }
+  ]
+}

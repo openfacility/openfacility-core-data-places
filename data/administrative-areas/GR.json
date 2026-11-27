@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q41",
+      "name": "Greece",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:390903",
+          "url": "https://www.geonames.org/390903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GRC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41",
+          "url": "https://www.wikidata.org/wiki/Q41"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/390903/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q780149",
+      "name": "monastic community of Mount Athos",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:736572",
+          "url": "https://www.geonames.org/736572"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-69"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q780149",
+          "url": "https://www.wikidata.org/wiki/Q780149"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/736572/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171314",
+      "name": "Eastern Macedonia and Thrace Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697803",
+          "url": "https://www.geonames.org/6697803"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171314",
+          "url": "https://www.wikidata.org/wiki/Q171314"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697803/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q17152",
+      "name": "Central Macedonia Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697801",
+          "url": "https://www.geonames.org/6697801"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17152",
+          "url": "https://www.wikidata.org/wiki/Q17152"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697801/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165408",
+      "name": "Western Macedonia Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697811",
+          "url": "https://www.geonames.org/6697811"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165408",
+          "url": "https://www.wikidata.org/wiki/Q165408"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697811/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180484",
+      "name": "Epirus Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697804",
+          "url": "https://www.geonames.org/6697804"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180484",
+          "url": "https://www.wikidata.org/wiki/Q180484"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697804/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q166919",
+      "name": "Thessaly",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697809",
+          "url": "https://www.geonames.org/6697809"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q166919",
+          "url": "https://www.wikidata.org/wiki/Q166919"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697809/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1147674",
+      "name": "Ionian Islands Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697805",
+          "url": "https://www.geonames.org/6697805"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1147674",
+          "url": "https://www.wikidata.org/wiki/Q1147674"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697805/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170291",
+      "name": "West Greece Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697810",
+          "url": "https://www.geonames.org/6697810"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170291",
+          "url": "https://www.wikidata.org/wiki/Q170291"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697810/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q199580",
+      "name": "Central Greece Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697800",
+          "url": "https://www.geonames.org/6697800"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q199580",
+          "url": "https://www.wikidata.org/wiki/Q199580"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697800/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q758056",
+      "name": "Attica Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6692632",
+          "url": "https://www.geonames.org/6692632"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-I"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q758056",
+          "url": "https://www.wikidata.org/wiki/Q758056"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6692632/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q202484",
+      "name": "Peloponnese Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697807",
+          "url": "https://www.geonames.org/6697807"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-J"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q202484",
+          "url": "https://www.wikidata.org/wiki/Q202484"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697807/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q173620",
+      "name": "North Aegean Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697806",
+          "url": "https://www.geonames.org/6697806"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173620",
+          "url": "https://www.wikidata.org/wiki/Q173620"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697806/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q173616",
+      "name": "South Aegean Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697808",
+          "url": "https://www.geonames.org/6697808"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173616",
+          "url": "https://www.wikidata.org/wiki/Q173616"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697808/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1267522",
+      "name": "Crete Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q41"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6697802",
+          "url": "https://www.geonames.org/6697802"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GR-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1267522",
+          "url": "https://www.wikidata.org/wiki/Q1267522"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6697802/"
+      }
+    }
+  ]
+}

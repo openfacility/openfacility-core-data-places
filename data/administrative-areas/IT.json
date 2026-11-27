@@ -1,0 +1,642 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q38",
+      "name": "Italy",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175395",
+          "url": "https://www.geonames.org/3175395"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ITA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "380"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38",
+          "url": "https://www.wikidata.org/wiki/Q38"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3175395/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1216",
+      "name": "Piedmont",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170831",
+          "url": "https://www.geonames.org/3170831"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1216",
+          "url": "https://www.wikidata.org/wiki/Q1216"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3170831/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1222",
+      "name": "Aosta Valley",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164857",
+          "url": "https://www.geonames.org/3164857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1222",
+          "url": "https://www.wikidata.org/wiki/Q1222"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3164857/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1210",
+      "name": "Lombardy",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174618",
+          "url": "https://www.geonames.org/3174618"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1210",
+          "url": "https://www.wikidata.org/wiki/Q1210"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3174618/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1237",
+      "name": "Trentino-South Tyrol",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165244",
+          "url": "https://www.geonames.org/3165244"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1237",
+          "url": "https://www.wikidata.org/wiki/Q1237"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3165244/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1243",
+      "name": "Veneto",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164604",
+          "url": "https://www.geonames.org/3164604"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1243",
+          "url": "https://www.wikidata.org/wiki/Q1243"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3164604/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1250",
+      "name": "Friuli Venezia Giulia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176525",
+          "url": "https://www.geonames.org/3176525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-36"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1250",
+          "url": "https://www.wikidata.org/wiki/Q1250"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3176525/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1256",
+      "name": "Liguria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174725",
+          "url": "https://www.geonames.org/3174725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1256",
+          "url": "https://www.wikidata.org/wiki/Q1256"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3174725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1263",
+      "name": "Emilia-Romagna",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177401",
+          "url": "https://www.geonames.org/3177401"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1263",
+          "url": "https://www.wikidata.org/wiki/Q1263"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3177401/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1273",
+      "name": "Tuscany",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165361",
+          "url": "https://www.geonames.org/3165361"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1273",
+          "url": "https://www.wikidata.org/wiki/Q1273"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3165361/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1280",
+      "name": "Umbria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165048",
+          "url": "https://www.geonames.org/3165048"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-55"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1280",
+          "url": "https://www.wikidata.org/wiki/Q1280"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3165048/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1279",
+      "name": "Marche",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174004",
+          "url": "https://www.geonames.org/3174004"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-57"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1279",
+          "url": "https://www.wikidata.org/wiki/Q1279"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3174004/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1282",
+      "name": "Lazio",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174976",
+          "url": "https://www.geonames.org/3174976"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-62"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1282",
+          "url": "https://www.wikidata.org/wiki/Q1282"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3174976/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1284",
+      "name": "Abruzzo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183560",
+          "url": "https://www.geonames.org/3183560"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-65"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1284",
+          "url": "https://www.wikidata.org/wiki/Q1284"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3183560/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1443",
+      "name": "Molise",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173222",
+          "url": "https://www.geonames.org/3173222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-67"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1443",
+          "url": "https://www.wikidata.org/wiki/Q1443"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3173222/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1438",
+      "name": "Campania",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181042",
+          "url": "https://www.geonames.org/3181042"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-72"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1438",
+          "url": "https://www.wikidata.org/wiki/Q1438"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3181042/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1447",
+      "name": "Apulia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169778",
+          "url": "https://www.geonames.org/3169778"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-75"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1447",
+          "url": "https://www.wikidata.org/wiki/Q1447"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3169778/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1452",
+      "name": "Basilicata",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182306",
+          "url": "https://www.geonames.org/3182306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-77"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1452",
+          "url": "https://www.wikidata.org/wiki/Q1452"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3182306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1458",
+      "name": "Calabria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2525468",
+          "url": "https://www.geonames.org/2525468"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-78"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1458",
+          "url": "https://www.wikidata.org/wiki/Q1458"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2525468/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1460",
+      "name": "Sicily",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523119",
+          "url": "https://www.geonames.org/2523119"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-82"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1460",
+          "url": "https://www.wikidata.org/wiki/Q1460"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2523119/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1462",
+      "name": "Sardinia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q38"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523228",
+          "url": "https://www.geonames.org/2523228"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IT-88"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1462",
+          "url": "https://www.wikidata.org/wiki/Q1462"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2523228/"
+      }
+    }
+  ]
+}

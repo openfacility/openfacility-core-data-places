@@ -1,0 +1,345 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q20",
+      "name": "Norway",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3144096",
+          "url": "https://www.geonames.org/3144096"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "NO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "NOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "578"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20",
+          "url": "https://www.wikidata.org/wiki/Q20"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3144096/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q585",
+      "name": "Oslo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3143242",
+          "url": "https://www.geonames.org/3143242"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q585",
+          "url": "https://www.wikidata.org/wiki/Q585"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3143242/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q50624",
+      "name": "Rogaland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3141558",
+          "url": "https://www.geonames.org/3141558"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q50624",
+          "url": "https://www.wikidata.org/wiki/Q50624"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3141558/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q50627",
+      "name": "Møre og Romsdal",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3145495",
+          "url": "https://www.geonames.org/3145495"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q50627",
+          "url": "https://www.wikidata.org/wiki/Q50627"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3145495/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q50630",
+      "name": "Nordland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3144301",
+          "url": "https://www.geonames.org/3144301"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q50630",
+          "url": "https://www.wikidata.org/wiki/Q50630"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3144301/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q56407178",
+      "name": "Viken",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56407178",
+          "url": "https://www.wikidata.org/wiki/Q56407178"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q56404886",
+      "name": "Innlandet",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12110598",
+          "url": "https://www.geonames.org/12110598"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56404886",
+          "url": "https://www.wikidata.org/wiki/Q56404886"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12110598/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q56405721",
+      "name": "Vestfold og Telemark",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-38"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56405721",
+          "url": "https://www.wikidata.org/wiki/Q56405721"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2729021",
+      "name": "Agder",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12110596",
+          "url": "https://www.geonames.org/12110596"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2729021",
+          "url": "https://www.wikidata.org/wiki/Q2729021"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12110596/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q56407177",
+      "name": "Vestland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12110600",
+          "url": "https://www.geonames.org/12110600"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56407177",
+          "url": "https://www.wikidata.org/wiki/Q56407177"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12110600/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q127676",
+      "name": "Trøndelag",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11862827",
+          "url": "https://www.geonames.org/11862827"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-50"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127676",
+          "url": "https://www.wikidata.org/wiki/Q127676"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11862827/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q52600648",
+      "name": "Troms og Finnmark",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q20"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NO-54"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q52600648",
+          "url": "https://www.wikidata.org/wiki/Q52600648"
+        }
+      ]
+    }
+  ]
+}

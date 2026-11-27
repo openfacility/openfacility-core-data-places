@@ -1,0 +1,372 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1029",
+      "name": "Mozambique",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1036973",
+          "url": "https://www.geonames.org/1036973"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MOZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "508"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1029",
+          "url": "https://www.wikidata.org/wiki/Q1029"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1036973/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q622799",
+      "name": "Niassa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1030006",
+          "url": "https://www.geonames.org/1030006"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q622799",
+          "url": "https://www.wikidata.org/wiki/Q622799"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1030006/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q622792",
+      "name": "Manica Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1040947",
+          "url": "https://www.geonames.org/1040947"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q622792",
+          "url": "https://www.wikidata.org/wiki/Q622792"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1040947/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466526",
+      "name": "Gaza Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1046058",
+          "url": "https://www.geonames.org/1046058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466526",
+          "url": "https://www.wikidata.org/wiki/Q466526"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1046058/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466547",
+      "name": "Inhambane Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1045110",
+          "url": "https://www.geonames.org/1045110"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-I"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466547",
+          "url": "https://www.wikidata.org/wiki/Q466547"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1045110/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q379658",
+      "name": "Maputo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1040649",
+          "url": "https://www.geonames.org/1040649"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q379658",
+          "url": "https://www.wikidata.org/wiki/Q379658"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1040649/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3889",
+      "name": "Maputo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1105845",
+          "url": "https://www.geonames.org/1105845"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-MPM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3889",
+          "url": "https://www.wikidata.org/wiki/Q3889"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1105845/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q622794",
+      "name": "Nampula Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1033354",
+          "url": "https://www.geonames.org/1033354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q622794",
+          "url": "https://www.wikidata.org/wiki/Q622794"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1033354/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466538",
+      "name": "Cabo Delgado Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1051823",
+          "url": "https://www.geonames.org/1051823"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466538",
+          "url": "https://www.wikidata.org/wiki/Q466538"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1051823/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q622803",
+      "name": "Zambezia Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1024312",
+          "url": "https://www.geonames.org/1024312"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-Q"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q622803",
+          "url": "https://www.wikidata.org/wiki/Q622803"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1024312/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q622801",
+      "name": "Sofala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1026804",
+          "url": "https://www.geonames.org/1026804"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q622801",
+          "url": "https://www.wikidata.org/wiki/Q622801"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1026804/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q605787",
+      "name": "Tete Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1029"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1026010",
+          "url": "https://www.geonames.org/1026010"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MZ-T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q605787",
+          "url": "https://www.wikidata.org/wiki/Q605787"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1026010/"
+      }
+    }
+  ]
+}

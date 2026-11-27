@@ -1,0 +1,852 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q212",
+      "name": "Ukraine",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:690791",
+          "url": "https://www.geonames.org/690791"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "UA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "UKR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "804"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q212",
+          "url": "https://www.wikidata.org/wiki/Q212"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/690791/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q166709",
+      "name": "Vinnytsia Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:689559",
+          "url": "https://www.geonames.org/689559"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q166709",
+          "url": "https://www.wikidata.org/wiki/Q166709"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/689559/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167859",
+      "name": "Volyn Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:689064",
+          "url": "https://www.geonames.org/689064"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167859",
+          "url": "https://www.wikidata.org/wiki/Q167859"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/689064/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171965",
+      "name": "Luhansk Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:702657",
+          "url": "https://www.geonames.org/702657"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171965",
+          "url": "https://www.wikidata.org/wiki/Q171965"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/702657/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170672",
+      "name": "Dnipropetrovsk Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:709929",
+          "url": "https://www.geonames.org/709929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170672",
+          "url": "https://www.wikidata.org/wiki/Q170672"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/709929/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2012050",
+      "name": "Donetsk Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:709716",
+          "url": "https://www.geonames.org/709716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2012050",
+          "url": "https://www.wikidata.org/wiki/Q2012050"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/709716/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40637",
+      "name": "Zhytomyr Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:686966",
+          "url": "https://www.geonames.org/686966"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40637",
+          "url": "https://www.wikidata.org/wiki/Q40637"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/686966/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170213",
+      "name": "Zakarpattia Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:687869",
+          "url": "https://www.geonames.org/687869"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170213",
+          "url": "https://www.wikidata.org/wiki/Q170213"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/687869/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171334",
+      "name": "Zaporizhzhia Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:687699",
+          "url": "https://www.geonames.org/687699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171334",
+          "url": "https://www.wikidata.org/wiki/Q171334"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/687699/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q178269",
+      "name": "Ivano-Frankivsk Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:707470",
+          "url": "https://www.geonames.org/707470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178269",
+          "url": "https://www.wikidata.org/wiki/Q178269"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/707470/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1899",
+      "name": "Kyiv",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:703447",
+          "url": "https://www.geonames.org/703447"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1899",
+          "url": "https://www.wikidata.org/wiki/Q1899"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/703447/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170036",
+      "name": "Kyiv Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:703446",
+          "url": "https://www.geonames.org/703446"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170036",
+          "url": "https://www.wikidata.org/wiki/Q170036"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/703446/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q180981",
+      "name": "Kirovohrad Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:705811",
+          "url": "https://www.geonames.org/705811"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180981",
+          "url": "https://www.wikidata.org/wiki/Q180981"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/705811/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q7525",
+      "name": "Sevastopol",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:694422",
+          "url": "https://www.geonames.org/694422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-40"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7525",
+          "url": "https://www.wikidata.org/wiki/Q7525"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/694422/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q756294",
+      "name": "Autonomous Republic of Crimea",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:703883",
+          "url": "https://www.geonames.org/703883"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q756294",
+          "url": "https://www.wikidata.org/wiki/Q756294"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/703883/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q164193",
+      "name": "Lviv Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:702549",
+          "url": "https://www.geonames.org/702549"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q164193",
+          "url": "https://www.wikidata.org/wiki/Q164193"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/702549/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181633",
+      "name": "Mykolaiv Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:700567",
+          "url": "https://www.geonames.org/700567"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-48"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181633",
+          "url": "https://www.wikidata.org/wiki/Q181633"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/700567/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171852",
+      "name": "Odesa Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:698738",
+          "url": "https://www.geonames.org/698738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-51"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171852",
+          "url": "https://www.wikidata.org/wiki/Q171852"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/698738/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q169501",
+      "name": "Poltava Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:696634",
+          "url": "https://www.geonames.org/696634"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-53"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q169501",
+          "url": "https://www.wikidata.org/wiki/Q169501"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/696634/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q174187",
+      "name": "Rivne Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:695592",
+          "url": "https://www.geonames.org/695592"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-56"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q174187",
+          "url": "https://www.wikidata.org/wiki/Q174187"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/695592/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170446",
+      "name": "Sumy Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:692196",
+          "url": "https://www.geonames.org/692196"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-59"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170446",
+          "url": "https://www.wikidata.org/wiki/Q170446"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/692196/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q173407",
+      "name": "Ternopil Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:691649",
+          "url": "https://www.geonames.org/691649"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-61"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173407",
+          "url": "https://www.wikidata.org/wiki/Q173407"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/691649/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q170666",
+      "name": "Kharkiv Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:706482",
+          "url": "https://www.geonames.org/706482"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-63"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q170666",
+          "url": "https://www.wikidata.org/wiki/Q170666"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/706482/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q163271",
+      "name": "Kherson Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:706442",
+          "url": "https://www.geonames.org/706442"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-65"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q163271",
+          "url": "https://www.wikidata.org/wiki/Q163271"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/706442/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q171331",
+      "name": "Khmelnytskyi Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:706370",
+          "url": "https://www.geonames.org/706370"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-68"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q171331",
+          "url": "https://www.wikidata.org/wiki/Q171331"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/706370/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q161808",
+      "name": "Cherkasy Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:710802",
+          "url": "https://www.geonames.org/710802"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q161808",
+          "url": "https://www.wikidata.org/wiki/Q161808"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/710802/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167874",
+      "name": "Chernihiv Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:710734",
+          "url": "https://www.geonames.org/710734"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-74"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167874",
+          "url": "https://www.wikidata.org/wiki/Q167874"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/710734/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q168856",
+      "name": "Chernivtsi Oblast",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q212"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:710720",
+          "url": "https://www.geonames.org/710720"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UA-77"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168856",
+          "url": "https://www.wikidata.org/wiki/Q168856"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/710720/"
+      }
+    }
+  ]
+}

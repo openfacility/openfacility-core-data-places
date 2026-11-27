@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q800",
+      "name": "Costa Rica",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3624060",
+          "url": "https://www.geonames.org/3624060"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CRI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "188"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q800",
+          "url": "https://www.wikidata.org/wiki/Q800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3624060/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502188",
+      "name": "Alajuela Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3624953",
+          "url": "https://www.geonames.org/3624953"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502188",
+          "url": "https://www.wikidata.org/wiki/Q502188"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3624953/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502181",
+      "name": "Cartago Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3624368",
+          "url": "https://www.geonames.org/3624368"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502181",
+          "url": "https://www.wikidata.org/wiki/Q502181"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3624368/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q690026",
+      "name": "Guanacaste Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3623582",
+          "url": "https://www.geonames.org/3623582"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q690026",
+          "url": "https://www.wikidata.org/wiki/Q690026"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3623582/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502192",
+      "name": "Heredia Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3623484",
+          "url": "https://www.geonames.org/3623484"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502192",
+          "url": "https://www.wikidata.org/wiki/Q502192"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3623484/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q642644",
+      "name": "Limón Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3623064",
+          "url": "https://www.geonames.org/3623064"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-L"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q642644",
+          "url": "https://www.wikidata.org/wiki/Q642644"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3623064/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502170",
+      "name": "Puntarenas Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3622226",
+          "url": "https://www.geonames.org/3622226"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502170",
+          "url": "https://www.wikidata.org/wiki/Q502170"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3622226/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q647808",
+      "name": "San José Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q800"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3621837",
+          "url": "https://www.geonames.org/3621837"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CR-SJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q647808",
+          "url": "https://www.wikidata.org/wiki/Q647808"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3621837/"
+      }
+    }
+  ]
+}

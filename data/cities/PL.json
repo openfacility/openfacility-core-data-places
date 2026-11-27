@@ -1,0 +1,997 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/776069/",
+      "name": "Białystok",
+      "latitude": 53.13333,
+      "longitude": 23.16433,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54177"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:776069",
+          "url": "https://www.geonames.org/776069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q761",
+          "url": "https://www.wikidata.org/wiki/Q761"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q761"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3103402/",
+      "name": "Bielsko-Biala",
+      "latitude": 49.82245,
+      "longitude": 19.04686,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3103402",
+          "url": "https://www.geonames.org/3103402"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q106583",
+          "url": "https://www.wikidata.org/wiki/Q106583"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q106583"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3102014/",
+      "name": "Bydgoszcz",
+      "latitude": 53.1235,
+      "longitude": 18.00762,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54153"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3102014",
+          "url": "https://www.geonames.org/3102014"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41252",
+          "url": "https://www.wikidata.org/wiki/Q41252"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q41252"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3101619/",
+      "name": "Chorzów",
+      "latitude": 50.30582,
+      "longitude": 18.9742,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3101619",
+          "url": "https://www.geonames.org/3101619"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104302",
+          "url": "https://www.wikidata.org/wiki/Q104302"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q104302"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3101220/",
+      "name": "Czaniec",
+      "latitude": 49.85071,
+      "longitude": 19.25354,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3101220",
+          "url": "https://www.geonames.org/3101220"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q664930",
+          "url": "https://www.wikidata.org/wiki/Q664930"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q664930"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3101145/",
+      "name": "Czarnków",
+      "latitude": 52.90214,
+      "longitude": 16.56413,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54187"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3101145",
+          "url": "https://www.geonames.org/3101145"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q51438",
+          "url": "https://www.wikidata.org/wiki/Q51438"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q51438"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3100946/",
+      "name": "Częstochowa",
+      "latitude": 50.79646,
+      "longitude": 19.12409,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3100946",
+          "url": "https://www.geonames.org/3100946"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103217",
+          "url": "https://www.wikidata.org/wiki/Q103217"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q103217"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3099434/",
+      "name": "Gdańsk",
+      "latitude": 54.35227,
+      "longitude": 18.64912,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54180"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3099434",
+          "url": "https://www.geonames.org/3099434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1792",
+          "url": "https://www.wikidata.org/wiki/Q1792"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1792"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3099230/",
+      "name": "Gliwice",
+      "latitude": 50.29761,
+      "longitude": 18.67658,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3099230",
+          "url": "https://www.geonames.org/3099230"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q105084",
+          "url": "https://www.wikidata.org/wiki/Q105084"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q105084"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3096472/",
+      "name": "Katowice",
+      "latitude": 50.2597,
+      "longitude": 19.02173,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3096472",
+          "url": "https://www.geonames.org/3096472"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q588",
+          "url": "https://www.wikidata.org/wiki/Q588"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q588"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/769250/",
+      "name": "Kielce",
+      "latitude": 50.87033,
+      "longitude": 20.62752,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54183"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:769250",
+          "url": "https://www.geonames.org/769250"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q102317",
+          "url": "https://www.wikidata.org/wiki/Q102317"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q102317"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3095049/",
+      "name": "Koszalin",
+      "latitude": 54.19438,
+      "longitude": 16.17222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54188"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3095049",
+          "url": "https://www.geonames.org/3095049"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q62868",
+          "url": "https://www.wikidata.org/wiki/Q62868"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q62868"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3094802/",
+      "name": "Kraków",
+      "latitude": 50.06143,
+      "longitude": 19.93658,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3094802",
+          "url": "https://www.geonames.org/3094802"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31487",
+          "url": "https://www.wikidata.org/wiki/Q31487"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31487"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3096372/",
+      "name": "Kędzierzyn-Koźle",
+      "latitude": 50.34984,
+      "longitude": 18.22606,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54171"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3096372",
+          "url": "https://www.geonames.org/3096372"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q605483",
+          "url": "https://www.wikidata.org/wiki/Q605483"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q605483"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3093263/",
+      "name": "Lipowa",
+      "latitude": 49.67574,
+      "longitude": 19.09398,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3093263",
+          "url": "https://www.geonames.org/3093263"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q927225",
+          "url": "https://www.wikidata.org/wiki/Q927225"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q927225"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/765876/",
+      "name": "Lublin",
+      "latitude": 51.25058,
+      "longitude": 22.57009,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54155"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:765876",
+          "url": "https://www.geonames.org/765876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q37333",
+          "url": "https://www.wikidata.org/wiki/Q37333"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q37333"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/763166/",
+      "name": "Olsztyn",
+      "latitude": 53.78376,
+      "longitude": 20.49272,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54184"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:763166",
+          "url": "https://www.geonames.org/763166"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q82765",
+          "url": "https://www.wikidata.org/wiki/Q82765"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q82765"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3090048/",
+      "name": "Opole",
+      "latitude": 50.67119,
+      "longitude": 17.92604,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54171"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3090048",
+          "url": "https://www.geonames.org/3090048"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q92212",
+          "url": "https://www.wikidata.org/wiki/Q92212"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q92212"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/762788/",
+      "name": "Otwock",
+      "latitude": 52.10577,
+      "longitude": 21.26129,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54169"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:762788",
+          "url": "https://www.geonames.org/762788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q745059",
+          "url": "https://www.wikidata.org/wiki/Q745059"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q745059"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3088171/",
+      "name": "Poznań",
+      "latitude": 52.40692,
+      "longitude": 16.92993,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54187"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3088171",
+          "url": "https://www.geonames.org/3088171"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q268",
+          "url": "https://www.wikidata.org/wiki/Q268"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q268"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/760778/",
+      "name": "Radom",
+      "latitude": 51.40253,
+      "longitude": 21.14714,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54169"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:760778",
+          "url": "https://www.geonames.org/760778"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104740",
+          "url": "https://www.wikidata.org/wiki/Q104740"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q104740"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/759734/",
+      "name": "Rzeszów",
+      "latitude": 50.04132,
+      "longitude": 21.99901,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54175"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:759734",
+          "url": "https://www.geonames.org/759734"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q598",
+          "url": "https://www.wikidata.org/wiki/Q598"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q598"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3085128/",
+      "name": "Sosnowiec",
+      "latitude": 50.28682,
+      "longitude": 19.10385,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3085128",
+          "url": "https://www.geonames.org/3085128"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q105060",
+          "url": "https://www.wikidata.org/wiki/Q105060"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q105060"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3083829/",
+      "name": "Szczecin",
+      "latitude": 53.42894,
+      "longitude": 14.55302,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54188"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3083829",
+          "url": "https://www.geonames.org/3083829"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q393",
+          "url": "https://www.wikidata.org/wiki/Q393"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q393"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/758905/",
+      "name": "Słomniki",
+      "latitude": 50.24012,
+      "longitude": 20.08224,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:758905",
+          "url": "https://www.geonames.org/758905"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1281172",
+          "url": "https://www.wikidata.org/wiki/Q1281172"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1281172"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/757026/",
+      "name": "Tarnów",
+      "latitude": 50.01381,
+      "longitude": 20.98698,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54159"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:757026",
+          "url": "https://www.geonames.org/757026"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q106281",
+          "url": "https://www.wikidata.org/wiki/Q106281"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q106281"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3083271/",
+      "name": "Toruń",
+      "latitude": 53.01375,
+      "longitude": 18.59814,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54153"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3083271",
+          "url": "https://www.geonames.org/3083271"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47554",
+          "url": "https://www.wikidata.org/wiki/Q47554"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q47554"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/",
+      "name": "Warsaw",
+      "latitude": 52.22977,
+      "longitude": 21.01178,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54169"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:756135",
+          "url": "https://www.geonames.org/756135"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q270",
+          "url": "https://www.wikidata.org/wiki/Q270"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q270"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3081368/",
+      "name": "Wrocław",
+      "latitude": 51.10286,
+      "longitude": 17.03006,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54150"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3081368",
+          "url": "https://www.geonames.org/3081368"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1799",
+          "url": "https://www.wikidata.org/wiki/Q1799"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1799"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3080985/",
+      "name": "Zabrze",
+      "latitude": 50.32492,
+      "longitude": 18.78576,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54181"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3080985",
+          "url": "https://www.geonames.org/3080985"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103892",
+          "url": "https://www.wikidata.org/wiki/Q103892"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q103892"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3093133/",
+      "name": "Łódź",
+      "latitude": 51.77058,
+      "longitude": 19.47395,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q54158"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q36"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3093133",
+          "url": "https://www.geonames.org/3093133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q580",
+          "url": "https://www.wikidata.org/wiki/Q580"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q580"
+      }
+    }
+  ]
+}

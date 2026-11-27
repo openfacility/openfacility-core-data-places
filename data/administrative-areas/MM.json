@@ -1,0 +1,492 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q836",
+      "name": "Myanmar",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1327865",
+          "url": "https://www.geonames.org/1327865"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MMR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "104"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q836",
+          "url": "https://www.wikidata.org/wiki/Q836"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1327865/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q847289",
+      "name": "Sagaing Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1298480",
+          "url": "https://www.geonames.org/1298480"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q847289",
+          "url": "https://www.wikidata.org/wiki/Q847289"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1298480/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q800124",
+      "name": "Bago Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1300463",
+          "url": "https://www.geonames.org/1300463"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q800124",
+          "url": "https://www.wikidata.org/wiki/Q800124"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1300463/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q833013",
+      "name": "Magway Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1312604",
+          "url": "https://www.geonames.org/1312604"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q833013",
+          "url": "https://www.wikidata.org/wiki/Q833013"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1312604/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q119494",
+      "name": "Mandalay Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1311871",
+          "url": "https://www.geonames.org/1311871"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q119494",
+          "url": "https://www.wikidata.org/wiki/Q119494"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1311871/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q843954",
+      "name": "Tanintharyi Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1293118",
+          "url": "https://www.geonames.org/1293118"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q843954",
+          "url": "https://www.wikidata.org/wiki/Q843954"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1293118/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856781",
+      "name": "Yangon Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1298822",
+          "url": "https://www.geonames.org/1298822"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856781",
+          "url": "https://www.wikidata.org/wiki/Q856781"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1298822/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q47047",
+      "name": "Ayeyarwady Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1321850",
+          "url": "https://www.geonames.org/1321850"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47047",
+          "url": "https://www.wikidata.org/wiki/Q47047"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1321850/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q140646",
+      "name": "Kachin State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1321702",
+          "url": "https://www.geonames.org/1321702"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q140646",
+          "url": "https://www.wikidata.org/wiki/Q140646"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1321702/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q652845",
+      "name": "Kayah State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1319539",
+          "url": "https://www.geonames.org/1319539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q652845",
+          "url": "https://www.wikidata.org/wiki/Q652845"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1319539/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q495342",
+      "name": "Kayin State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1320233",
+          "url": "https://www.geonames.org/1320233"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q495342",
+          "url": "https://www.wikidata.org/wiki/Q495342"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1320233/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46910",
+      "name": "Chin State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1327132",
+          "url": "https://www.geonames.org/1327132"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46910",
+          "url": "https://www.wikidata.org/wiki/Q46910"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1327132/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q818742",
+      "name": "Mon State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1308528",
+          "url": "https://www.geonames.org/1308528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q818742",
+          "url": "https://www.wikidata.org/wiki/Q818742"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1308528/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233838",
+      "name": "Rakhine State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1298852",
+          "url": "https://www.geonames.org/1298852"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233838",
+          "url": "https://www.wikidata.org/wiki/Q233838"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1298852/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q456847",
+      "name": "Shan State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1297099",
+          "url": "https://www.geonames.org/1297099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q456847",
+          "url": "https://www.wikidata.org/wiki/Q456847"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1297099/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4796",
+      "name": "Naypyidaw Union Territory",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q836"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8239588",
+          "url": "https://www.geonames.org/8239588"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MM-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4796",
+          "url": "https://www.wikidata.org/wiki/Q4796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8239588/"
+      }
+    }
+  ]
+}

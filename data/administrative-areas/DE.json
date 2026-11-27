@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q183",
+      "name": "Germany",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2921044",
+          "url": "https://www.geonames.org/2921044"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "DE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "DEU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "276"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183",
+          "url": "https://www.wikidata.org/wiki/Q183"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2921044/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1208",
+      "name": "Brandenburg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2945356",
+          "url": "https://www.geonames.org/2945356"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-BB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1208",
+          "url": "https://www.wikidata.org/wiki/Q1208"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2945356/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q64",
+      "name": "Berlin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2950157",
+          "url": "https://www.geonames.org/2950157"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q64",
+          "url": "https://www.wikidata.org/wiki/Q64"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2950157/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q985",
+      "name": "Baden-Württemberg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2953481",
+          "url": "https://www.geonames.org/2953481"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-BW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q985",
+          "url": "https://www.wikidata.org/wiki/Q985"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2953481/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q980",
+      "name": "Bavaria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2951839",
+          "url": "https://www.geonames.org/2951839"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-BY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q980",
+          "url": "https://www.wikidata.org/wiki/Q980"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2951839/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1209",
+      "name": "Bremen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2944387",
+          "url": "https://www.geonames.org/2944387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-HB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1209",
+          "url": "https://www.wikidata.org/wiki/Q1209"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2944387/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1199",
+      "name": "Hesse",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2905330",
+          "url": "https://www.geonames.org/2905330"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-HE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1199",
+          "url": "https://www.wikidata.org/wiki/Q1199"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2905330/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1055",
+      "name": "Hamburg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2911297",
+          "url": "https://www.geonames.org/2911297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-HH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1055",
+          "url": "https://www.wikidata.org/wiki/Q1055"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2911297/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1196",
+      "name": "Mecklenburg-Vorpommern",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2872567",
+          "url": "https://www.geonames.org/2872567"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-MV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1196",
+          "url": "https://www.wikidata.org/wiki/Q1196"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2872567/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1197",
+      "name": "Lower Saxony",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2862926",
+          "url": "https://www.geonames.org/2862926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-NI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1197",
+          "url": "https://www.wikidata.org/wiki/Q1197"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2862926/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1198",
+      "name": "North Rhine-Westphalia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2861876",
+          "url": "https://www.geonames.org/2861876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-NW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1198",
+          "url": "https://www.wikidata.org/wiki/Q1198"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2861876/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1200",
+      "name": "Rhineland-Palatinate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2847618",
+          "url": "https://www.geonames.org/2847618"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-RP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1200",
+          "url": "https://www.wikidata.org/wiki/Q1200"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2847618/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1194",
+      "name": "Schleswig-Holstein",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2838632",
+          "url": "https://www.geonames.org/2838632"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1194",
+          "url": "https://www.wikidata.org/wiki/Q1194"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2838632/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1201",
+      "name": "Saarland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2842635",
+          "url": "https://www.geonames.org/2842635"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-SL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1201",
+          "url": "https://www.wikidata.org/wiki/Q1201"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2842635/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1202",
+      "name": "Saxony",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2842566",
+          "url": "https://www.geonames.org/2842566"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1202",
+          "url": "https://www.wikidata.org/wiki/Q1202"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2842566/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1206",
+      "name": "Saxony-Anhalt",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2842565",
+          "url": "https://www.geonames.org/2842565"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-ST"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1206",
+          "url": "https://www.wikidata.org/wiki/Q1206"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2842565/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1205",
+      "name": "Thuringia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q183"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2822542",
+          "url": "https://www.geonames.org/2822542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DE-TH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1205",
+          "url": "https://www.wikidata.org/wiki/Q1205"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2822542/"
+      }
+    }
+  ]
+}

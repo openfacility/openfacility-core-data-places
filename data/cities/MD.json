@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/618426/",
+      "name": "Chisinau",
+      "latitude": 47.00902,
+      "longitude": 28.85938,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17176229"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q217"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:618426",
+          "url": "https://www.geonames.org/618426"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21197",
+          "url": "https://www.wikidata.org/wiki/Q21197"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q21197"
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q817",
+      "name": "Kuwait",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285570",
+          "url": "https://www.geonames.org/285570"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "KW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "KWT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "414"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q817",
+          "url": "https://www.wikidata.org/wiki/Q817"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/285570/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q552354",
+      "name": "Al Ahmadi Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q817"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285841",
+          "url": "https://www.geonames.org/285841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KW-AH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q552354",
+          "url": "https://www.wikidata.org/wiki/Q552354"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/285841/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1072757",
+      "name": "Farwaniya Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q817"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285816",
+          "url": "https://www.geonames.org/285816"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KW-FA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1072757",
+          "url": "https://www.wikidata.org/wiki/Q1072757"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/285816/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q747432",
+      "name": "Hawalli",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q817"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285628",
+          "url": "https://www.geonames.org/285628"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KW-HA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q747432",
+          "url": "https://www.wikidata.org/wiki/Q747432"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/285628/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q405701",
+      "name": "Al Jahra Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q817"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285798",
+          "url": "https://www.geonames.org/285798"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KW-JA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q405701",
+          "url": "https://www.wikidata.org/wiki/Q405701"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/285798/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1046645",
+      "name": "Capital Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q817"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:285788",
+          "url": "https://www.geonames.org/285788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KW-KU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1046645",
+          "url": "https://www.wikidata.org/wiki/Q1046645"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/285788/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q913370",
+      "name": "Mubarak Al-Kabeer Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q817"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7733358",
+          "url": "https://www.geonames.org/7733358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KW-MU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q913370",
+          "url": "https://www.wikidata.org/wiki/Q913370"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7733358/"
+      }
+    }
+  ]
+}

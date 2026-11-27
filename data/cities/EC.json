@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3660689/",
+      "name": "Ambato",
+      "latitude": -1.24908,
+      "longitude": -78.61675,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q504252"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3660689",
+          "url": "https://www.geonames.org/3660689"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210161",
+          "url": "https://www.wikidata.org/wiki/Q210161"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210161"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3657509/",
+      "name": "Guayaquil",
+      "latitude": -2.19616,
+      "longitude": -79.88621,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q335464"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3657509",
+          "url": "https://www.geonames.org/3657509"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43509",
+          "url": "https://www.wikidata.org/wiki/Q43509"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q43509"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3655673/",
+      "name": "Ibarra",
+      "latitude": 0.34881,
+      "longitude": -78.12462,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q321863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3655673",
+          "url": "https://www.geonames.org/3655673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3656069",
+          "url": "https://www.wikidata.org/wiki/Q3656069"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3656069"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3654667/",
+      "name": "Loja",
+      "latitude": -3.99313,
+      "longitude": -79.20422,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q504238"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3654667",
+          "url": "https://www.geonames.org/3654667"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q944697",
+          "url": "https://www.wikidata.org/wiki/Q944697"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q944697"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652462/",
+      "name": "Quito",
+      "latitude": -0.22985,
+      "longitude": -78.52495,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q272586"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3652462",
+          "url": "https://www.geonames.org/3652462"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2900",
+          "url": "https://www.wikidata.org/wiki/Q2900"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2900"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652350/",
+      "name": "Riobamba",
+      "latitude": -1.66506,
+      "longitude": -78.65887,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q238492"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3652350",
+          "url": "https://www.geonames.org/3652350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q478675",
+          "url": "https://www.wikidata.org/wiki/Q478675"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q478675"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652065/",
+      "name": "Samborondón",
+      "latitude": -1.96071,
+      "longitude": -79.72566,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q335464"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3652065",
+          "url": "https://www.geonames.org/3652065"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q368320",
+          "url": "https://www.wikidata.org/wiki/Q368320"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q368320"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3650344/",
+      "name": "Urcuquí",
+      "latitude": 0.41845,
+      "longitude": -78.19477,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q321863"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q736"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3650344",
+          "url": "https://www.geonames.org/3650344"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q225",
+      "name": "Bosnia and Herzegovina",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3277605",
+          "url": "https://www.geonames.org/3277605"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BIH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "070"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q225",
+          "url": "https://www.wikidata.org/wiki/Q225"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3277605/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11198",
+      "name": "Federation of Bosnia and Herzegovina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q225"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3229999",
+          "url": "https://www.geonames.org/3229999"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BA-BIH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11198",
+          "url": "https://www.wikidata.org/wiki/Q11198"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3229999/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q194483",
+      "name": "Brčko District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q225"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3294903",
+          "url": "https://www.geonames.org/3294903"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BA-BRC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194483",
+          "url": "https://www.wikidata.org/wiki/Q194483"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3294903/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11196",
+      "name": "Republika Srpska",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q225"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3230000",
+          "url": "https://www.geonames.org/3230000"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BA-SRP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11196",
+          "url": "https://www.wikidata.org/wiki/Q11196"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3230000/"
+      }
+    }
+  ]
+}

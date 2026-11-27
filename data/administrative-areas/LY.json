@@ -1,0 +1,702 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1016",
+      "name": "Libya",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2215636",
+          "url": "https://www.geonames.org/2215636"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LBY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1016",
+          "url": "https://www.wikidata.org/wiki/Q1016"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2215636/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40816",
+      "name": "Benghazi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:88318",
+          "url": "https://www.geonames.org/88318"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40816",
+          "url": "https://www.wikidata.org/wiki/Q40816"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/88318/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25931",
+      "name": "Butnan District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602688",
+          "url": "https://www.geonames.org/7602688"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-BU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25931",
+          "url": "https://www.wikidata.org/wiki/Q25931"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602688/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26124",
+      "name": "Derna District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:87204",
+          "url": "https://www.geonames.org/87204"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-DR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26124",
+          "url": "https://www.wikidata.org/wiki/Q26124"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/87204/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48236",
+      "name": "Ghat District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2217350",
+          "url": "https://www.geonames.org/2217350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-GT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48236",
+          "url": "https://www.wikidata.org/wiki/Q48236"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2217350/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q32841",
+      "name": "Jabal al Akhdar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:443289",
+          "url": "https://www.geonames.org/443289"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-JA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q32841",
+          "url": "https://www.wikidata.org/wiki/Q32841"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/443289/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25632",
+      "name": "Jabal al Gharbi District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602689",
+          "url": "https://www.geonames.org/7602689"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-JG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25632",
+          "url": "https://www.wikidata.org/wiki/Q25632"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602689/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q329060",
+      "name": "Jafara",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602690",
+          "url": "https://www.geonames.org/7602690"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-JI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q329060",
+          "url": "https://www.wikidata.org/wiki/Q329060"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602690/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48247",
+      "name": "Jufra",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2219944",
+          "url": "https://www.geonames.org/2219944"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-JU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48247",
+          "url": "https://www.wikidata.org/wiki/Q48247"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2219944/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48200",
+      "name": "Kufra District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:88932",
+          "url": "https://www.geonames.org/88932"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-KF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48200",
+          "url": "https://www.wikidata.org/wiki/Q48200"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/88932/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q209778",
+      "name": "Murqub",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602691",
+          "url": "https://www.geonames.org/7602691"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209778",
+          "url": "https://www.wikidata.org/wiki/Q209778"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602691/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q32845",
+      "name": "Misurata Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2214845",
+          "url": "https://www.geonames.org/2214845"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-MI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q32845",
+          "url": "https://www.wikidata.org/wiki/Q32845"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2214845/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26023",
+      "name": "Marj District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:88904",
+          "url": "https://www.geonames.org/88904"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-MJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26023",
+          "url": "https://www.wikidata.org/wiki/Q26023"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/88904/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48239",
+      "name": "Murzuq District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2214602",
+          "url": "https://www.geonames.org/2214602"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-MQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48239",
+          "url": "https://www.wikidata.org/wiki/Q48239"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2214602/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q27659",
+      "name": "Nalut District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2214432",
+          "url": "https://www.geonames.org/2214432"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-NL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27659",
+          "url": "https://www.wikidata.org/wiki/Q27659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2214432/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26161",
+      "name": "Nuqat al Khams District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593778",
+          "url": "https://www.geonames.org/2593778"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-NQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26161",
+          "url": "https://www.wikidata.org/wiki/Q26161"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593778/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26132",
+      "name": "Sabha District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2212774",
+          "url": "https://www.geonames.org/2212774"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-SB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26132",
+          "url": "https://www.wikidata.org/wiki/Q26132"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2212774/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26417",
+      "name": "Sirte District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2210553",
+          "url": "https://www.geonames.org/2210553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-SR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26417",
+          "url": "https://www.wikidata.org/wiki/Q26417"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2210553/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q32837",
+      "name": "Tripoli District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2210245",
+          "url": "https://www.geonames.org/2210245"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-TB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q32837",
+          "url": "https://www.wikidata.org/wiki/Q32837"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2210245/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26000",
+      "name": "Al Wahat District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602692",
+          "url": "https://www.geonames.org/7602692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-WA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26000",
+          "url": "https://www.wikidata.org/wiki/Q26000"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602692/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48233",
+      "name": "Wadi al Hayaa District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7602693",
+          "url": "https://www.geonames.org/7602693"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-WD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48233",
+          "url": "https://www.wikidata.org/wiki/Q48233"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7602693/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48232",
+      "name": "Wadi al Shatii District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2219413",
+          "url": "https://www.geonames.org/2219413"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-WS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48232",
+          "url": "https://www.wikidata.org/wiki/Q48232"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2219413/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26153",
+      "name": "Zawiya District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1016"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2218972",
+          "url": "https://www.geonames.org/2218972"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LY-ZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26153",
+          "url": "https://www.wikidata.org/wiki/Q26153"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2218972/"
+      }
+    }
+  ]
+}

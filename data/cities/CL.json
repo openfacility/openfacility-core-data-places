@@ -1,0 +1,284 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3899539/",
+      "name": "Antofagasta",
+      "latitude": -23.65094,
+      "longitude": -70.39752,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2118"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3899539",
+          "url": "https://www.geonames.org/3899539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3612",
+          "url": "https://www.wikidata.org/wiki/Q3612"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3612"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3893894/",
+      "name": "Concepción",
+      "latitude": -36.82699,
+      "longitude": -73.04977,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2170"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3893894",
+          "url": "https://www.geonames.org/3893894"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1880",
+          "url": "https://www.wikidata.org/wiki/Q1880"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1880"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3875139/",
+      "name": "Providencia",
+      "latitude": -33.43107,
+      "longitude": -70.60454,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2131"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3875139",
+          "url": "https://www.geonames.org/3875139"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3874787/",
+      "name": "Punta Arenas",
+      "latitude": -53.16282,
+      "longitude": -70.90922,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2189"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3874787",
+          "url": "https://www.geonames.org/3874787"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q51599",
+          "url": "https://www.wikidata.org/wiki/Q51599"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q51599"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3871336/",
+      "name": "Santiago",
+      "latitude": -33.45694,
+      "longitude": -70.64827,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2131"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3871336",
+          "url": "https://www.geonames.org/3871336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2887",
+          "url": "https://www.wikidata.org/wiki/Q2887"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2887"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3870294/",
+      "name": "Talca",
+      "latitude": -35.4232,
+      "longitude": -71.64974,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2166"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3870294",
+          "url": "https://www.geonames.org/3870294"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4469",
+          "url": "https://www.wikidata.org/wiki/Q4469"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4469"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3870011/",
+      "name": "Temuco",
+      "latitude": -38.73628,
+      "longitude": -72.59738,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2176"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3870011",
+          "url": "https://www.geonames.org/3870011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q82128",
+          "url": "https://www.wikidata.org/wiki/Q82128"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q82128"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3868707/",
+      "name": "Valdivia",
+      "latitude": -39.81422,
+      "longitude": -73.24589,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2177"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3868707",
+          "url": "https://www.geonames.org/3868707"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q160687",
+          "url": "https://www.wikidata.org/wiki/Q160687"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q160687"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3868626/",
+      "name": "Valparaíso",
+      "latitude": -33.036,
+      "longitude": -71.62963,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q219458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q298"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3868626",
+          "url": "https://www.geonames.org/3868626"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33986",
+          "url": "https://www.wikidata.org/wiki/Q33986"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33986"
+      }
+    }
+  ]
+}

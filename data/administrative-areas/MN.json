@@ -1,0 +1,702 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q711",
+      "name": "Mongolia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2029969",
+          "url": "https://www.geonames.org/2029969"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MNG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "496"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q711",
+          "url": "https://www.wikidata.org/wiki/Q711"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2029969/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234710",
+      "name": "Orkhon Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2055113",
+          "url": "https://www.geonames.org/2055113"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-035"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234710",
+          "url": "https://www.wikidata.org/wiki/Q234710"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2055113/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18827",
+      "name": "Darkhan-Uul Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2055111",
+          "url": "https://www.geonames.org/2055111"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-037"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18827",
+          "url": "https://www.wikidata.org/wiki/Q18827"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2055111/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q239040",
+      "name": "Khentii Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2030783",
+          "url": "https://www.geonames.org/2030783"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-039"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q239040",
+          "url": "https://www.wikidata.org/wiki/Q239040"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2030783/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244788",
+      "name": "Khövsgöl Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2030469",
+          "url": "https://www.geonames.org/2030469"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-041"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244788",
+          "url": "https://www.wikidata.org/wiki/Q244788"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2030469/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q194098",
+      "name": "Khovd Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1515696",
+          "url": "https://www.geonames.org/1515696"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-043"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q194098",
+          "url": "https://www.wikidata.org/wiki/Q194098"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1515696/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192942",
+      "name": "Uvs Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1514967",
+          "url": "https://www.geonames.org/1514967"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-046"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192942",
+          "url": "https://www.wikidata.org/wiki/Q192942"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1514967/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q276195",
+      "name": "Töv Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2028849",
+          "url": "https://www.geonames.org/2028849"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q276195",
+          "url": "https://www.wikidata.org/wiki/Q276195"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2028849/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234680",
+      "name": "Selenge Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2029432",
+          "url": "https://www.geonames.org/2029432"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-049"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234680",
+          "url": "https://www.wikidata.org/wiki/Q234680"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2029432/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q244804",
+      "name": "Sükhbaatar Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2029155",
+          "url": "https://www.geonames.org/2029155"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-051"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244804",
+          "url": "https://www.wikidata.org/wiki/Q244804"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2029155/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235579",
+      "name": "Province of Umnugobi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2029669",
+          "url": "https://www.geonames.org/2029669"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-053"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235579",
+          "url": "https://www.wikidata.org/wiki/Q235579"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2029669/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234713",
+      "name": "Övörkhangai Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2029546",
+          "url": "https://www.geonames.org/2029546"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-055"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234713",
+          "url": "https://www.wikidata.org/wiki/Q234713"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2029546/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167764",
+      "name": "Zavkhan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1516012",
+          "url": "https://www.geonames.org/1516012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-057"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167764",
+          "url": "https://www.wikidata.org/wiki/Q167764"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1516012/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q211835",
+      "name": "Dundgovi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2031740",
+          "url": "https://www.geonames.org/2031740"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-059"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q211835",
+          "url": "https://www.wikidata.org/wiki/Q211835"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2031740/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207795",
+      "name": "Dornod Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2031799",
+          "url": "https://www.geonames.org/2031799"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-061"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207795",
+          "url": "https://www.wikidata.org/wiki/Q207795"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2031799/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213272",
+      "name": "Dornogovi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2031798",
+          "url": "https://www.geonames.org/2031798"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-063"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213272",
+          "url": "https://www.wikidata.org/wiki/Q213272"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2031798/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236333",
+      "name": "Govisümber Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2055112",
+          "url": "https://www.geonames.org/2055112"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-064"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236333",
+          "url": "https://www.wikidata.org/wiki/Q236333"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2055112/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192945",
+      "name": "Govi-Altai Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1515917",
+          "url": "https://www.geonames.org/1515917"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-065"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192945",
+          "url": "https://www.wikidata.org/wiki/Q192945"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1515917/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q209774",
+      "name": "Bulgan Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2032199",
+          "url": "https://www.geonames.org/2032199"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-067"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q209774",
+          "url": "https://www.wikidata.org/wiki/Q209774"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2032199/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q276200",
+      "name": "Bayankhongor Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1516290",
+          "url": "https://www.geonames.org/1516290"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-069"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q276200",
+          "url": "https://www.wikidata.org/wiki/Q276200"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1516290/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191792",
+      "name": "Bayan-Ölgii Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1516278",
+          "url": "https://www.geonames.org/1516278"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-071"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191792",
+          "url": "https://www.wikidata.org/wiki/Q191792"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1516278/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207809",
+      "name": "Arkhangai Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2032855",
+          "url": "https://www.geonames.org/2032855"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207809",
+          "url": "https://www.wikidata.org/wiki/Q207809"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2032855/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q23430",
+      "name": "Ulaanbaatar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q711"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2028461",
+          "url": "https://www.geonames.org/2028461"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MN-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23430",
+          "url": "https://www.wikidata.org/wiki/Q23430"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2028461/"
+      }
+    }
+  ]
+}

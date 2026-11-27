@@ -1,0 +1,572 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2507480/",
+      "name": "Algiers",
+      "latitude": 36.73225,
+      "longitude": 3.08746,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q141026"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2507480",
+          "url": "https://www.geonames.org/2507480"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3561",
+          "url": "https://www.wikidata.org/wiki/Q3561"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3561"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2506999/",
+      "name": "Annaba",
+      "latitude": 36.9,
+      "longitude": 7.76667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q213944"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2506999",
+          "url": "https://www.geonames.org/2506999"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45942",
+          "url": "https://www.wikidata.org/wiki/Q45942"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q45942"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2505854/",
+      "name": "Bab Ezzouar",
+      "latitude": 36.72615,
+      "longitude": 3.18291,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q141026"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2505854",
+          "url": "https://www.geonames.org/2505854"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59579",
+          "url": "https://www.wikidata.org/wiki/Q59579"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q59579"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2505572/",
+      "name": "Batna",
+      "latitude": 35.55597,
+      "longitude": 6.17414,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q215452"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2505572",
+          "url": "https://www.geonames.org/2505572"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q338844",
+          "url": "https://www.wikidata.org/wiki/Q338844"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q338844"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2503826/",
+      "name": "Biskra",
+      "latitude": 34.85038,
+      "longitude": 5.72805,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q458402"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2503826",
+          "url": "https://www.geonames.org/2503826"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q312759",
+          "url": "https://www.wikidata.org/wiki/Q312759"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q312759"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2503769/",
+      "name": "Blida",
+      "latitude": 36.47004,
+      "longitude": 2.8277,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q233637"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2503769",
+          "url": "https://www.geonames.org/2503769"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q216990",
+          "url": "https://www.wikidata.org/wiki/Q216990"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q216990"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12952509/",
+      "name": "Bou Ismail",
+      "latitude": 36.6128,
+      "longitude": 2.64483,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235814"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12952509",
+          "url": "https://www.geonames.org/12952509"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2474141/",
+      "name": "Boumerdas",
+      "latitude": 36.76639,
+      "longitude": 3.47717,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q236752"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2474141",
+          "url": "https://www.geonames.org/2474141"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q770518",
+          "url": "https://www.wikidata.org/wiki/Q770518"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q770518"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2501152/",
+      "name": "Constantine",
+      "latitude": 36.365,
+      "longitude": 6.61472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q232043"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2501152",
+          "url": "https://www.geonames.org/2501152"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187346",
+          "url": "https://www.wikidata.org/wiki/Q187346"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q187346"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2497411/",
+      "name": "El Oued",
+      "latitude": 33.35608,
+      "longitude": 6.86319,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q233651"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2497411",
+          "url": "https://www.geonames.org/2497411"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1642636",
+          "url": "https://www.wikidata.org/wiki/Q1642636"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1642636"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2492913/",
+      "name": "Jijel",
+      "latitude": 36.821,
+      "longitude": 5.76352,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235718"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2492913",
+          "url": "https://www.geonames.org/2492913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q402726",
+          "url": "https://www.wikidata.org/wiki/Q402726"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q402726"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2485926/",
+      "name": "Oran",
+      "latitude": 35.69906,
+      "longitude": -0.63588,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q231331"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2485926",
+          "url": "https://www.geonames.org/2485926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131818",
+          "url": "https://www.wikidata.org/wiki/Q131818"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q131818"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2485801/",
+      "name": "Ouargla",
+      "latitude": 31.94932,
+      "longitude": 5.32502,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235709"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2485801",
+          "url": "https://www.geonames.org/2485801"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q852469",
+          "url": "https://www.wikidata.org/wiki/Q852469"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q852469"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2481700/",
+      "name": "Sétif",
+      "latitude": 36.19112,
+      "longitude": 5.41373,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q237164"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2481700",
+          "url": "https://www.geonames.org/2481700"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244004",
+          "url": "https://www.wikidata.org/wiki/Q244004"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q244004"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2476028/",
+      "name": "Tipasa",
+      "latitude": 36.58972,
+      "longitude": 2.44889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q235814"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2476028",
+          "url": "https://www.geonames.org/2476028"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1328271",
+          "url": "https://www.wikidata.org/wiki/Q1328271"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1328271"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2475744/",
+      "name": "Tizi Ouzou",
+      "latitude": 36.71182,
+      "longitude": 4.04591,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q233645"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2475744",
+          "url": "https://www.geonames.org/2475744"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q277201",
+          "url": "https://www.wikidata.org/wiki/Q277201"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q277201"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2475687/",
+      "name": "Tlemcen",
+      "latitude": 34.87833,
+      "longitude": -1.315,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q233632"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2475687",
+          "url": "https://www.geonames.org/2475687"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185134",
+          "url": "https://www.wikidata.org/wiki/Q185134"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q185134"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2477461/",
+      "name": "Tébessa",
+      "latitude": 35.40417,
+      "longitude": 8.12417,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q267224"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q262"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2477461",
+          "url": "https://www.geonames.org/2477461"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q984575",
+          "url": "https://www.wikidata.org/wiki/Q984575"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q984575"
+      }
+    }
+  ]
+}

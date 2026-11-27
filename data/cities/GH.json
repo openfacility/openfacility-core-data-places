@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2306104/",
+      "name": "Accra",
+      "latitude": 5.55602,
+      "longitude": -0.1969,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q431729"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q117"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2306104",
+          "url": "https://www.geonames.org/2306104"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3761",
+          "url": "https://www.wikidata.org/wiki/Q3761"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3761"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2298890/",
+      "name": "Kumasi",
+      "latitude": 6.68848,
+      "longitude": -1.62443,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q398417"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q117"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2298890",
+          "url": "https://www.geonames.org/2298890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182059",
+          "url": "https://www.wikidata.org/wiki/Q182059"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q182059"
+      }
+    }
+  ]
+}

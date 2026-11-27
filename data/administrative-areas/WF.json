@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q35555",
+      "name": "Wallis and Futuna",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4034749",
+          "url": "https://www.geonames.org/4034749"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "WF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "WLF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-WF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35555",
+          "url": "https://www.wikidata.org/wiki/Q35555"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4034749/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2734700",
+      "name": "Alo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35555"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4034884",
+          "url": "https://www.geonames.org/4034884"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "WF-AL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2734700",
+          "url": "https://www.wikidata.org/wiki/Q2734700"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4034884/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2554877",
+      "name": "Sigave",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35555"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4034776",
+          "url": "https://www.geonames.org/4034776"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "WF-SG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2554877",
+          "url": "https://www.wikidata.org/wiki/Q2554877"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4034776/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q7903676",
+      "name": "Uvea",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q35555"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4034759",
+          "url": "https://www.geonames.org/4034759"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "WF-UV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7903676",
+          "url": "https://www.wikidata.org/wiki/Q7903676"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4034759/"
+      }
+    }
+  ]
+}

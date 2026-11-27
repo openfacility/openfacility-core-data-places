@@ -1,0 +1,471 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q403",
+      "name": "Serbia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6290252",
+          "url": "https://www.geonames.org/6290252"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "RS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SRB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "688"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q403",
+          "url": "https://www.wikidata.org/wiki/Q403"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6290252/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2074197",
+      "name": "City of Belgrade",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-00"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2074197",
+          "url": "https://www.wikidata.org/wiki/Q2074197"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q867803",
+      "name": "Mačva District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867803",
+          "url": "https://www.wikidata.org/wiki/Q867803"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1048139",
+      "name": "Kolubara District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1048139",
+          "url": "https://www.wikidata.org/wiki/Q1048139"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q778561",
+      "name": "Podunavlje District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q778561",
+          "url": "https://www.wikidata.org/wiki/Q778561"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q861539",
+      "name": "Braničevo District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q861539",
+          "url": "https://www.wikidata.org/wiki/Q861539"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q544118",
+      "name": "Šumadija District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q544118",
+          "url": "https://www.wikidata.org/wiki/Q544118"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q867816",
+      "name": "Pomoravlje District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867816",
+          "url": "https://www.wikidata.org/wiki/Q867816"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q477586",
+      "name": "Bor District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q477586",
+          "url": "https://www.wikidata.org/wiki/Q477586"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q967339",
+      "name": "Zaječar District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q967339",
+          "url": "https://www.wikidata.org/wiki/Q967339"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q478278",
+      "name": "Zlatibor District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q478278",
+          "url": "https://www.wikidata.org/wiki/Q478278"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q915380",
+      "name": "Moravica District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q915380",
+          "url": "https://www.wikidata.org/wiki/Q915380"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1061082",
+      "name": "Raška District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1061082",
+          "url": "https://www.wikidata.org/wiki/Q1061082"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1043446",
+      "name": "Rasina District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1043446",
+          "url": "https://www.wikidata.org/wiki/Q1043446"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1061076",
+      "name": "Nišava District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1061076",
+          "url": "https://www.wikidata.org/wiki/Q1061076"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1048184",
+      "name": "Toplica District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1048184",
+          "url": "https://www.wikidata.org/wiki/Q1048184"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q580069",
+      "name": "Pirot District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q580069",
+          "url": "https://www.wikidata.org/wiki/Q580069"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q876541",
+      "name": "Jablanica District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q876541",
+          "url": "https://www.wikidata.org/wiki/Q876541"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1061099",
+      "name": "Pčinja District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1061099",
+          "url": "https://www.wikidata.org/wiki/Q1061099"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1255",
+      "name": "Kosovo and Metohija",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-KM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1255",
+          "url": "https://www.wikidata.org/wiki/Q1255"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44749",
+      "name": "Vojvodina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q403"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:784272",
+          "url": "https://www.geonames.org/784272"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RS-VO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44749",
+          "url": "https://www.wikidata.org/wiki/Q44749"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/784272/"
+      }
+    }
+  ]
+}

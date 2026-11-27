@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1821306/",
+      "name": "Phnom Penh",
+      "latitude": 11.56245,
+      "longitude": 104.91601,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1850"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q424"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821306",
+          "url": "https://www.geonames.org/1821306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1850",
+          "url": "https://www.wikidata.org/wiki/Q1850"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1850"
+      }
+    }
+  ]
+}

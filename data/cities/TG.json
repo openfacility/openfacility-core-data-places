@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2365267/",
+      "name": "Lomé",
+      "latitude": 6.12874,
+      "longitude": 1.22154,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q316291"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q945"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2365267",
+          "url": "https://www.geonames.org/2365267"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3792",
+          "url": "https://www.wikidata.org/wiki/Q3792"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3792"
+      }
+    }
+  ]
+}

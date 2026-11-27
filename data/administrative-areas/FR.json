@@ -1,0 +1,453 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q142",
+      "name": "France",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3017382",
+          "url": "https://www.geonames.org/3017382"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "FR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "FRA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "250"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q142",
+          "url": "https://www.wikidata.org/wiki/Q142"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3017382/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q14112",
+      "name": "Corsica",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3023519",
+          "url": "https://www.geonames.org/3023519"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-20R"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14112",
+          "url": "https://www.wikidata.org/wiki/Q14112"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3023519/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18338206",
+      "name": "Auvergne-Rhône-Alpes",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071625",
+          "url": "https://www.geonames.org/11071625"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-ARA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18338206",
+          "url": "https://www.wikidata.org/wiki/Q18338206"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071625/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18578267",
+      "name": "Bourgogne-Franche-Comté",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071619",
+          "url": "https://www.geonames.org/11071619"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-BFC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18578267",
+          "url": "https://www.wikidata.org/wiki/Q18578267"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071619/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12130",
+      "name": "Brittany",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3030293",
+          "url": "https://www.geonames.org/3030293"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-BRE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12130",
+          "url": "https://www.wikidata.org/wiki/Q12130"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3030293/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q161258",
+      "name": "Clipperton Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-CP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q161258",
+          "url": "https://www.wikidata.org/wiki/Q161258"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13947",
+      "name": "Centre-Val de Loire",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3027939",
+          "url": "https://www.geonames.org/3027939"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-CVL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13947",
+          "url": "https://www.wikidata.org/wiki/Q13947"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3027939/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18677983",
+      "name": "Grand Est",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071622",
+          "url": "https://www.geonames.org/11071622"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-GES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18677983",
+          "url": "https://www.wikidata.org/wiki/Q18677983"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071622/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18677767",
+      "name": "Hauts-de-France",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071624",
+          "url": "https://www.geonames.org/11071624"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-HDF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18677767",
+          "url": "https://www.wikidata.org/wiki/Q18677767"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071624/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13917",
+      "name": "Île-de-France",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3012874",
+          "url": "https://www.geonames.org/3012874"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-IDF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13917",
+          "url": "https://www.wikidata.org/wiki/Q13917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3012874/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18678082",
+      "name": "Nouvelle-Aquitaine",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071620",
+          "url": "https://www.geonames.org/11071620"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-NAQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18678082",
+          "url": "https://www.wikidata.org/wiki/Q18678082"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071620/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18677875",
+      "name": "Normandy",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071621",
+          "url": "https://www.geonames.org/11071621"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-NOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18677875",
+          "url": "https://www.wikidata.org/wiki/Q18677875"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071621/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q18678265",
+      "name": "Occitania",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11071623",
+          "url": "https://www.geonames.org/11071623"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-OCC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18678265",
+          "url": "https://www.wikidata.org/wiki/Q18678265"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11071623/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15104",
+      "name": "Provence-Alpes-Côte d'Azur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2985244",
+          "url": "https://www.geonames.org/2985244"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-PAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15104",
+          "url": "https://www.wikidata.org/wiki/Q15104"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2985244/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16994",
+      "name": "Pays de la Loire",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q142"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2988289",
+          "url": "https://www.geonames.org/2988289"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "FR-PDL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16994",
+          "url": "https://www.wikidata.org/wiki/Q16994"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2988289/"
+      }
+    }
+  ]
+}

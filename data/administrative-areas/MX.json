@@ -1,0 +1,1002 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q96",
+      "name": "Mexico",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3996063",
+          "url": "https://www.geonames.org/3996063"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "MX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MEX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "484"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q96",
+          "url": "https://www.wikidata.org/wiki/Q96"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3996063/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79952",
+      "name": "Aguascalientes",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4019231",
+          "url": "https://www.geonames.org/4019231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-AGU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79952",
+          "url": "https://www.wikidata.org/wiki/Q79952"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4019231/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58731",
+      "name": "Baja California",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4017700",
+          "url": "https://www.geonames.org/4017700"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-BCN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58731",
+          "url": "https://www.wikidata.org/wiki/Q58731"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4017700/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46508",
+      "name": "Baja California Sur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4017698",
+          "url": "https://www.geonames.org/4017698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-BCS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46508",
+          "url": "https://www.wikidata.org/wiki/Q46508"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4017698/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80908",
+      "name": "Campeche",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3531730",
+          "url": "https://www.geonames.org/3531730"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-CAM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80908",
+          "url": "https://www.wikidata.org/wiki/Q80908"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3531730/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q655",
+      "name": "Chihuahua",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4014336",
+          "url": "https://www.geonames.org/4014336"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-CHH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q655",
+          "url": "https://www.wikidata.org/wiki/Q655"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4014336/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60123",
+      "name": "Chiapas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3531011",
+          "url": "https://www.geonames.org/3531011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-CHP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60123",
+          "url": "https://www.wikidata.org/wiki/Q60123"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3531011/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1489",
+      "name": "Mexico City",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3527646",
+          "url": "https://www.geonames.org/3527646"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-CMX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1489",
+          "url": "https://www.wikidata.org/wiki/Q1489"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3527646/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q53079",
+      "name": "Coahuila",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4013674",
+          "url": "https://www.geonames.org/4013674"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-COA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q53079",
+          "url": "https://www.wikidata.org/wiki/Q53079"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4013674/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q61309",
+      "name": "Colima",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4013513",
+          "url": "https://www.geonames.org/4013513"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-COL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q61309",
+          "url": "https://www.wikidata.org/wiki/Q61309"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4013513/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79918",
+      "name": "Durango",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4011741",
+          "url": "https://www.geonames.org/4011741"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-DUR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79918",
+          "url": "https://www.wikidata.org/wiki/Q79918"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4011741/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60158",
+      "name": "Guerrero",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3527213",
+          "url": "https://www.geonames.org/3527213"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-GRO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60158",
+          "url": "https://www.wikidata.org/wiki/Q60158"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3527213/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46475",
+      "name": "Guanajuato",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4005267",
+          "url": "https://www.geonames.org/4005267"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-GUA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46475",
+          "url": "https://www.wikidata.org/wiki/Q46475"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4005267/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80903",
+      "name": "Hidalgo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3527115",
+          "url": "https://www.geonames.org/3527115"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-HID"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80903",
+          "url": "https://www.wikidata.org/wiki/Q80903"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3527115/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13160",
+      "name": "Jalisco",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4004156",
+          "url": "https://www.geonames.org/4004156"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-JAL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13160",
+          "url": "https://www.wikidata.org/wiki/Q13160"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4004156/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q82112",
+      "name": "State of Mexico",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3523272",
+          "url": "https://www.geonames.org/3523272"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-MEX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q82112",
+          "url": "https://www.wikidata.org/wiki/Q82112"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3523272/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79861",
+      "name": "Michoacán",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3995955",
+          "url": "https://www.geonames.org/3995955"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-MIC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79861",
+          "url": "https://www.wikidata.org/wiki/Q79861"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3995955/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q66117",
+      "name": "Morelos",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3522961",
+          "url": "https://www.geonames.org/3522961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-MOR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66117",
+          "url": "https://www.wikidata.org/wiki/Q66117"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3522961/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79920",
+      "name": "Nayarit",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3995012",
+          "url": "https://www.geonames.org/3995012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-NAY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79920",
+          "url": "https://www.wikidata.org/wiki/Q79920"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3995012/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15282",
+      "name": "Nuevo León",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3522542",
+          "url": "https://www.geonames.org/3522542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-NLE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15282",
+          "url": "https://www.wikidata.org/wiki/Q15282"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3522542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q34110",
+      "name": "Oaxaca",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3522509",
+          "url": "https://www.geonames.org/3522509"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-OAX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34110",
+          "url": "https://www.wikidata.org/wiki/Q34110"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3522509/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79923",
+      "name": "Puebla",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3521082",
+          "url": "https://www.geonames.org/3521082"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-PUE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79923",
+          "url": "https://www.wikidata.org/wiki/Q79923"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3521082/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q79754",
+      "name": "Querétaro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3520914",
+          "url": "https://www.geonames.org/3520914"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-QUE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q79754",
+          "url": "https://www.wikidata.org/wiki/Q79754"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3520914/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80245",
+      "name": "Quintana Roo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3520887",
+          "url": "https://www.geonames.org/3520887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-ROO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80245",
+          "url": "https://www.wikidata.org/wiki/Q80245"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3520887/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80252",
+      "name": "Sinaloa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3983035",
+          "url": "https://www.geonames.org/3983035"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-SIN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80252",
+          "url": "https://www.wikidata.org/wiki/Q80252"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3983035/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q78980",
+      "name": "San Luis Potosí",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3985605",
+          "url": "https://www.geonames.org/3985605"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-SLP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q78980",
+          "url": "https://www.wikidata.org/wiki/Q78980"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3985605/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46422",
+      "name": "Sonora",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3982846",
+          "url": "https://www.geonames.org/3982846"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-SON"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46422",
+          "url": "https://www.wikidata.org/wiki/Q46422"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3982846/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80914",
+      "name": "Tabasco",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3516458",
+          "url": "https://www.geonames.org/3516458"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-TAB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80914",
+          "url": "https://www.wikidata.org/wiki/Q80914"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3516458/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80007",
+      "name": "Tamaulipas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3516391",
+          "url": "https://www.geonames.org/3516391"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-TAM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80007",
+          "url": "https://www.wikidata.org/wiki/Q80007"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3516391/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q82681",
+      "name": "Tlaxcala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3515359",
+          "url": "https://www.geonames.org/3515359"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-TLA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q82681",
+          "url": "https://www.wikidata.org/wiki/Q82681"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3515359/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60130",
+      "name": "Veracruz",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3514780",
+          "url": "https://www.geonames.org/3514780"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-VER"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60130",
+          "url": "https://www.wikidata.org/wiki/Q60130"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3514780/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q60176",
+      "name": "Yucatán",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3514211",
+          "url": "https://www.geonames.org/3514211"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-YUC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q60176",
+          "url": "https://www.wikidata.org/wiki/Q60176"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3514211/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80269",
+      "name": "Zacatecas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q96"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3979840",
+          "url": "https://www.geonames.org/3979840"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "MX-ZAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80269",
+          "url": "https://www.wikidata.org/wiki/Q80269"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3979840/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/276781/",
+      "name": "Beirut",
+      "latitude": 33.89332,
+      "longitude": 35.50157,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q651688"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q822"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:276781",
+          "url": "https://www.geonames.org/276781"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3820",
+          "url": "https://www.wikidata.org/wiki/Q3820"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3820"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/273140/",
+      "name": "Jounieh",
+      "latitude": 33.98083,
+      "longitude": 35.61778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q216945"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q822"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:273140",
+          "url": "https://www.geonames.org/273140"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21568020",
+          "url": "https://www.wikidata.org/wiki/Q21568020"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q21568020"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/278913/",
+      "name": "Nabatîyé et Tahta",
+      "latitude": 33.37889,
+      "longitude": 35.48389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q458417"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q822"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:278913",
+          "url": "https://www.geonames.org/278913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26134",
+          "url": "https://www.wikidata.org/wiki/Q26134"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26134"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/266826/",
+      "name": "Tripoli",
+      "latitude": 34.43352,
+      "longitude": 35.84415,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q390267"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q822"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:266826",
+          "url": "https://www.geonames.org/266826"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168954",
+          "url": "https://www.wikidata.org/wiki/Q168954"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q168954"
+      }
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/",
+      "name": "Bratislava",
+      "latitude": 48.14816,
+      "longitude": 17.10674,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q183498"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3060972",
+          "url": "https://www.geonames.org/3060972"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1780",
+          "url": "https://www.wikidata.org/wiki/Q1780"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1780"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3059435/",
+      "name": "Komárno",
+      "latitude": 48.11667,
+      "longitude": 18.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q184548"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3059435",
+          "url": "https://www.geonames.org/3059435"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/724443/",
+      "name": "Košice",
+      "latitude": 48.71395,
+      "longitude": 21.25808,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q186295"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:724443",
+          "url": "https://www.geonames.org/724443"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25409",
+          "url": "https://www.wikidata.org/wiki/Q25409"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25409"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3059315/",
+      "name": "Krakovany",
+      "latitude": 48.61198,
+      "longitude": 17.7523,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q181342"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3059315",
+          "url": "https://www.geonames.org/3059315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1045080",
+          "url": "https://www.wikidata.org/wiki/Q1045080"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1045080"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3058202/",
+      "name": "Piešťany",
+      "latitude": 48.59479,
+      "longitude": 17.82591,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q181342"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3058202",
+          "url": "https://www.geonames.org/3058202"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q321074",
+          "url": "https://www.wikidata.org/wiki/Q321074"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q321074"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/723819/",
+      "name": "Prešov",
+      "latitude": 48.99923,
+      "longitude": 21.2355,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q189001"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:723819",
+          "url": "https://www.geonames.org/723819"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26119",
+          "url": "https://www.wikidata.org/wiki/Q26119"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26119"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3057140/",
+      "name": "Trenčín",
+      "latitude": 48.89452,
+      "longitude": 18.04436,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q183139"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3057140",
+          "url": "https://www.geonames.org/3057140"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q145002",
+          "url": "https://www.wikidata.org/wiki/Q145002"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q145002"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3057124/",
+      "name": "Trnava",
+      "latitude": 48.37773,
+      "longitude": 17.58603,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q181342"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3057124",
+          "url": "https://www.geonames.org/3057124"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26175",
+          "url": "https://www.wikidata.org/wiki/Q26175"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26175"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3056508/",
+      "name": "Žilina",
+      "latitude": 49.22315,
+      "longitude": 18.73941,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q184228"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q214"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3056508",
+          "url": "https://www.geonames.org/3056508"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25797",
+          "url": "https://www.wikidata.org/wiki/Q25797"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25797"
+      }
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q224",
+      "name": "Croatia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3202326",
+          "url": "https://www.geonames.org/3202326"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "HR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "HRV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "191"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q224",
+          "url": "https://www.wikidata.org/wiki/Q224"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3202326/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q27038",
+      "name": "Zagreb County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337531",
+          "url": "https://www.geonames.org/3337531"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27038",
+          "url": "https://www.wikidata.org/wiki/Q27038"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337531/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57056",
+      "name": "Krapina-Zagorje County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337519",
+          "url": "https://www.geonames.org/3337519"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57056",
+          "url": "https://www.wikidata.org/wiki/Q57056"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337519/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57060",
+      "name": "Sisak-Moslavina County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337526",
+          "url": "https://www.geonames.org/3337526"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57060",
+          "url": "https://www.wikidata.org/wiki/Q57060"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337526/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57071",
+      "name": "Karlovac County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337515",
+          "url": "https://www.geonames.org/3337515"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57071",
+          "url": "https://www.wikidata.org/wiki/Q57071"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337515/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57967",
+      "name": "Varaždin County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337528",
+          "url": "https://www.geonames.org/3337528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57967",
+          "url": "https://www.wikidata.org/wiki/Q57967"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337528/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58026",
+      "name": "Koprivnica-Križevci County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337518",
+          "url": "https://www.geonames.org/3337518"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58026",
+          "url": "https://www.wikidata.org/wiki/Q58026"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337518/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58060",
+      "name": "Bjelovar-Bilogora County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337511",
+          "url": "https://www.geonames.org/3337511"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58060",
+          "url": "https://www.wikidata.org/wiki/Q58060"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337511/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58071",
+      "name": "Primorje-Gorski Kotar County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337524",
+          "url": "https://www.geonames.org/3337524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58071",
+          "url": "https://www.wikidata.org/wiki/Q58071"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337524/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58081",
+      "name": "Lika-Senj County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337520",
+          "url": "https://www.geonames.org/3337520"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58081",
+          "url": "https://www.wikidata.org/wiki/Q58081"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337520/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58092",
+      "name": "Virovitica-Podravina County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337533",
+          "url": "https://www.geonames.org/3337533"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58092",
+          "url": "https://www.wikidata.org/wiki/Q58092"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337533/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58111",
+      "name": "Požega-Slavonia County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337523",
+          "url": "https://www.geonames.org/3337523"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58111",
+          "url": "https://www.wikidata.org/wiki/Q58111"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337523/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58129",
+      "name": "Brod-Posavina County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337512",
+          "url": "https://www.geonames.org/3337512"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58129",
+          "url": "https://www.wikidata.org/wiki/Q58129"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337512/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58146",
+      "name": "Zadar County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337530",
+          "url": "https://www.geonames.org/3337530"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58146",
+          "url": "https://www.wikidata.org/wiki/Q58146"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337530/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58159",
+      "name": "Osijek-Baranja County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337522",
+          "url": "https://www.geonames.org/3337522"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58159",
+          "url": "https://www.wikidata.org/wiki/Q58159"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337522/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58194",
+      "name": "Šibenik-Knin County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337525",
+          "url": "https://www.geonames.org/3337525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58194",
+          "url": "https://www.wikidata.org/wiki/Q58194"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337525/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58225",
+      "name": "Vukovar-Srijem County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337529",
+          "url": "https://www.geonames.org/3337529"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58225",
+          "url": "https://www.wikidata.org/wiki/Q58225"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337529/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58253",
+      "name": "Split-Dalmatia County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337527",
+          "url": "https://www.geonames.org/3337527"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58253",
+          "url": "https://www.wikidata.org/wiki/Q58253"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337527/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58268",
+      "name": "Istria County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337514",
+          "url": "https://www.geonames.org/3337514"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58268",
+          "url": "https://www.wikidata.org/wiki/Q58268"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337514/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58289",
+      "name": "Dubrovnik-Neretva County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337513",
+          "url": "https://www.geonames.org/3337513"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58289",
+          "url": "https://www.wikidata.org/wiki/Q58289"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337513/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q58330",
+      "name": "Međimurje County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337521",
+          "url": "https://www.geonames.org/3337521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58330",
+          "url": "https://www.wikidata.org/wiki/Q58330"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337521/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1435",
+      "name": "Zagreb",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q224"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337532",
+          "url": "https://www.geonames.org/3337532"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "HR-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1435",
+          "url": "https://www.wikidata.org/wiki/Q1435"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337532/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2234974/",
+      "name": "Bamenda",
+      "latitude": 5.9597,
+      "longitude": 10.14597,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q823946"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1009"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2234974",
+          "url": "https://www.geonames.org/2234974"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q528432",
+          "url": "https://www.wikidata.org/wiki/Q528432"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q528432"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2232593/",
+      "name": "Douala",
+      "latitude": 4.04827,
+      "longitude": 9.70428,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q845172"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1009"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2232593",
+          "url": "https://www.geonames.org/2232593"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132830",
+          "url": "https://www.wikidata.org/wiki/Q132830"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q132830"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2220957/",
+      "name": "Yaoundé",
+      "latitude": 3.86667,
+      "longitude": 11.51667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q739951"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q1009"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2220957",
+          "url": "https://www.geonames.org/2220957"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3808",
+          "url": "https://www.wikidata.org/wiki/Q3808"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3808"
+      }
+    }
+  ]
+}

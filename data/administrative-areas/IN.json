@@ -1,0 +1,1122 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q668",
+      "name": "India",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269750",
+          "url": "https://www.geonames.org/1269750"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "IND"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "356"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q668",
+          "url": "https://www.wikidata.org/wiki/Q668"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1269750/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40888",
+      "name": "Andaman and Nicobar Islands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278647",
+          "url": "https://www.geonames.org/1278647"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40888",
+          "url": "https://www.wikidata.org/wiki/Q40888"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1278647/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1159",
+      "name": "Andhra Pradesh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278629",
+          "url": "https://www.geonames.org/1278629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-AP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1159",
+          "url": "https://www.wikidata.org/wiki/Q1159"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1278629/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1162",
+      "name": "Arunachal Pradesh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278341",
+          "url": "https://www.geonames.org/1278341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1162",
+          "url": "https://www.wikidata.org/wiki/Q1162"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1278341/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1164",
+      "name": "Assam",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1278253",
+          "url": "https://www.geonames.org/1278253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-AS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1164",
+          "url": "https://www.wikidata.org/wiki/Q1164"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1278253/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1165",
+      "name": "Bihar",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1275715",
+          "url": "https://www.geonames.org/1275715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-BR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1165",
+          "url": "https://www.wikidata.org/wiki/Q1165"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1275715/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1168",
+      "name": "Chhattisgarh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1444364",
+          "url": "https://www.geonames.org/1444364"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-CG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1168",
+          "url": "https://www.wikidata.org/wiki/Q1168"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1444364/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q120971341",
+      "name": "Chandigarh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1274744",
+          "url": "https://www.geonames.org/1274744"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-CH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q120971341",
+          "url": "https://www.wikidata.org/wiki/Q120971341"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1274744/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q77997266",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12165662",
+          "url": "https://www.geonames.org/12165662"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-DH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77997266",
+          "url": "https://www.wikidata.org/wiki/Q77997266"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12165662/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q9357528",
+      "name": "National Capital Territory of Delhi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1273293",
+          "url": "https://www.geonames.org/1273293"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-DL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9357528",
+          "url": "https://www.wikidata.org/wiki/Q9357528"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1273293/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1171",
+      "name": "Goa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1271157",
+          "url": "https://www.geonames.org/1271157"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1171",
+          "url": "https://www.wikidata.org/wiki/Q1171"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1271157/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1061",
+      "name": "Gujarat",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270770",
+          "url": "https://www.geonames.org/1270770"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-GJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1061",
+          "url": "https://www.wikidata.org/wiki/Q1061"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1270770/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1177",
+      "name": "Himachal Pradesh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270101",
+          "url": "https://www.geonames.org/1270101"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-HP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1177",
+          "url": "https://www.wikidata.org/wiki/Q1177"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1270101/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1174",
+      "name": "Haryana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1270260",
+          "url": "https://www.geonames.org/1270260"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-HR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1174",
+          "url": "https://www.wikidata.org/wiki/Q1174"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1270260/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1184",
+      "name": "Jharkhand",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1444365",
+          "url": "https://www.geonames.org/1444365"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-JH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1184",
+          "url": "https://www.wikidata.org/wiki/Q1184"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1444365/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q66278313",
+      "name": "Jammu and Kashmir",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1269320",
+          "url": "https://www.geonames.org/1269320"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-JK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66278313",
+          "url": "https://www.wikidata.org/wiki/Q66278313"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1269320/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1185",
+      "name": "Karnataka",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1267701",
+          "url": "https://www.geonames.org/1267701"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1185",
+          "url": "https://www.wikidata.org/wiki/Q1185"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1267701/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1186",
+      "name": "Kerala",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1267254",
+          "url": "https://www.geonames.org/1267254"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-KL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1186",
+          "url": "https://www.wikidata.org/wiki/Q1186"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1267254/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q200667",
+      "name": "Ladakh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12096464",
+          "url": "https://www.geonames.org/12096464"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-LA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200667",
+          "url": "https://www.wikidata.org/wiki/Q200667"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12096464/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26927",
+      "name": "Lakshadweep",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1265206",
+          "url": "https://www.geonames.org/1265206"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-LD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26927",
+          "url": "https://www.wikidata.org/wiki/Q26927"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1265206/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1191",
+      "name": "Maharashtra",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264418",
+          "url": "https://www.geonames.org/1264418"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-MH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1191",
+          "url": "https://www.wikidata.org/wiki/Q1191"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1264418/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1195",
+      "name": "Meghalaya",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1263207",
+          "url": "https://www.geonames.org/1263207"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-ML"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1195",
+          "url": "https://www.wikidata.org/wiki/Q1195"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1263207/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1193",
+      "name": "Manipur",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1263706",
+          "url": "https://www.geonames.org/1263706"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-MN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1193",
+          "url": "https://www.wikidata.org/wiki/Q1193"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1263706/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1188",
+      "name": "Madhya Pradesh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1264542",
+          "url": "https://www.geonames.org/1264542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-MP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1188",
+          "url": "https://www.wikidata.org/wiki/Q1188"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1264542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1502",
+      "name": "Mizoram",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262963",
+          "url": "https://www.geonames.org/1262963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-MZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1502",
+          "url": "https://www.wikidata.org/wiki/Q1502"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1262963/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1599",
+      "name": "Nagaland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1262271",
+          "url": "https://www.geonames.org/1262271"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-NL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1599",
+          "url": "https://www.wikidata.org/wiki/Q1599"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1262271/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q22048",
+      "name": "Odisha",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1261029",
+          "url": "https://www.geonames.org/1261029"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-OD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22048",
+          "url": "https://www.wikidata.org/wiki/Q22048"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1261029/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q22424",
+      "name": "Punjab",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259223",
+          "url": "https://www.geonames.org/1259223"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-PB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22424",
+          "url": "https://www.wikidata.org/wiki/Q22424"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1259223/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q66743",
+      "name": "Puducherry",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1259424",
+          "url": "https://www.geonames.org/1259424"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-PY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66743",
+          "url": "https://www.wikidata.org/wiki/Q66743"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1259424/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1437",
+      "name": "Rajasthan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1258899",
+          "url": "https://www.geonames.org/1258899"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-RJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1437",
+          "url": "https://www.wikidata.org/wiki/Q1437"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1258899/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1505",
+      "name": "Sikkim",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1256312",
+          "url": "https://www.geonames.org/1256312"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-SK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1505",
+          "url": "https://www.wikidata.org/wiki/Q1505"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1256312/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1445",
+      "name": "Tamil Nadu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1255053",
+          "url": "https://www.geonames.org/1255053"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-TN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1445",
+          "url": "https://www.wikidata.org/wiki/Q1445"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1255053/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1363",
+      "name": "Tripura",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254169",
+          "url": "https://www.geonames.org/1254169"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-TR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1363",
+          "url": "https://www.wikidata.org/wiki/Q1363"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1254169/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q677037",
+      "name": "Telangana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1254788",
+          "url": "https://www.geonames.org/1254788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-TS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q677037",
+          "url": "https://www.wikidata.org/wiki/Q677037"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1254788/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1499",
+      "name": "Uttarakhand",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1444366",
+          "url": "https://www.geonames.org/1444366"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-UK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1499",
+          "url": "https://www.wikidata.org/wiki/Q1499"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1444366/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1498",
+      "name": "Uttar Pradesh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1253626",
+          "url": "https://www.geonames.org/1253626"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-UP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1498",
+          "url": "https://www.wikidata.org/wiki/Q1498"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1253626/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1356",
+      "name": "West Bengal",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q668"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1252881",
+          "url": "https://www.geonames.org/1252881"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IN-WB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1356",
+          "url": "https://www.wikidata.org/wiki/Q1356"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1252881/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1764 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q262",
+      "name": "Algeria",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2589581",
+          "url": "https://www.geonames.org/2589581"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "DZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "DZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "012"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q262",
+          "url": "https://www.wikidata.org/wiki/Q262"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2589581/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188166",
+      "name": "Adrar Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2508807",
+          "url": "https://www.geonames.org/2508807"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188166",
+          "url": "https://www.wikidata.org/wiki/Q188166"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2508807/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q231752",
+      "name": "Chlef Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2501296",
+          "url": "https://www.geonames.org/2501296"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q231752",
+          "url": "https://www.wikidata.org/wiki/Q231752"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2501296/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q231748",
+      "name": "Laghouat Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2491188",
+          "url": "https://www.geonames.org/2491188"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q231748",
+          "url": "https://www.wikidata.org/wiki/Q231748"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2491188/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235705",
+      "name": "Oum El Bouaghi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2484618",
+          "url": "https://www.geonames.org/2484618"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235705",
+          "url": "https://www.wikidata.org/wiki/Q235705"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2484618/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q215452",
+      "name": "Batna Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2505569",
+          "url": "https://www.geonames.org/2505569"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q215452",
+          "url": "https://www.wikidata.org/wiki/Q215452"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2505569/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233665",
+      "name": "Béjaïa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2505325",
+          "url": "https://www.geonames.org/2505325"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233665",
+          "url": "https://www.wikidata.org/wiki/Q233665"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2505325/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q458402",
+      "name": "Biskra Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2503822",
+          "url": "https://www.geonames.org/2503822"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q458402",
+          "url": "https://www.wikidata.org/wiki/Q458402"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2503822/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q215467",
+      "name": "Béchar Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2505525",
+          "url": "https://www.geonames.org/2505525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q215467",
+          "url": "https://www.wikidata.org/wiki/Q215467"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2505525/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233637",
+      "name": "Blida Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2503765",
+          "url": "https://www.geonames.org/2503765"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233637",
+          "url": "https://www.wikidata.org/wiki/Q233637"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2503765/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233655",
+      "name": "Bouira Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2502951",
+          "url": "https://www.geonames.org/2502951"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233655",
+          "url": "https://www.wikidata.org/wiki/Q233655"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2502951/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q229467",
+      "name": "Tamanrasset Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2478217",
+          "url": "https://www.geonames.org/2478217"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q229467",
+          "url": "https://www.wikidata.org/wiki/Q229467"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2478217/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q267224",
+      "name": "Tébessa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2477457",
+          "url": "https://www.geonames.org/2477457"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q267224",
+          "url": "https://www.wikidata.org/wiki/Q267224"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2477457/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233632",
+      "name": "Tlemcen Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2475683",
+          "url": "https://www.geonames.org/2475683"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233632",
+          "url": "https://www.wikidata.org/wiki/Q233632"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2475683/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233258",
+      "name": "Tiaret Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2476893",
+          "url": "https://www.geonames.org/2476893"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233258",
+          "url": "https://www.wikidata.org/wiki/Q233258"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2476893/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233645",
+      "name": "Tizi Ouzou Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2475741",
+          "url": "https://www.geonames.org/2475741"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233645",
+          "url": "https://www.wikidata.org/wiki/Q233645"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2475741/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q141026",
+      "name": "Algiers Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2507475",
+          "url": "https://www.geonames.org/2507475"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q141026",
+          "url": "https://www.wikidata.org/wiki/Q141026"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2507475/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233233",
+      "name": "Djelfa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2500013",
+          "url": "https://www.geonames.org/2500013"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233233",
+          "url": "https://www.wikidata.org/wiki/Q233233"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2500013/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235718",
+      "name": "Jijel Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2492910",
+          "url": "https://www.geonames.org/2492910"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235718",
+          "url": "https://www.wikidata.org/wiki/Q235718"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2492910/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q237164",
+      "name": "Sétif Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2481696",
+          "url": "https://www.geonames.org/2481696"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q237164",
+          "url": "https://www.wikidata.org/wiki/Q237164"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2481696/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233640",
+      "name": "Saïda Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2482557",
+          "url": "https://www.geonames.org/2482557"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233640",
+          "url": "https://www.wikidata.org/wiki/Q233640"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2482557/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q234227",
+      "name": "Skikda Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2479532",
+          "url": "https://www.geonames.org/2479532"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q234227",
+          "url": "https://www.wikidata.org/wiki/Q234227"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2479532/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235714",
+      "name": "Sidi Bel Abbès Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2481001",
+          "url": "https://www.geonames.org/2481001"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235714",
+          "url": "https://www.wikidata.org/wiki/Q235714"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2481001/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213944",
+      "name": "Annaba Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2506994",
+          "url": "https://www.geonames.org/2506994"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213944",
+          "url": "https://www.wikidata.org/wiki/Q213944"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2506994/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235727",
+      "name": "Guelma Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2495659",
+          "url": "https://www.geonames.org/2495659"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235727",
+          "url": "https://www.wikidata.org/wiki/Q235727"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2495659/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q232043",
+      "name": "Constantine Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2501147",
+          "url": "https://www.geonames.org/2501147"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q232043",
+          "url": "https://www.wikidata.org/wiki/Q232043"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2501147/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235810",
+      "name": "Médéa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2488831",
+          "url": "https://www.geonames.org/2488831"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235810",
+          "url": "https://www.wikidata.org/wiki/Q235810"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2488831/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q221445",
+      "name": "Mostaganem Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2487130",
+          "url": "https://www.geonames.org/2487130"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q221445",
+          "url": "https://www.wikidata.org/wiki/Q221445"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2487130/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q240870",
+      "name": "M'Sila Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2486682",
+          "url": "https://www.geonames.org/2486682"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q240870",
+          "url": "https://www.wikidata.org/wiki/Q240870"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2486682/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236776",
+      "name": "Mascara Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2490095",
+          "url": "https://www.geonames.org/2490095"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236776",
+          "url": "https://www.wikidata.org/wiki/Q236776"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2490095/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235709",
+      "name": "Ouargla Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2485794",
+          "url": "https://www.geonames.org/2485794"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235709",
+          "url": "https://www.wikidata.org/wiki/Q235709"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2485794/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q231331",
+      "name": "Oran Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2485920",
+          "url": "https://www.geonames.org/2485920"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q231331",
+          "url": "https://www.wikidata.org/wiki/Q231331"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2485920/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235703",
+      "name": "El Bayadh Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2498541",
+          "url": "https://www.geonames.org/2498541"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235703",
+          "url": "https://www.wikidata.org/wiki/Q235703"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2498541/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233659",
+      "name": "Illizi Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2493455",
+          "url": "https://www.geonames.org/2493455"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-33"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233659",
+          "url": "https://www.wikidata.org/wiki/Q233659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2493455/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q266411",
+      "name": "Bordj Bou Arréridj Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2503699",
+          "url": "https://www.geonames.org/2503699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q266411",
+          "url": "https://www.wikidata.org/wiki/Q266411"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2503699/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236752",
+      "name": "Boumerdès Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2502638",
+          "url": "https://www.geonames.org/2502638"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236752",
+          "url": "https://www.wikidata.org/wiki/Q236752"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2502638/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236788",
+      "name": "El Tarf Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2497322",
+          "url": "https://www.geonames.org/2497322"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-36"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236788",
+          "url": "https://www.wikidata.org/wiki/Q236788"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2497322/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q231151",
+      "name": "Tindouf Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2476302",
+          "url": "https://www.geonames.org/2476302"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-37"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q231151",
+          "url": "https://www.wikidata.org/wiki/Q231151"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2476302/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235805",
+      "name": "Tissemsilt Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2475858",
+          "url": "https://www.geonames.org/2475858"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-38"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235805",
+          "url": "https://www.wikidata.org/wiki/Q235805"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2475858/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233651",
+      "name": "El Oued Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2497406",
+          "url": "https://www.geonames.org/2497406"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-39"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233651",
+          "url": "https://www.wikidata.org/wiki/Q233651"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2497406/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213950",
+      "name": "Khenchela Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2491887",
+          "url": "https://www.geonames.org/2491887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-40"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213950",
+          "url": "https://www.wikidata.org/wiki/Q213950"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2491887/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236772",
+      "name": "Souk Ahras Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2479213",
+          "url": "https://www.geonames.org/2479213"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236772",
+          "url": "https://www.wikidata.org/wiki/Q236772"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2479213/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235814",
+      "name": "Tipasa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2476027",
+          "url": "https://www.geonames.org/2476027"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235814",
+          "url": "https://www.wikidata.org/wiki/Q235814"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2476027/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q235723",
+      "name": "Mila Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2487449",
+          "url": "https://www.geonames.org/2487449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q235723",
+          "url": "https://www.wikidata.org/wiki/Q235723"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2487449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q168953",
+      "name": "Aïn Defla Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2508226",
+          "url": "https://www.geonames.org/2508226"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-44"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q168953",
+          "url": "https://www.wikidata.org/wiki/Q168953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2508226/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233675",
+      "name": "Naama Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2486512",
+          "url": "https://www.geonames.org/2486512"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233675",
+          "url": "https://www.wikidata.org/wiki/Q233675"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2486512/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q233670",
+      "name": "Aïn Témouchent Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2507899",
+          "url": "https://www.geonames.org/2507899"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q233670",
+          "url": "https://www.wikidata.org/wiki/Q233670"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2507899/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q17601",
+      "name": "Ghardaïa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2496045",
+          "url": "https://www.geonames.org/2496045"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-47"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17601",
+          "url": "https://www.wikidata.org/wiki/Q17601"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2496045/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q236758",
+      "name": "Relizane Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2483666",
+          "url": "https://www.geonames.org/2483666"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-48"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q236758",
+          "url": "https://www.wikidata.org/wiki/Q236758"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2483666/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21606903",
+      "name": "Timimoun Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226384",
+          "url": "https://www.geonames.org/12226384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-49"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21606903",
+          "url": "https://www.wikidata.org/wiki/Q21606903"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226384/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q76592938",
+      "name": "Bordj Baji Mokhtar Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226383",
+          "url": "https://www.geonames.org/12226383"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-50"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q76592938",
+          "url": "https://www.wikidata.org/wiki/Q76592938"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226383/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q77105251",
+      "name": "Ouled Djellal Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226392",
+          "url": "https://www.geonames.org/12226392"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-51"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77105251",
+          "url": "https://www.wikidata.org/wiki/Q77105251"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226392/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21606902",
+      "name": "Beni Abbes Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226385",
+          "url": "https://www.geonames.org/12226385"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21606902",
+          "url": "https://www.wikidata.org/wiki/Q21606902"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226385/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q76593022",
+      "name": "In Salah Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226387",
+          "url": "https://www.geonames.org/12226387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-53"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q76593022",
+          "url": "https://www.wikidata.org/wiki/Q76593022"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226387/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q77102475",
+      "name": "In Guezzam Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226386",
+          "url": "https://www.geonames.org/12226386"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-54"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77102475",
+          "url": "https://www.wikidata.org/wiki/Q77102475"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226386/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q77103880",
+      "name": "Touggourt Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226390",
+          "url": "https://www.geonames.org/12226390"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-55"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77103880",
+          "url": "https://www.wikidata.org/wiki/Q77103880"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226390/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q77101547",
+      "name": "Djanet Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12226388",
+          "url": "https://www.geonames.org/12226388"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-56"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77101547",
+          "url": "https://www.wikidata.org/wiki/Q77101547"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12226388/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q77103173",
+      "name": "El M'Ghair Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-57"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q77103173",
+          "url": "https://www.wikidata.org/wiki/Q77103173"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q76520264",
+      "name": "El Meniaa Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q262"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "DZ-58"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q76520264",
+          "url": "https://www.wikidata.org/wiki/Q76520264"
+        }
+      ]
+    }
+  ]
+}

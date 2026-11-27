@@ -1,0 +1,492 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q796",
+      "name": "Iraq",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99237",
+          "url": "https://www.geonames.org/99237"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "IRQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "368"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q796",
+          "url": "https://www.wikidata.org/wiki/Q796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/99237/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187334",
+      "name": "Al Anbar Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99592",
+          "url": "https://www.geonames.org/99592"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187334",
+          "url": "https://www.wikidata.org/wiki/Q187334"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/99592/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193551",
+      "name": "Basra Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:89341",
+          "url": "https://www.geonames.org/89341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193551",
+          "url": "https://www.wikidata.org/wiki/Q193551"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/89341/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q59202",
+      "name": "Babylon Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:98227",
+          "url": "https://www.geonames.org/98227"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-BB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q59202",
+          "url": "https://www.wikidata.org/wiki/Q59202"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/98227/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191075",
+      "name": "Baghdad Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:98180",
+          "url": "https://www.geonames.org/98180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-BG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191075",
+          "url": "https://www.wikidata.org/wiki/Q191075"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/98180/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q217075",
+      "name": "Diyala Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:96965",
+          "url": "https://www.geonames.org/96965"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-DI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q217075",
+          "url": "https://www.wikidata.org/wiki/Q217075"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/96965/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q215649",
+      "name": "Dhi Qar Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:97019",
+          "url": "https://www.geonames.org/97019"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-DQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q215649",
+          "url": "https://www.wikidata.org/wiki/Q215649"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/97019/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q214104",
+      "name": "Karbala Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:94823",
+          "url": "https://www.geonames.org/94823"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-KA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214104",
+          "url": "https://www.wikidata.org/wiki/Q214104"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/94823/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193268",
+      "name": "Kirkuk Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:98410",
+          "url": "https://www.geonames.org/98410"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-KI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193268",
+          "url": "https://www.wikidata.org/wiki/Q193268"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/98410/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q213170",
+      "name": "Maysan Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:93540",
+          "url": "https://www.geonames.org/93540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213170",
+          "url": "https://www.wikidata.org/wiki/Q213170"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/93540/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q212761",
+      "name": "Al Muthanna Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99032",
+          "url": "https://www.geonames.org/99032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-MU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q212761",
+          "url": "https://www.wikidata.org/wiki/Q212761"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/99032/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192882",
+      "name": "Najaf Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:98862",
+          "url": "https://www.geonames.org/98862"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-NA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192882",
+          "url": "https://www.wikidata.org/wiki/Q192882"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/98862/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189352",
+      "name": "Nineveh Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:92877",
+          "url": "https://www.geonames.org/92877"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-NI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189352",
+          "url": "https://www.wikidata.org/wiki/Q189352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/92877/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q62987",
+      "name": "Al-Qādisiyyah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:99022",
+          "url": "https://www.geonames.org/99022"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-QA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q62987",
+          "url": "https://www.wikidata.org/wiki/Q62987"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/99022/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190131",
+      "name": "Saladin Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:91695",
+          "url": "https://www.geonames.org/91695"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190131",
+          "url": "https://www.wikidata.org/wiki/Q190131"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/91695/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189747",
+      "name": "Wasit Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q796"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:89693",
+          "url": "https://www.geonames.org/89693"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IQ-WA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189747",
+          "url": "https://www.wikidata.org/wiki/Q189747"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/89693/"
+      }
+    }
+  ]
+}

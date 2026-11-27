@@ -1,0 +1,552 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q928",
+      "name": "Philippines",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1694008",
+          "url": "https://www.geonames.org/1694008"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "PHL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "608"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q928",
+          "url": "https://www.wikidata.org/wiki/Q928"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1694008/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13580",
+      "name": "Metro Manila",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521311",
+          "url": "https://www.geonames.org/7521311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-00"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13580",
+          "url": "https://www.wikidata.org/wiki/Q13580"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521311/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12933",
+      "name": "Ilocos Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521301",
+          "url": "https://www.geonames.org/7521301"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12933",
+          "url": "https://www.wikidata.org/wiki/Q12933"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521301/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13615",
+      "name": "Cagayan Valley",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521297",
+          "url": "https://www.geonames.org/7521297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13615",
+          "url": "https://www.wikidata.org/wiki/Q13615"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521297/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13617",
+      "name": "Central Luzon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521305",
+          "url": "https://www.geonames.org/7521305"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13617",
+          "url": "https://www.wikidata.org/wiki/Q13617"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521305/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13662",
+      "name": "Bicol Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521310",
+          "url": "https://www.geonames.org/7521310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13662",
+          "url": "https://www.wikidata.org/wiki/Q13662"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521310/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13665",
+      "name": "Western Visayas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521304",
+          "url": "https://www.geonames.org/7521304"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13665",
+          "url": "https://www.wikidata.org/wiki/Q13665"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521304/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13669",
+      "name": "Central Visayas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521306",
+          "url": "https://www.geonames.org/7521306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13669",
+          "url": "https://www.wikidata.org/wiki/Q13669"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13675",
+      "name": "Eastern Visayas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521307",
+          "url": "https://www.geonames.org/7521307"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13675",
+          "url": "https://www.wikidata.org/wiki/Q13675"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521307/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13682",
+      "name": "Zamboanga Peninsula",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521308",
+          "url": "https://www.geonames.org/7521308"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13682",
+          "url": "https://www.wikidata.org/wiki/Q13682"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521308/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13690",
+      "name": "Northern Mindanao",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521295",
+          "url": "https://www.geonames.org/7521295"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13690",
+          "url": "https://www.wikidata.org/wiki/Q13690"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521295/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13694",
+      "name": "Davao Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521309",
+          "url": "https://www.geonames.org/7521309"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13694",
+          "url": "https://www.wikidata.org/wiki/Q13694"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521309/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13701",
+      "name": "Soccsksargen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521298",
+          "url": "https://www.geonames.org/7521298"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13701",
+          "url": "https://www.wikidata.org/wiki/Q13701"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521298/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13704",
+      "name": "Caraga",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521299",
+          "url": "https://www.geonames.org/7521299"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13704",
+          "url": "https://www.wikidata.org/wiki/Q13704"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521299/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13708",
+      "name": "Autonomous Region in Muslim Mindanao",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7115989",
+          "url": "https://www.geonames.org/7115989"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13708",
+          "url": "https://www.wikidata.org/wiki/Q13708"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7115989/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13606",
+      "name": "Cordillera Administrative Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521300",
+          "url": "https://www.geonames.org/7521300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13606",
+          "url": "https://www.wikidata.org/wiki/Q13606"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521300/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13650",
+      "name": "Calabarzon (Region IV-A)",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521303",
+          "url": "https://www.geonames.org/7521303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-40"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13650",
+          "url": "https://www.wikidata.org/wiki/Q13650"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521303/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q13658",
+      "name": "Mimaropa (Region IV-B)",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q928"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7521296",
+          "url": "https://www.geonames.org/7521296"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PH-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13658",
+          "url": "https://www.wikidata.org/wiki/Q13658"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7521296/"
+      }
+    }
+  ]
+}

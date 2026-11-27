@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q863",
+      "name": "Tajikistan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1220409",
+          "url": "https://www.geonames.org/1220409"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "TJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "TJK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "762"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q863",
+          "url": "https://www.wikidata.org/wiki/Q863"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1220409/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q9365",
+      "name": "Dushanbe",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q863"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7280679",
+          "url": "https://www.geonames.org/7280679"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TJ-DU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9365",
+          "url": "https://www.wikidata.org/wiki/Q9365"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7280679/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q207319",
+      "name": "Gorno-Badakhshan Autonomous Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q863"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1221692",
+          "url": "https://www.geonames.org/1221692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TJ-GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q207319",
+          "url": "https://www.wikidata.org/wiki/Q207319"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1221692/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q633511",
+      "name": "Khatlon Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q863"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1347488",
+          "url": "https://www.geonames.org/1347488"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TJ-KT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q633511",
+          "url": "https://www.wikidata.org/wiki/Q633511"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1347488/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q633490",
+      "name": "Districts under Central Government Jurisdiction",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q863"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6452615",
+          "url": "https://www.geonames.org/6452615"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TJ-RA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q633490",
+          "url": "https://www.wikidata.org/wiki/Q633490"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6452615/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241582",
+      "name": "Sughd Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q863"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1221092",
+          "url": "https://www.geonames.org/1221092"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "TJ-SU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241582",
+          "url": "https://www.wikidata.org/wiki/Q241582"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1221092/"
+      }
+    }
+  ]
+}

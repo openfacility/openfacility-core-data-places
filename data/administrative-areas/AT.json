@@ -1,0 +1,312 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q40",
+      "name": "Austria",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2782113",
+          "url": "https://www.geonames.org/2782113"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "AT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "AUT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "040"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40",
+          "url": "https://www.wikidata.org/wiki/Q40"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2782113/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43210",
+      "name": "Burgenland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2781194",
+          "url": "https://www.geonames.org/2781194"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43210",
+          "url": "https://www.wikidata.org/wiki/Q43210"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2781194/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q37985",
+      "name": "Carinthia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2774686",
+          "url": "https://www.geonames.org/2774686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q37985",
+          "url": "https://www.wikidata.org/wiki/Q37985"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2774686/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42497",
+      "name": "Lower Austria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2770542",
+          "url": "https://www.geonames.org/2770542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42497",
+          "url": "https://www.wikidata.org/wiki/Q42497"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2770542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41967",
+      "name": "Upper Austria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2769848",
+          "url": "https://www.geonames.org/2769848"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41967",
+          "url": "https://www.wikidata.org/wiki/Q41967"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2769848/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43325",
+      "name": "Salzburg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2766823",
+          "url": "https://www.geonames.org/2766823"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43325",
+          "url": "https://www.wikidata.org/wiki/Q43325"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2766823/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41358",
+      "name": "Styria",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2764581",
+          "url": "https://www.geonames.org/2764581"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41358",
+          "url": "https://www.wikidata.org/wiki/Q41358"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2764581/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42880",
+      "name": "Tyrol",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2763586",
+          "url": "https://www.geonames.org/2763586"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42880",
+          "url": "https://www.wikidata.org/wiki/Q42880"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2763586/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q38981",
+      "name": "Vorarlberg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2762300",
+          "url": "https://www.geonames.org/2762300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q38981",
+          "url": "https://www.wikidata.org/wiki/Q38981"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2762300/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1741",
+      "name": "Vienna",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q40"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2761367",
+          "url": "https://www.geonames.org/2761367"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "AT-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1741",
+          "url": "https://www.wikidata.org/wiki/Q1741"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2761367/"
+      }
+    }
+  ]
+}

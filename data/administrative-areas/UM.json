@@ -1,0 +1,320 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q16645",
+      "name": "United States Minor Outlying Islands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854968",
+          "url": "https://www.geonames.org/5854968"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "UM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "UMI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "581"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-UM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16645",
+          "url": "https://www.wikidata.org/wiki/Q16645"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854968/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131008",
+      "name": "Johnston Atoll",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854929",
+          "url": "https://www.geonames.org/5854929"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-67"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131008",
+          "url": "https://www.wikidata.org/wiki/Q131008"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854929/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q47863",
+      "name": "Midway Atoll",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854943",
+          "url": "https://www.geonames.org/5854943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47863",
+          "url": "https://www.wikidata.org/wiki/Q47863"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854943/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25359",
+      "name": "Navassa Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4743755",
+          "url": "https://www.geonames.org/4743755"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-76"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25359",
+          "url": "https://www.wikidata.org/wiki/Q25359"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4743755/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43296",
+      "name": "Wake Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4041685",
+          "url": "https://www.geonames.org/4041685"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-79"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43296",
+          "url": "https://www.wikidata.org/wiki/Q43296"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4041685/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46879",
+      "name": "Baker Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854907",
+          "url": "https://www.geonames.org/5854907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-81"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46879",
+          "url": "https://www.wikidata.org/wiki/Q46879"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854907/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131305",
+      "name": "Howland Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854922",
+          "url": "https://www.geonames.org/5854922"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-84"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131305",
+          "url": "https://www.wikidata.org/wiki/Q131305"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854922/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q62218",
+      "name": "Jarvis Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854926",
+          "url": "https://www.geonames.org/5854926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-86"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q62218",
+          "url": "https://www.wikidata.org/wiki/Q62218"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854926/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130895",
+      "name": "Kingman Reef",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854936",
+          "url": "https://www.geonames.org/5854936"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-89"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130895",
+          "url": "https://www.wikidata.org/wiki/Q130895"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854936/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q123076",
+      "name": "Palmyra Atoll",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q16645"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5854952",
+          "url": "https://www.geonames.org/5854952"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "UM-95"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q123076",
+          "url": "https://www.wikidata.org/wiki/Q123076"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5854952/"
+      }
+    }
+  ]
+}

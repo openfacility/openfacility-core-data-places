@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2562698/",
+      "name": "Imsida",
+      "latitude": 35.8925,
+      "longitude": 14.48278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q585187"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q233"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2562698",
+          "url": "https://www.geonames.org/2562698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20922844",
+          "url": "https://www.wikidata.org/wiki/Q20922844"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20922844"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2567539/",
+      "name": "San Ġwann",
+      "latitude": 35.90556,
+      "longitude": 14.47611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q39507"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q233"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2567539",
+          "url": "https://www.geonames.org/2567539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20925743",
+          "url": "https://www.wikidata.org/wiki/Q20925743"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20925743"
+      }
+    }
+  ]
+}

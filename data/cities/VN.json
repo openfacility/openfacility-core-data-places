@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1586203/",
+      "name": "Cần Thơ",
+      "latitude": 10.03711,
+      "longitude": 105.78825,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q881"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1586203",
+          "url": "https://www.geonames.org/1586203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11840144",
+          "url": "https://www.wikidata.org/wiki/Q11840144"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11840144"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1583992/",
+      "name": "Da Nang",
+      "latitude": 16.06778,
+      "longitude": 108.22083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q881"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1583992",
+          "url": "https://www.geonames.org/1583992"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1581130/",
+      "name": "Hanoi",
+      "latitude": 21.0245,
+      "longitude": 105.84117,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1858"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q881"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1581130",
+          "url": "https://www.geonames.org/1581130"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1858",
+          "url": "https://www.wikidata.org/wiki/Q1858"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1858"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1566083/",
+      "name": "Ho Chi Minh City",
+      "latitude": 10.82302,
+      "longitude": 106.62965,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1854"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q881"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1566083",
+          "url": "https://www.geonames.org/1566083"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1854",
+          "url": "https://www.wikidata.org/wiki/Q1854"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1854"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1568574/",
+      "name": "Qui Nhon",
+      "latitude": 13.77648,
+      "longitude": 109.22367,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q36693"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q881"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1568574",
+          "url": "https://www.geonames.org/1568574"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36081",
+          "url": "https://www.wikidata.org/wiki/Q36081"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36081"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1584071/",
+      "name": "Ðà Lạt",
+      "latitude": 11.94646,
+      "longitude": 108.44193,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q881"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1584071",
+          "url": "https://www.geonames.org/1584071"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25281",
+          "url": "https://www.wikidata.org/wiki/Q25281"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25281"
+      }
+    }
+  ]
+}

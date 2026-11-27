@@ -1,0 +1,372 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q912",
+      "name": "Mali",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2453866",
+          "url": "https://www.geonames.org/2453866"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "ML"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "MLI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "466"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q912",
+          "url": "https://www.wikidata.org/wiki/Q912"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2453866/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q332113",
+      "name": "Kayes Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2455517",
+          "url": "https://www.geonames.org/2455517"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q332113",
+          "url": "https://www.wikidata.org/wiki/Q332113"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2455517/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2424657",
+      "name": "Taoudénit Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12070575",
+          "url": "https://www.geonames.org/12070575"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2424657",
+          "url": "https://www.wikidata.org/wiki/Q2424657"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12070575/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q287789",
+      "name": "Koulikoro Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2454532",
+          "url": "https://www.geonames.org/2454532"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q287789",
+          "url": "https://www.wikidata.org/wiki/Q287789"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2454532/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q461298",
+      "name": "Sikasso Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2451184",
+          "url": "https://www.geonames.org/2451184"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q461298",
+          "url": "https://www.wikidata.org/wiki/Q461298"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2451184/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q656845",
+      "name": "Ségou Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2451477",
+          "url": "https://www.geonames.org/2451477"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q656845",
+          "url": "https://www.wikidata.org/wiki/Q656845"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2451477/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q214155",
+      "name": "Mopti Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2453347",
+          "url": "https://www.geonames.org/2453347"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214155",
+          "url": "https://www.wikidata.org/wiki/Q214155"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2453347/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q339462",
+      "name": "Timbuktu Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2449066",
+          "url": "https://www.geonames.org/2449066"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q339462",
+          "url": "https://www.wikidata.org/wiki/Q339462"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2449066/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q332392",
+      "name": "Gao Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2457161",
+          "url": "https://www.geonames.org/2457161"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q332392",
+          "url": "https://www.wikidata.org/wiki/Q332392"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2457161/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q338988",
+      "name": "Kidal Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597449",
+          "url": "https://www.geonames.org/2597449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q338988",
+          "url": "https://www.wikidata.org/wiki/Q338988"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3455550",
+      "name": "Ménaka Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12070577",
+          "url": "https://www.geonames.org/12070577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3455550",
+          "url": "https://www.wikidata.org/wiki/Q3455550"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12070577/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3703",
+      "name": "Bamako",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q912"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2460594",
+          "url": "https://www.geonames.org/2460594"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ML-BKO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3703",
+          "url": "https://www.wikidata.org/wiki/Q3703"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2460594/"
+      }
+    }
+  ]
+}

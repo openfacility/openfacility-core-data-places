@@ -1,0 +1,1608 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q881",
+      "name": "Vietnam",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1562822",
+          "url": "https://www.geonames.org/1562822"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "VN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "VNM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "704"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q881",
+          "url": "https://www.wikidata.org/wiki/Q881"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1562822/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36409",
+      "name": "Lai Châu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1577954",
+          "url": "https://www.geonames.org/1577954"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36409",
+          "url": "https://www.wikidata.org/wiki/Q36409"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1577954/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36446",
+      "name": "Lào Cai",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494334",
+          "url": "https://www.geonames.org/13494334"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36446",
+          "url": "https://www.wikidata.org/wiki/Q36446"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494334/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36685",
+      "name": "Hà Giang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36685",
+          "url": "https://www.wikidata.org/wiki/Q36685"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36865",
+      "name": "Cao Bằng",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1586182",
+          "url": "https://www.geonames.org/1586182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36865",
+          "url": "https://www.wikidata.org/wiki/Q36865"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1586182/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33379",
+      "name": "Sơn La",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1567643",
+          "url": "https://www.geonames.org/1567643"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33379",
+          "url": "https://www.wikidata.org/wiki/Q33379"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1567643/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36349",
+      "name": "Yên Bái",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36349",
+          "url": "https://www.wikidata.org/wiki/Q36349"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q2332060",
+      "name": "Tuyên Quang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494365",
+          "url": "https://www.geonames.org/13494365"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2332060",
+          "url": "https://www.wikidata.org/wiki/Q2332060"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494365/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33403",
+      "name": "Lạng Sơn",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1576632",
+          "url": "https://www.geonames.org/1576632"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33403",
+          "url": "https://www.wikidata.org/wiki/Q33403"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1576632/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33396",
+      "name": "Quảng Ninh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1568758",
+          "url": "https://www.geonames.org/1568758"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33396",
+          "url": "https://www.wikidata.org/wiki/Q33396"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1568758/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36015",
+      "name": "Hòa Bình",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36015",
+          "url": "https://www.wikidata.org/wiki/Q36015"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36900",
+      "name": "Ninh Bình",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494348",
+          "url": "https://www.geonames.org/13494348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36900",
+          "url": "https://www.wikidata.org/wiki/Q36900"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494348/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36681",
+      "name": "Thái Bình",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36681",
+          "url": "https://www.wikidata.org/wiki/Q36681"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36512",
+      "name": "Thanh Hóa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1566165",
+          "url": "https://www.geonames.org/1566165"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36512",
+          "url": "https://www.wikidata.org/wiki/Q36512"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1566165/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36587",
+      "name": "Nghệ An",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1559969",
+          "url": "https://www.geonames.org/1559969"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36587",
+          "url": "https://www.wikidata.org/wiki/Q36587"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1559969/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33351",
+      "name": "Hà Tĩnh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1580700",
+          "url": "https://www.geonames.org/1580700"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33351",
+          "url": "https://www.wikidata.org/wiki/Q33351"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1580700/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q23533",
+      "name": "Quảng Bình",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23533",
+          "url": "https://www.wikidata.org/wiki/Q23533"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36579",
+      "name": "Quảng Trị",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494350",
+          "url": "https://www.geonames.org/13494350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36579",
+          "url": "https://www.wikidata.org/wiki/Q36579"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494350/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36399",
+      "name": "Huế",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1565033",
+          "url": "https://www.geonames.org/1565033"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36399",
+          "url": "https://www.wikidata.org/wiki/Q36399"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1565033/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33356",
+      "name": "Quảng Nam",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33356",
+          "url": "https://www.wikidata.org/wiki/Q33356"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36315",
+      "name": "Kon Tum",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36315",
+          "url": "https://www.wikidata.org/wiki/Q36315"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33304",
+      "name": "Quảng Ngãi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494352",
+          "url": "https://www.geonames.org/13494352"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33304",
+          "url": "https://www.wikidata.org/wiki/Q33304"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494352/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36662",
+      "name": "Gia Lai",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494353",
+          "url": "https://www.geonames.org/13494353"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36662",
+          "url": "https://www.wikidata.org/wiki/Q36662"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494353/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36693",
+      "name": "Bình Định",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36693",
+          "url": "https://www.wikidata.org/wiki/Q36693"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36725",
+      "name": "Phu Yen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36725",
+          "url": "https://www.wikidata.org/wiki/Q36725"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36690",
+      "name": "Đắk Lắk",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-33"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36690",
+          "url": "https://www.wikidata.org/wiki/Q36690"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33369",
+      "name": "Khánh Hòa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494354",
+          "url": "https://www.geonames.org/13494354"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33369",
+          "url": "https://www.wikidata.org/wiki/Q33369"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494354/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36721",
+      "name": "Lâm Đồng",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36721",
+          "url": "https://www.wikidata.org/wiki/Q36721"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36903",
+      "name": "Ninh Thuận",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-36"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36903",
+          "url": "https://www.wikidata.org/wiki/Q36903"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36608",
+      "name": "Tây Ninh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494359",
+          "url": "https://www.geonames.org/13494359"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-37"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36608",
+          "url": "https://www.wikidata.org/wiki/Q36608"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494359/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33271",
+      "name": "Đồng Nai",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-39"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33271",
+          "url": "https://www.wikidata.org/wiki/Q33271"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36869",
+      "name": "Bình Thuận",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-40"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36869",
+          "url": "https://www.wikidata.org/wiki/Q36869"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26573",
+      "name": "Long An",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26573",
+          "url": "https://www.wikidata.org/wiki/Q26573"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36874",
+      "name": "Bà Rịa-Vũng Tàu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36874",
+          "url": "https://www.wikidata.org/wiki/Q36874"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36592",
+      "name": "An Giang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494362",
+          "url": "https://www.geonames.org/13494362"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-44"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36592",
+          "url": "https://www.wikidata.org/wiki/Q36592"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494362/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36676",
+      "name": "Đồng Tháp",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36676",
+          "url": "https://www.wikidata.org/wiki/Q36676"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36666",
+      "name": "Tiền Giang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36666",
+          "url": "https://www.wikidata.org/wiki/Q36666"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36576",
+      "name": "Kiên Giang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-47"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36576",
+          "url": "https://www.wikidata.org/wiki/Q36576"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q7333405",
+      "name": "Vĩnh Long",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494361",
+          "url": "https://www.geonames.org/13494361"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-49"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7333405",
+          "url": "https://www.wikidata.org/wiki/Q7333405"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494361/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33366",
+      "name": "Bến Tre",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-50"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33366",
+          "url": "https://www.wikidata.org/wiki/Q33366"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36615",
+      "name": "Trà Vinh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-51"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36615",
+          "url": "https://www.wikidata.org/wiki/Q36615"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33272",
+      "name": "Sóc Trăng",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33272",
+          "url": "https://www.wikidata.org/wiki/Q33272"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36404",
+      "name": "Bắc Kạn",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-53"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36404",
+          "url": "https://www.wikidata.org/wiki/Q36404"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36367",
+      "name": "Bắc Giang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-54"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36367",
+          "url": "https://www.wikidata.org/wiki/Q36367"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36658",
+      "name": "Bạc Liêu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-55"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36658",
+          "url": "https://www.wikidata.org/wiki/Q36658"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33408",
+      "name": "Bắc Ninh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494344",
+          "url": "https://www.geonames.org/13494344"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-56"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33408",
+          "url": "https://www.wikidata.org/wiki/Q33408"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494344/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36866",
+      "name": "Bình Dương",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-57"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36866",
+          "url": "https://www.wikidata.org/wiki/Q36866"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36672",
+      "name": "Bình Phước",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-58"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36672",
+          "url": "https://www.wikidata.org/wiki/Q36672"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q33354",
+      "name": "Cà Mau",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494364",
+          "url": "https://www.geonames.org/13494364"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-59"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33354",
+          "url": "https://www.wikidata.org/wiki/Q33354"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494364/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36729",
+      "name": "Hải Dương",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-61"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36729",
+          "url": "https://www.wikidata.org/wiki/Q36729"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36413",
+      "name": "Hà Nam",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-63"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36413",
+          "url": "https://www.wikidata.org/wiki/Q36413"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36235",
+      "name": "Hưng Yên",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-66"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36235",
+          "url": "https://www.wikidata.org/wiki/Q36235"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36907",
+      "name": "Nam Định",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-67"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36907",
+          "url": "https://www.wikidata.org/wiki/Q36907"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36610",
+      "name": "Phú Thọ",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494345",
+          "url": "https://www.geonames.org/13494345"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-68"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36610",
+          "url": "https://www.wikidata.org/wiki/Q36610"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494345/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26575",
+      "name": "Thái Nguyên",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494335",
+          "url": "https://www.geonames.org/13494335"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-69"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26575",
+          "url": "https://www.wikidata.org/wiki/Q26575"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494335/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q27566",
+      "name": "Vĩnh Phúc",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-70"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27566",
+          "url": "https://www.wikidata.org/wiki/Q27566"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36955",
+      "name": "Điện Biên",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1905099",
+          "url": "https://www.geonames.org/1905099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36955",
+          "url": "https://www.wikidata.org/wiki/Q36955"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1905099/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36723",
+      "name": "Đắk Nông",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-72"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36723",
+          "url": "https://www.wikidata.org/wiki/Q36723"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36320",
+      "name": "Hậu Giang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-73"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36320",
+          "url": "https://www.wikidata.org/wiki/Q36320"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q216075",
+      "name": "Cần Thơ",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-CT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q216075",
+          "url": "https://www.wikidata.org/wiki/Q216075"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25282",
+      "name": "Da Nang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-DN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25282",
+          "url": "https://www.wikidata.org/wiki/Q25282"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1858",
+      "name": "Hanoi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1581129",
+          "url": "https://www.geonames.org/1581129"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-HN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1858",
+          "url": "https://www.wikidata.org/wiki/Q1858"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1581129/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q72818",
+      "name": "Haiphong",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494346",
+          "url": "https://www.geonames.org/13494346"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-HP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q72818",
+          "url": "https://www.wikidata.org/wiki/Q72818"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494346/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1854",
+      "name": "Ho Chi Minh City",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q881"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13494358",
+          "url": "https://www.geonames.org/13494358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "VN-SG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1854",
+          "url": "https://www.wikidata.org/wiki/Q1854"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/13494358/"
+      }
+    }
+  ]
+}

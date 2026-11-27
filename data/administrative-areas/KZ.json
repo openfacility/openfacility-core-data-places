@@ -1,0 +1,642 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q232",
+      "name": "Kazakhstan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1522867",
+          "url": "https://www.geonames.org/1522867"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "KZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "KAZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "398"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q232",
+          "url": "https://www.wikidata.org/wiki/Q232"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1522867/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q111279364",
+      "name": "Abai Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12510143",
+          "url": "https://www.geonames.org/12510143"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q111279364",
+          "url": "https://www.wikidata.org/wiki/Q111279364"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12510143/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485056",
+      "name": "Akmola Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1518003",
+          "url": "https://www.geonames.org/1518003"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485056",
+          "url": "https://www.wikidata.org/wiki/Q485056"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1518003/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485437",
+      "name": "Aktöbe Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:610688",
+          "url": "https://www.geonames.org/610688"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485437",
+          "url": "https://www.wikidata.org/wiki/Q485437"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/610688/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q186466",
+      "name": "Almaty Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1537162",
+          "url": "https://www.geonames.org/1537162"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q186466",
+          "url": "https://www.wikidata.org/wiki/Q186466"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1537162/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q427658",
+      "name": "Atyrau Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:609862",
+          "url": "https://www.geonames.org/609862"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q427658",
+          "url": "https://www.wikidata.org/wiki/Q427658"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/609862/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q486007",
+      "name": "West Kazakhstan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:607847",
+          "url": "https://www.geonames.org/607847"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q486007",
+          "url": "https://www.wikidata.org/wiki/Q486007"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/607847/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q486657",
+      "name": "Jambyl Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1524444",
+          "url": "https://www.geonames.org/1524444"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q486657",
+          "url": "https://www.wikidata.org/wiki/Q486657"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1524444/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q111281411",
+      "name": "Zhetisu Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12510144",
+          "url": "https://www.geonames.org/12510144"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-33"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q111281411",
+          "url": "https://www.wikidata.org/wiki/Q111281411"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12510144/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485429",
+      "name": "Karaganda Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1523401",
+          "url": "https://www.geonames.org/1523401"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485429",
+          "url": "https://www.wikidata.org/wiki/Q485429"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1523401/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485605",
+      "name": "Kostanay Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1521671",
+          "url": "https://www.geonames.org/1521671"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-39"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485605",
+          "url": "https://www.wikidata.org/wiki/Q485605"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1521671/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485322",
+      "name": "Kyzylorda Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1521406",
+          "url": "https://www.geonames.org/1521406"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485322",
+          "url": "https://www.wikidata.org/wiki/Q485322"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1521406/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q238931",
+      "name": "Mangystau Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:608879",
+          "url": "https://www.geonames.org/608879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-47"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q238931",
+          "url": "https://www.wikidata.org/wiki/Q238931"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/608879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q486144",
+      "name": "Pavlodar Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1520239",
+          "url": "https://www.geonames.org/1520239"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-55"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q486144",
+          "url": "https://www.wikidata.org/wiki/Q486144"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1520239/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485088",
+      "name": "North Kazakhstan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1519367",
+          "url": "https://www.geonames.org/1519367"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-59"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485088",
+          "url": "https://www.wikidata.org/wiki/Q485088"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1519367/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q815330",
+      "name": "Turkistan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1524787",
+          "url": "https://www.geonames.org/1524787"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-61"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q815330",
+          "url": "https://www.wikidata.org/wiki/Q815330"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1524787/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q111830286",
+      "name": "Ulytau Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12510145",
+          "url": "https://www.geonames.org/12510145"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-62"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q111830286",
+          "url": "https://www.wikidata.org/wiki/Q111830286"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/12510145/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q36156",
+      "name": "East Kazakhstan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1517381",
+          "url": "https://www.geonames.org/1517381"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-63"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36156",
+          "url": "https://www.wikidata.org/wiki/Q36156"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1517381/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1520",
+      "name": "Astana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1538317",
+          "url": "https://www.geonames.org/1538317"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1520",
+          "url": "https://www.wikidata.org/wiki/Q1520"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1538317/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q35493",
+      "name": "Almaty",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1526395",
+          "url": "https://www.geonames.org/1526395"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-75"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35493",
+          "url": "https://www.wikidata.org/wiki/Q35493"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1526395/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q485496",
+      "name": "Shymkent",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q232"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1537272",
+          "url": "https://www.geonames.org/1537272"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KZ-79"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q485496",
+          "url": "https://www.wikidata.org/wiki/Q485496"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1537272/"
+      }
+    }
+  ]
+}

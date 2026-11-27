@@ -1,0 +1,1354 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2272147/",
+      "name": "Alcobaça",
+      "latitude": 39.55223,
+      "longitude": -8.97749,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244512"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2272147",
+          "url": "https://www.geonames.org/2272147"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3344440",
+          "url": "https://www.wikidata.org/wiki/Q3344440"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3344440"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6930153/",
+      "name": "Alfragide",
+      "latitude": 38.73203,
+      "longitude": -9.2192,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6930153",
+          "url": "https://www.geonames.org/6930153"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1982948",
+          "url": "https://www.wikidata.org/wiki/Q1982948"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1982948"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2271961/",
+      "name": "Almada",
+      "latitude": 38.67902,
+      "longitude": -9.1569,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q274109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2271961",
+          "url": "https://www.geonames.org/2271961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31879307",
+          "url": "https://www.wikidata.org/wiki/Q31879307"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31879307"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2271772/",
+      "name": "Amadora",
+      "latitude": 38.75382,
+      "longitude": -9.23083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2271772",
+          "url": "https://www.geonames.org/2271772"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16489411",
+          "url": "https://www.wikidata.org/wiki/Q16489411"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16489411"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3373348/",
+      "name": "Angra do Heroísmo",
+      "latitude": 38.6539,
+      "longitude": -27.21839,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q25263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3373348",
+          "url": "https://www.geonames.org/3373348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49344318",
+          "url": "https://www.wikidata.org/wiki/Q49344318"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49344318"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742611/",
+      "name": "Aveiro",
+      "latitude": 40.64575,
+      "longitude": -8.64643,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q210527"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2742611",
+          "url": "https://www.geonames.org/2742611"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134913949",
+          "url": "https://www.wikidata.org/wiki/Q134913949"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134913949"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8011660/",
+      "name": "Barco",
+      "latitude": 40.17147,
+      "longitude": -7.6014,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q273529"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8011660",
+          "url": "https://www.geonames.org/8011660"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q807967",
+          "url": "https://www.wikidata.org/wiki/Q807967"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q807967"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2270813/",
+      "name": "Bobadela",
+      "latitude": 38.80774,
+      "longitude": -9.09925,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2270813",
+          "url": "https://www.geonames.org/2270813"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q31917267",
+          "url": "https://www.wikidata.org/wiki/Q31917267"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q31917267"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8013554/",
+      "name": "Bobadela",
+      "latitude": 41.7327,
+      "longitude": -7.61713,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q379372"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8013554",
+          "url": "https://www.geonames.org/8013554"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q172768",
+          "url": "https://www.wikidata.org/wiki/Q172768"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q172768"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742032/",
+      "name": "Braga",
+      "latitude": 41.5514,
+      "longitude": -8.42311,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q326203"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2742032",
+          "url": "https://www.geonames.org/2742032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3344946",
+          "url": "https://www.wikidata.org/wiki/Q3344946"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3344946"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742027/",
+      "name": "Bragança",
+      "latitude": 41.80716,
+      "longitude": -6.75898,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q373528"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2742027",
+          "url": "https://www.geonames.org/2742027"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49277300",
+          "url": "https://www.wikidata.org/wiki/Q49277300"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49277300"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2270339/",
+      "name": "Campo Grande",
+      "latitude": 38.75471,
+      "longitude": -9.16651,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2270339",
+          "url": "https://www.geonames.org/2270339"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2741583/",
+      "name": "Candoso",
+      "latitude": 41.42768,
+      "longitude": -8.32166,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q326203"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2741583",
+          "url": "https://www.geonames.org/2741583"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34789683",
+          "url": "https://www.wikidata.org/wiki/Q34789683"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34789683"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2741547/",
+      "name": "Cantanhede",
+      "latitude": 40.34671,
+      "longitude": -8.59419,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244517"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2741547",
+          "url": "https://www.geonames.org/2741547"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49281726",
+          "url": "https://www.wikidata.org/wiki/Q49281726"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49281726"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2270229/",
+      "name": "Caparica",
+      "latitude": 38.66179,
+      "longitude": -9.20032,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q274109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2270229",
+          "url": "https://www.geonames.org/2270229"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34789837",
+          "url": "https://www.wikidata.org/wiki/Q34789837"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34789837"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8013114/",
+      "name": "Caparica",
+      "latitude": 38.65372,
+      "longitude": -9.20464,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q274109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8013114",
+          "url": "https://www.geonames.org/8013114"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q631837",
+          "url": "https://www.wikidata.org/wiki/Q631837"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q631837"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2740637/",
+      "name": "Coimbra",
+      "latitude": 40.20686,
+      "longitude": -8.41996,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244517"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2740637",
+          "url": "https://www.geonames.org/2740637"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3348861",
+          "url": "https://www.wikidata.org/wiki/Q3348861"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3348861"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2734339/",
+      "name": "Coronado",
+      "latitude": 41.28544,
+      "longitude": -8.5632,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q322792"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2734339",
+          "url": "https://www.geonames.org/2734339"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2116898",
+          "url": "https://www.wikidata.org/wiki/Q2116898"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2116898"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7116497/",
+      "name": "Costa da Caparica",
+      "latitude": 38.64134,
+      "longitude": -9.23221,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q274109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7116497",
+          "url": "https://www.geonames.org/7116497"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2740313/",
+      "name": "Covilhã",
+      "latitude": 40.28106,
+      "longitude": -7.50504,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q273529"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2740313",
+          "url": "https://www.geonames.org/2740313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34797275",
+          "url": "https://www.wikidata.org/wiki/Q34797275"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34797275"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2268337/",
+      "name": "Faro",
+      "latitude": 37.2,
+      "longitude": -8.16667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244521"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2268337",
+          "url": "https://www.geonames.org/2268337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244521",
+          "url": "https://www.wikidata.org/wiki/Q244521"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q244521"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2268339/",
+      "name": "Faro",
+      "latitude": 37.01869,
+      "longitude": -7.92716,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244521"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2268339",
+          "url": "https://www.geonames.org/2268339"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3344655",
+          "url": "https://www.wikidata.org/wiki/Q3344655"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3344655"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2739590/",
+      "name": "Figueira da Foz",
+      "latitude": 40.15085,
+      "longitude": -8.86179,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244517"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2739590",
+          "url": "https://www.geonames.org/2739590"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134984001",
+          "url": "https://www.wikidata.org/wiki/Q134984001"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134984001"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267827/",
+      "name": "Funchal",
+      "latitude": 32.66568,
+      "longitude": -16.92547,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26253"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2267827",
+          "url": "https://www.geonames.org/2267827"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134983322",
+          "url": "https://www.wikidata.org/wiki/Q134983322"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134983322"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2738752/",
+      "name": "Guimarães",
+      "latitude": 41.44443,
+      "longitude": -8.29619,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q326203"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2738752",
+          "url": "https://www.geonames.org/2738752"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49283743",
+          "url": "https://www.wikidata.org/wiki/Q49283743"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49283743"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267095/",
+      "name": "Leiria",
+      "latitude": 39.74362,
+      "longitude": -8.80705,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244512"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2267095",
+          "url": "https://www.geonames.org/2267095"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3348464",
+          "url": "https://www.wikidata.org/wiki/Q3348464"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3348464"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/",
+      "name": "Lisbon",
+      "latitude": 38.72509,
+      "longitude": -9.1498,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2267057",
+          "url": "https://www.geonames.org/2267057"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q597",
+          "url": "https://www.wikidata.org/wiki/Q597"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q597"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2266961/",
+      "name": "Lourinhã",
+      "latitude": 39.24166,
+      "longitude": -9.31254,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2266961",
+          "url": "https://www.geonames.org/2266961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49286088",
+          "url": "https://www.wikidata.org/wiki/Q49286088"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49286088"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2266703/",
+      "name": "Marinha Grande",
+      "latitude": 39.74769,
+      "longitude": -8.93228,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244512"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2266703",
+          "url": "https://www.geonames.org/2266703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49286541",
+          "url": "https://www.wikidata.org/wiki/Q49286541"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49286541"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2737824/",
+      "name": "Matosinhos",
+      "latitude": 41.18207,
+      "longitude": -8.68908,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q322792"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2737824",
+          "url": "https://www.geonames.org/2737824"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3349324",
+          "url": "https://www.wikidata.org/wiki/Q3349324"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3349324"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2265494/",
+      "name": "Nossa Senhora do Monte",
+      "latitude": 32.66667,
+      "longitude": -16.9,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q26253"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2265494",
+          "url": "https://www.geonames.org/2265494"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1179064",
+          "url": "https://www.wikidata.org/wiki/Q1179064"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1179064"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2265464/",
+      "name": "Oeiras",
+      "latitude": 38.69105,
+      "longitude": -9.31085,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2265464",
+          "url": "https://www.geonames.org/2265464"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134021690",
+          "url": "https://www.wikidata.org/wiki/Q134021690"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q134021690"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2736680/",
+      "name": "Paranhos",
+      "latitude": 41.17289,
+      "longitude": -8.59931,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q322792"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2736680",
+          "url": "https://www.geonames.org/2736680"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1973541",
+          "url": "https://www.wikidata.org/wiki/Q1973541"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1973541"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2264923/",
+      "name": "Peniche",
+      "latitude": 39.3558,
+      "longitude": -9.38112,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q244512"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2264923",
+          "url": "https://www.geonames.org/2264923"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49360358",
+          "url": "https://www.wikidata.org/wiki/Q49360358"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49360358"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6941014/",
+      "name": "Ponta Delgada",
+      "latitude": 37.73952,
+      "longitude": -25.66874,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q25263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6941014",
+          "url": "https://www.geonames.org/6941014"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49278070",
+          "url": "https://www.wikidata.org/wiki/Q49278070"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49278070"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2735943/",
+      "name": "Porto",
+      "latitude": 41.1485,
+      "longitude": -8.61097,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q322792"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2735943",
+          "url": "https://www.geonames.org/2735943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33707919",
+          "url": "https://www.wikidata.org/wiki/Q33707919"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33707919"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6458924/",
+      "name": "Porto",
+      "latitude": 41.15556,
+      "longitude": -8.62672,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q322792"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6458924",
+          "url": "https://www.geonames.org/6458924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36433",
+          "url": "https://www.wikidata.org/wiki/Q36433"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36433"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2264403/",
+      "name": "Porto Salvo",
+      "latitude": 38.72293,
+      "longitude": -9.30473,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2264403",
+          "url": "https://www.geonames.org/2264403"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49362022",
+          "url": "https://www.wikidata.org/wiki/Q49362022"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49362022"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2263667/",
+      "name": "Sacavém",
+      "latitude": 38.79202,
+      "longitude": -9.10801,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q207199"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2263667",
+          "url": "https://www.geonames.org/2263667"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49364896",
+          "url": "https://www.wikidata.org/wiki/Q49364896"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49364896"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2262963/",
+      "name": "Setúbal",
+      "latitude": 38.5244,
+      "longitude": -8.8882,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q274109"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2262963",
+          "url": "https://www.geonames.org/2262963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3344648",
+          "url": "https://www.wikidata.org/wiki/Q3344648"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3344648"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2733269/",
+      "name": "Vairão",
+      "latitude": 41.3329,
+      "longitude": -8.66657,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q322792"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2733269",
+          "url": "https://www.geonames.org/2733269"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2732438/",
+      "name": "Vila Real",
+      "latitude": 41.3001,
+      "longitude": -7.7432,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q379372"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2732438",
+          "url": "https://www.geonames.org/2732438"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49278400",
+          "url": "https://www.wikidata.org/wiki/Q49278400"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49278400"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2268406/",
+      "name": "Évora",
+      "latitude": 38.56587,
+      "longitude": -7.90405,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q274118"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q45"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2268406",
+          "url": "https://www.geonames.org/2268406"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3349362",
+          "url": "https://www.wikidata.org/wiki/Q3349362"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3349362"
+      }
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1678836/",
+      "name": "Chiayi City",
+      "latitude": 23.47917,
+      "longitude": 120.44889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1678836",
+          "url": "https://www.geonames.org/1678836"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1667982/",
+      "name": "Danshui",
+      "latitude": 25.17196,
+      "longitude": 121.4429,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1867"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1667982",
+          "url": "https://www.geonames.org/1667982"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q570509",
+          "url": "https://www.wikidata.org/wiki/Q570509"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q570509"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1675151/",
+      "name": "Hsinchu",
+      "latitude": 24.80361,
+      "longitude": 120.96861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1675151",
+          "url": "https://www.geonames.org/1675151"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q249994",
+          "url": "https://www.wikidata.org/wiki/Q249994"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q249994"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1674504/",
+      "name": "Hualien City",
+      "latitude": 23.97694,
+      "longitude": 121.60444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1674504",
+          "url": "https://www.geonames.org/1674504"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q713310",
+          "url": "https://www.wikidata.org/wiki/Q713310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q713310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1673820/",
+      "name": "Kaohsiung",
+      "latitude": 22.61626,
+      "longitude": 120.31333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q181557"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1673820",
+          "url": "https://www.geonames.org/1673820"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181557",
+          "url": "https://www.wikidata.org/wiki/Q181557"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q181557"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1678228/",
+      "name": "Keelung",
+      "latitude": 25.13089,
+      "longitude": 121.74094,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1678228",
+          "url": "https://www.geonames.org/1678228"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1671971/",
+      "name": "Miaoli",
+      "latitude": 24.56427,
+      "longitude": 120.82367,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1671971",
+          "url": "https://www.geonames.org/1671971"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q701651",
+          "url": "https://www.wikidata.org/wiki/Q701651"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q701651"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1671913/",
+      "name": "Minxiong",
+      "latitude": 23.55606,
+      "longitude": 120.43047,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1671913",
+          "url": "https://www.geonames.org/1671913"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12908892/",
+      "name": "New Taipei City",
+      "latitude": 25.06199,
+      "longitude": 121.45703,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1867"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12908892",
+          "url": "https://www.geonames.org/12908892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q244898",
+          "url": "https://www.wikidata.org/wiki/Q244898"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q244898"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668399/",
+      "name": "Taichung",
+      "latitude": 24.1469,
+      "longitude": 120.6839,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1668399",
+          "url": "https://www.geonames.org/1668399"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280784",
+          "url": "https://www.wikidata.org/wiki/Q49280784"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280784"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668355/",
+      "name": "Tainan",
+      "latitude": 22.99083,
+      "longitude": 120.21333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1668355",
+          "url": "https://www.geonames.org/1668355"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q140631",
+          "url": "https://www.wikidata.org/wiki/Q140631"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q140631"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668341/",
+      "name": "Taipei",
+      "latitude": 25.05306,
+      "longitude": 121.52639,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1668341",
+          "url": "https://www.geonames.org/1668341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1867",
+          "url": "https://www.wikidata.org/wiki/Q1867"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1867"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1667900/",
+      "name": "Taoyuan",
+      "latitude": 24.895,
+      "longitude": 121.24611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1667900",
+          "url": "https://www.geonames.org/1667900"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q115256",
+          "url": "https://www.wikidata.org/wiki/Q115256"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q115256"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6696918/",
+      "name": "Taoyuan",
+      "latitude": 24.99368,
+      "longitude": 121.29696,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6696918",
+          "url": "https://www.geonames.org/6696918"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q715975",
+          "url": "https://www.wikidata.org/wiki/Q715975"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q715975"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1674199/",
+      "name": "Yilan",
+      "latitude": 24.757,
+      "longitude": 121.753,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q865"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1674199",
+          "url": "https://www.geonames.org/1674199"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q680842",
+          "url": "https://www.wikidata.org/wiki/Q680842"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q680842"
+      }
+    }
+  ]
+}

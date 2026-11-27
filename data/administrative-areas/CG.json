@@ -1,0 +1,372 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q971",
+      "name": "Republic of the Congo",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2260494",
+          "url": "https://www.geonames.org/2260494"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "COG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "178"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q971",
+          "url": "https://www.wikidata.org/wiki/Q971"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2260494/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q827015",
+      "name": "Bouenza Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2260668",
+          "url": "https://www.geonames.org/2260668"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q827015",
+          "url": "https://www.wikidata.org/wiki/Q827015"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2260668/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q864647",
+      "name": "Pool Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2255404",
+          "url": "https://www.geonames.org/2255404"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q864647",
+          "url": "https://www.wikidata.org/wiki/Q864647"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2255404/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q775410",
+      "name": "Sangha Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2255329",
+          "url": "https://www.geonames.org/2255329"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q775410",
+          "url": "https://www.wikidata.org/wiki/Q775410"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2255329/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q765370",
+      "name": "Plateaux Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2255422",
+          "url": "https://www.geonames.org/2255422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q765370",
+          "url": "https://www.wikidata.org/wiki/Q765370"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2255422/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q125711",
+      "name": "Cuvette-Ouest Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2593118",
+          "url": "https://www.geonames.org/2593118"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q125711",
+          "url": "https://www.wikidata.org/wiki/Q125711"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2593118/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q7208306",
+      "name": "Pointe-Noire District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7280295",
+          "url": "https://www.geonames.org/7280295"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7208306",
+          "url": "https://www.wikidata.org/wiki/Q7208306"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7280295/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q862753",
+      "name": "Lékoumou Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2258534",
+          "url": "https://www.geonames.org/2258534"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q862753",
+          "url": "https://www.wikidata.org/wiki/Q862753"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2258534/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q855327",
+      "name": "Kouilou Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2258738",
+          "url": "https://www.geonames.org/2258738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q855327",
+          "url": "https://www.wikidata.org/wiki/Q855327"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2258738/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q863554",
+      "name": "Likouala Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2258431",
+          "url": "https://www.geonames.org/2258431"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q863554",
+          "url": "https://www.wikidata.org/wiki/Q863554"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2258431/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q780884",
+      "name": "Cuvette Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2260487",
+          "url": "https://www.geonames.org/2260487"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q780884",
+          "url": "https://www.wikidata.org/wiki/Q780884"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2260487/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q969317",
+      "name": "Niari Department",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q971"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2256175",
+          "url": "https://www.geonames.org/2256175"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CG-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q969317",
+          "url": "https://www.wikidata.org/wiki/Q969317"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2256175/"
+      }
+    }
+  ]
+}

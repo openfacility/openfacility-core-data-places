@@ -1,0 +1,372 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q842",
+      "name": "Oman",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:286963",
+          "url": "https://www.geonames.org/286963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "OM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "OMN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "512"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q842",
+          "url": "https://www.wikidata.org/wiki/Q842"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/286963/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4703565",
+      "name": "Al Batinah South Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411736",
+          "url": "https://www.geonames.org/411736"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-BJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4703565",
+          "url": "https://www.wikidata.org/wiki/Q4703565"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411736/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4703564",
+      "name": "Al Batinah North Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8394434",
+          "url": "https://www.geonames.org/8394434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-BS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4703564",
+          "url": "https://www.wikidata.org/wiki/Q4703564"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8394434/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q852039",
+      "name": "Al Buraimi Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7110710",
+          "url": "https://www.geonames.org/7110710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-BU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q852039",
+          "url": "https://www.wikidata.org/wiki/Q852039"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7110710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q792550",
+      "name": "Ad Dakhiliyah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411735",
+          "url": "https://www.geonames.org/411735"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-DA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q792550",
+          "url": "https://www.wikidata.org/wiki/Q792550"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411735/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q544762",
+      "name": "Muscat Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411740",
+          "url": "https://www.geonames.org/411740"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q544762",
+          "url": "https://www.wikidata.org/wiki/Q544762"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411740/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q372144",
+      "name": "Musandam Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411741",
+          "url": "https://www.geonames.org/411741"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-MU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q372144",
+          "url": "https://www.wikidata.org/wiki/Q372144"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411741/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4501894",
+      "name": "Ash Sharqiyah South Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411738",
+          "url": "https://www.geonames.org/411738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-SJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4501894",
+          "url": "https://www.wikidata.org/wiki/Q4501894"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411738/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q4501876",
+      "name": "Ash Sharqiyah North Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8394433",
+          "url": "https://www.geonames.org/8394433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-SS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4501876",
+          "url": "https://www.wikidata.org/wiki/Q4501876"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8394433/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q958518",
+      "name": "Al Wusta Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411737",
+          "url": "https://www.geonames.org/411737"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-WU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q958518",
+          "url": "https://www.wikidata.org/wiki/Q958518"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411737/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1468596",
+      "name": "Ad Dhahirah Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411739",
+          "url": "https://www.geonames.org/411739"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-ZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1468596",
+          "url": "https://www.wikidata.org/wiki/Q1468596"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411739/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1207752",
+      "name": "Dhofar Governorate",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q842"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:411742",
+          "url": "https://www.geonames.org/411742"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "OM-ZU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1207752",
+          "url": "https://www.wikidata.org/wiki/Q1207752"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/411742/"
+      }
+    }
+  ]
+}

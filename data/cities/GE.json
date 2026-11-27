@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/614455/",
+      "name": "Gori",
+      "latitude": 41.98532,
+      "longitude": 44.1129,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q200047"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q230"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:614455",
+          "url": "https://www.geonames.org/614455"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19583",
+          "url": "https://www.wikidata.org/wiki/Q19583"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q19583"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/611717/",
+      "name": "Tbilisi",
+      "latitude": 41.69143,
+      "longitude": 44.83412,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q994"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q230"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:611717",
+          "url": "https://www.geonames.org/611717"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q994",
+          "url": "https://www.wikidata.org/wiki/Q994"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q994"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1283562/",
+      "name": "Butwāl",
+      "latitude": 27.69121,
+      "longitude": 83.45251,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q25104014"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q837"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1283562",
+          "url": "https://www.geonames.org/1283562"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11283",
+          "url": "https://www.wikidata.org/wiki/Q11283"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11283"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1283240/",
+      "name": "Kathmandu",
+      "latitude": 27.70169,
+      "longitude": 85.3206,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q25104015"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q837"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1283240",
+          "url": "https://www.geonames.org/1283240"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3037",
+          "url": "https://www.wikidata.org/wiki/Q3037"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3037"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1283621/",
+      "name": "Siddharthanagar",
+      "latitude": 27.5,
+      "longitude": 83.45,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q25104014"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q837"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1283621",
+          "url": "https://www.geonames.org/1283621"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1530936",
+          "url": "https://www.wikidata.org/wiki/Q1530936"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1530936"
+      }
+    }
+  ]
+}

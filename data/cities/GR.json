@@ -1,0 +1,732 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6692232/",
+      "name": "Agia Paraskevi",
+      "latitude": 39.14231,
+      "longitude": 23.42508,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q166919"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6692232",
+          "url": "https://www.geonames.org/6692232"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264194/",
+      "name": "Agía Paraskeví",
+      "latitude": 38.01667,
+      "longitude": 23.83333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q758056"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:264194",
+          "url": "https://www.geonames.org/264194"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q393594",
+          "url": "https://www.wikidata.org/wiki/Q393594"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q393594"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/736928/",
+      "name": "Alexandroupoli",
+      "latitude": 40.84995,
+      "longitude": 25.87644,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q171314"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:736928",
+          "url": "https://www.geonames.org/736928"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190847",
+          "url": "https://www.wikidata.org/wiki/Q190847"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q190847"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/",
+      "name": "Athens",
+      "latitude": 37.98376,
+      "longitude": 23.72784,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q758056"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:264371",
+          "url": "https://www.geonames.org/264371"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1524",
+          "url": "https://www.wikidata.org/wiki/Q1524"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1524"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/260114/",
+      "name": "Chaniá",
+      "latitude": 35.51124,
+      "longitude": 24.02921,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1267522"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:260114",
+          "url": "https://www.geonames.org/260114"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182299",
+          "url": "https://www.wikidata.org/wiki/Q182299"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q182299"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/261779/",
+      "name": "Ioánnina",
+      "latitude": 39.66341,
+      "longitude": 20.85187,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q180484"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:261779",
+          "url": "https://www.geonames.org/261779"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183199",
+          "url": "https://www.wikidata.org/wiki/Q183199"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q183199"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/261745/",
+      "name": "Irákleion",
+      "latitude": 35.32787,
+      "longitude": 25.14341,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1267522"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:261745",
+          "url": "https://www.geonames.org/261745"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q160544",
+          "url": "https://www.wikidata.org/wiki/Q160544"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q160544"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/260989/",
+      "name": "Kardítsa",
+      "latitude": 39.36485,
+      "longitude": 21.92191,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q166919"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:260989",
+          "url": "https://www.geonames.org/260989"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214212",
+          "url": "https://www.wikidata.org/wiki/Q214212"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q214212"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/735861/",
+      "name": "Kavála",
+      "latitude": 40.93959,
+      "longitude": 24.40687,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q171314"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:735861",
+          "url": "https://www.geonames.org/735861"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187352",
+          "url": "https://www.wikidata.org/wiki/Q187352"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q187352"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/735640/",
+      "name": "Komotini",
+      "latitude": 41.11917,
+      "longitude": 25.40535,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q171314"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:735640",
+          "url": "https://www.geonames.org/735640"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q208403",
+          "url": "https://www.wikidata.org/wiki/Q208403"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q208403"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/735563/",
+      "name": "Kozáni",
+      "latitude": 40.29931,
+      "longitude": 21.78984,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q165408"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:735563",
+          "url": "https://www.geonames.org/735563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180176",
+          "url": "https://www.wikidata.org/wiki/Q180176"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q180176"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/258576/",
+      "name": "Lárisa",
+      "latitude": 39.62847,
+      "longitude": 22.42112,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q166919"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:258576",
+          "url": "https://www.geonames.org/258576"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178405",
+          "url": "https://www.wikidata.org/wiki/Q178405"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q178405"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/265243/",
+      "name": "Marousi",
+      "latitude": 38.05,
+      "longitude": 23.8,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q758056"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:265243",
+          "url": "https://www.geonames.org/265243"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q992348",
+          "url": "https://www.wikidata.org/wiki/Q992348"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q992348"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/255274/",
+      "name": "Piraeus",
+      "latitude": 37.94203,
+      "longitude": 23.64619,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q758056"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:255274",
+          "url": "https://www.geonames.org/255274"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q58976",
+          "url": "https://www.wikidata.org/wiki/Q58976"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q58976"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/255683/",
+      "name": "Pátra",
+      "latitude": 38.2462,
+      "longitude": 21.73508,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q170291"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:255683",
+          "url": "https://www.geonames.org/255683"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133123",
+          "url": "https://www.wikidata.org/wiki/Q133123"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q133123"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/254352/",
+      "name": "Rethymno",
+      "latitude": 35.36555,
+      "longitude": 24.48232,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1267522"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:254352",
+          "url": "https://www.geonames.org/254352"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200908",
+          "url": "https://www.wikidata.org/wiki/Q200908"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200908"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/254315/",
+      "name": "Río",
+      "latitude": 38.29558,
+      "longitude": 21.78504,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q170291"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:254315",
+          "url": "https://www.geonames.org/254315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1852722",
+          "url": "https://www.wikidata.org/wiki/Q1852722"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1852722"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734284/",
+      "name": "Síndos",
+      "latitude": 40.67045,
+      "longitude": 22.80545,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17152"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:734284",
+          "url": "https://www.geonames.org/734284"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3392954",
+          "url": "https://www.wikidata.org/wiki/Q3392954"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3392954"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734077/",
+      "name": "Thessaloníki",
+      "latitude": 40.64072,
+      "longitude": 22.93493,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17152"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:734077",
+          "url": "https://www.geonames.org/734077"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17151",
+          "url": "https://www.wikidata.org/wiki/Q17151"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q17151"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734080/",
+      "name": "Thérmi",
+      "latitude": 40.54712,
+      "longitude": 23.01967,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17152"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:734080",
+          "url": "https://www.geonames.org/734080"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2072599",
+          "url": "https://www.wikidata.org/wiki/Q2072599"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2072599"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/251833/",
+      "name": "Volos",
+      "latitude": 39.36923,
+      "longitude": 22.94769,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q166919"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:251833",
+          "url": "https://www.geonames.org/251833"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q200036",
+          "url": "https://www.wikidata.org/wiki/Q200036"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q200036"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/733840/",
+      "name": "Xánthi",
+      "latitude": 41.13488,
+      "longitude": 24.888,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q171314"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:733840",
+          "url": "https://www.geonames.org/733840"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210296",
+          "url": "https://www.wikidata.org/wiki/Q210296"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210296"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8358544/",
+      "name": "Zográfos",
+      "latitude": 37.97574,
+      "longitude": 23.76911,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q758056"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q41"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8358544",
+          "url": "https://www.geonames.org/8358544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q218375",
+          "url": "https://www.wikidata.org/wiki/Q218375"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q218375"
+      }
+    }
+  ]
+}

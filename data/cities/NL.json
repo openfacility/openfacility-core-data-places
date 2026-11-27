@@ -1,0 +1,1916 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759887/",
+      "name": "Almelo",
+      "latitude": 52.35667,
+      "longitude": 6.6625,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q773"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759887",
+          "url": "https://www.geonames.org/2759887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33421017",
+          "url": "https://www.wikidata.org/wiki/Q33421017"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33421017"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759821/",
+      "name": "Amersfoort",
+      "latitude": 52.155,
+      "longitude": 5.3875,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q776"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759821",
+          "url": "https://www.geonames.org/2759821"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33421377",
+          "url": "https://www.wikidata.org/wiki/Q33421377"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33421377"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/",
+      "name": "Amsterdam",
+      "latitude": 52.37403,
+      "longitude": 4.88969,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759794",
+          "url": "https://www.geonames.org/2759794"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q727",
+          "url": "https://www.wikidata.org/wiki/Q727"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q727"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759706/",
+      "name": "Apeldoorn",
+      "latitude": 52.21,
+      "longitude": 5.96944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q775"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759706",
+          "url": "https://www.geonames.org/2759706"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3018561",
+          "url": "https://www.wikidata.org/wiki/Q3018561"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3018561"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759661/",
+      "name": "Arnhem",
+      "latitude": 51.98,
+      "longitude": 5.91111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q775"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759661",
+          "url": "https://www.geonames.org/2759661"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1310",
+          "url": "https://www.wikidata.org/wiki/Q1310"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1310"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759350/",
+      "name": "Beek",
+      "latitude": 50.94083,
+      "longitude": 5.79722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759350",
+          "url": "https://www.geonames.org/2759350"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3972033",
+          "url": "https://www.wikidata.org/wiki/Q3972033"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3972033"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759145/",
+      "name": "Bergen op Zoom",
+      "latitude": 51.495,
+      "longitude": 4.29167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2759145",
+          "url": "https://www.geonames.org/2759145"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192508",
+          "url": "https://www.wikidata.org/wiki/Q192508"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q192508"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2758927/",
+      "name": "Bilthoven",
+      "latitude": 52.13,
+      "longitude": 5.20139,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q776"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2758927",
+          "url": "https://www.geonames.org/2758927"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1075656",
+          "url": "https://www.wikidata.org/wiki/Q1075656"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1075656"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2758462/",
+      "name": "Boxmeer",
+      "latitude": 51.64667,
+      "longitude": 5.94722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2758462",
+          "url": "https://www.geonames.org/2758462"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12012490",
+          "url": "https://www.wikidata.org/wiki/Q12012490"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q12012490"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2758401/",
+      "name": "Breda",
+      "latitude": 51.58656,
+      "longitude": 4.77596,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2758401",
+          "url": "https://www.geonames.org/2758401"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40844",
+          "url": "https://www.wikidata.org/wiki/Q40844"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q40844"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2758106/",
+      "name": "Bunnik",
+      "latitude": 52.06667,
+      "longitude": 5.19861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q776"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2758106",
+          "url": "https://www.geonames.org/2758106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q937679",
+          "url": "https://www.wikidata.org/wiki/Q937679"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q937679"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2757874/",
+      "name": "Cuijk",
+      "latitude": 51.73083,
+      "longitude": 5.87917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2757874",
+          "url": "https://www.geonames.org/2757874"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9827",
+          "url": "https://www.wikidata.org/wiki/Q9827"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9827"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2757783/",
+      "name": "De Bilt",
+      "latitude": 52.11,
+      "longitude": 5.18056,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q776"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2757783",
+          "url": "https://www.geonames.org/2757783"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13415826",
+          "url": "https://www.wikidata.org/wiki/Q13415826"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13415826"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2757345/",
+      "name": "Delft",
+      "latitude": 52.00667,
+      "longitude": 4.35556,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2757345",
+          "url": "https://www.geonames.org/2757345"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q690",
+          "url": "https://www.wikidata.org/wiki/Q690"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q690"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2757244/",
+      "name": "Den Burg",
+      "latitude": 53.05417,
+      "longitude": 4.79722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2757244",
+          "url": "https://www.geonames.org/2757244"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q599417",
+          "url": "https://www.wikidata.org/wiki/Q599417"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q599417"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756987/",
+      "name": "Deventer",
+      "latitude": 52.255,
+      "longitude": 6.16389,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q773"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2756987",
+          "url": "https://www.geonames.org/2756987"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26296883",
+          "url": "https://www.wikidata.org/wiki/Q26296883"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q26296883"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756429/",
+      "name": "Ede",
+      "latitude": 52.03333,
+      "longitude": 5.65833,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q775"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2756429",
+          "url": "https://www.geonames.org/2756429"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2473978",
+          "url": "https://www.wikidata.org/wiki/Q2473978"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2473978"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756253/",
+      "name": "Eindhoven",
+      "latitude": 51.44083,
+      "longitude": 5.47778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2756253",
+          "url": "https://www.geonames.org/2756253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9832",
+          "url": "https://www.wikidata.org/wiki/Q9832"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9832"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756136/",
+      "name": "Emmen",
+      "latitude": 52.77917,
+      "longitude": 6.90694,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q772"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2756136",
+          "url": "https://www.geonames.org/2756136"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6807568",
+          "url": "https://www.wikidata.org/wiki/Q6807568"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6807568"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756071/",
+      "name": "Enschede",
+      "latitude": 52.21833,
+      "longitude": 6.89583,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q773"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2756071",
+          "url": "https://www.geonames.org/2756071"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10002",
+          "url": "https://www.wikidata.org/wiki/Q10002"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10002"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2755616/",
+      "name": "Geleen",
+      "latitude": 50.97417,
+      "longitude": 5.82917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755616",
+          "url": "https://www.geonames.org/2755616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q73570",
+          "url": "https://www.wikidata.org/wiki/Q73570"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q73570"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2755434/",
+      "name": "Gorinchem",
+      "latitude": 51.83652,
+      "longitude": 4.97243,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755434",
+          "url": "https://www.geonames.org/2755434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33439227",
+          "url": "https://www.wikidata.org/wiki/Q33439227"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33439227"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2755251/",
+      "name": "Groningen",
+      "latitude": 53.21917,
+      "longitude": 6.56667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q752"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755251",
+          "url": "https://www.geonames.org/2755251"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q749",
+          "url": "https://www.wikidata.org/wiki/Q749"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q749"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2755003/",
+      "name": "Haarlem",
+      "latitude": 52.38084,
+      "longitude": 4.63683,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755003",
+          "url": "https://www.geonames.org/2755003"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9920",
+          "url": "https://www.wikidata.org/wiki/Q9920"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9920"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2754841/",
+      "name": "Haren",
+      "latitude": 53.17209,
+      "longitude": 6.60931,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q752"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2754841",
+          "url": "https://www.geonames.org/2754841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33443174",
+          "url": "https://www.wikidata.org/wiki/Q33443174"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33443174"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2754692/",
+      "name": "Heemstede",
+      "latitude": 52.34992,
+      "longitude": 4.62301,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2754692",
+          "url": "https://www.geonames.org/2754692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9928",
+          "url": "https://www.wikidata.org/wiki/Q9928"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9928"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2754652/",
+      "name": "Heerlen",
+      "latitude": 50.88365,
+      "longitude": 5.98154,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2754652",
+          "url": "https://www.geonames.org/2754652"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33444227",
+          "url": "https://www.wikidata.org/wiki/Q33444227"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33444227"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2753376/",
+      "name": "IJmuiden",
+      "latitude": 52.4603,
+      "longitude": 4.61048,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2753376",
+          "url": "https://www.geonames.org/2753376"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q282461",
+          "url": "https://www.wikidata.org/wiki/Q282461"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q282461"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751980/",
+      "name": "Landsmeer",
+      "latitude": 52.43083,
+      "longitude": 4.91528,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751980",
+          "url": "https://www.geonames.org/2751980"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15898764",
+          "url": "https://www.wikidata.org/wiki/Q15898764"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15898764"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751792/",
+      "name": "Leeuwarden",
+      "latitude": 53.20271,
+      "longitude": 5.80973,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q770"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751792",
+          "url": "https://www.geonames.org/2751792"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25390",
+          "url": "https://www.wikidata.org/wiki/Q25390"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q25390"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751773/",
+      "name": "Leiden",
+      "latitude": 52.15833,
+      "longitude": 4.49306,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751773",
+          "url": "https://www.geonames.org/2751773"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43631",
+          "url": "https://www.wikidata.org/wiki/Q43631"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q43631"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751738/",
+      "name": "Lelystad",
+      "latitude": 52.50833,
+      "longitude": 5.475,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q707"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751738",
+          "url": "https://www.geonames.org/2751738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280656",
+          "url": "https://www.wikidata.org/wiki/Q49280656"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280656"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751547/",
+      "name": "Lisse",
+      "latitude": 52.26,
+      "longitude": 4.55694,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751547",
+          "url": "https://www.geonames.org/2751547"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q332730",
+          "url": "https://www.wikidata.org/wiki/Q332730"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q332730"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751283/",
+      "name": "Maastricht",
+      "latitude": 50.84833,
+      "longitude": 5.68889,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751283",
+          "url": "https://www.geonames.org/2751283"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1309",
+          "url": "https://www.wikidata.org/wiki/Q1309"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1309"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751282/",
+      "name": "Maastricht Municipality",
+      "latitude": 50.85,
+      "longitude": 5.7,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751282",
+          "url": "https://www.geonames.org/2751282"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1309",
+          "url": "https://www.wikidata.org/wiki/Q1309"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1309"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2750325/",
+      "name": "Nieuwegein",
+      "latitude": 52.02917,
+      "longitude": 5.08056,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q776"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2750325",
+          "url": "https://www.geonames.org/2750325"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q10050",
+          "url": "https://www.wikidata.org/wiki/Q10050"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q10050"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2750053/",
+      "name": "Nijmegen",
+      "latitude": 51.8425,
+      "longitude": 5.85278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q775"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2750053",
+          "url": "https://www.geonames.org/2750053"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13188714",
+          "url": "https://www.wikidata.org/wiki/Q13188714"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13188714"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2749812/",
+      "name": "Noordwijk-Binnen",
+      "latitude": 52.234,
+      "longitude": 4.44474,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2749812",
+          "url": "https://www.geonames.org/2749812"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33467683",
+          "url": "https://www.wikidata.org/wiki/Q33467683"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33467683"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2749234/",
+      "name": "Oss",
+      "latitude": 51.765,
+      "longitude": 5.51806,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2749234",
+          "url": "https://www.geonames.org/2749234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13971034",
+          "url": "https://www.wikidata.org/wiki/Q13971034"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13971034"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2749203/",
+      "name": "Otterlo",
+      "latitude": 52.1,
+      "longitude": 5.77222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q775"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2749203",
+          "url": "https://www.geonames.org/2749203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1507955",
+          "url": "https://www.wikidata.org/wiki/Q1507955"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1507955"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2749182/",
+      "name": "Oud-Beijerland",
+      "latitude": 51.82417,
+      "longitude": 4.4125,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2749182",
+          "url": "https://www.geonames.org/2749182"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2748631/",
+      "name": "Petten",
+      "latitude": 52.76667,
+      "longitude": 4.66111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2748631",
+          "url": "https://www.geonames.org/2748631"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q446232",
+          "url": "https://www.wikidata.org/wiki/Q446232"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q446232"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2748076/",
+      "name": "Rijswijk",
+      "latitude": 52.03634,
+      "longitude": 4.32501,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2748076",
+          "url": "https://www.geonames.org/2748076"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q506745",
+          "url": "https://www.wikidata.org/wiki/Q506745"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q506745"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747891/",
+      "name": "Rotterdam",
+      "latitude": 51.9225,
+      "longitude": 4.47917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2747891",
+          "url": "https://www.geonames.org/2747891"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34370",
+          "url": "https://www.wikidata.org/wiki/Q34370"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q34370"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747751/",
+      "name": "Sassenheim",
+      "latitude": 52.225,
+      "longitude": 4.52222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2747751",
+          "url": "https://www.geonames.org/2747751"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1615386",
+          "url": "https://www.wikidata.org/wiki/Q1615386"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1615386"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10173838/",
+      "name": "Schiphol-Rijk",
+      "latitude": 52.28446,
+      "longitude": 4.75838,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:10173838",
+          "url": "https://www.geonames.org/10173838"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1614044",
+          "url": "https://www.wikidata.org/wiki/Q1614044"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1614044"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747203/",
+      "name": "Sittard",
+      "latitude": 50.99833,
+      "longitude": 5.86944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1093"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2747203",
+          "url": "https://www.geonames.org/2747203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q73022",
+          "url": "https://www.wikidata.org/wiki/Q73022"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q73022"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747010/",
+      "name": "Son",
+      "latitude": 51.51136,
+      "longitude": 5.49282,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2747010",
+          "url": "https://www.geonames.org/2747010"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q628616",
+          "url": "https://www.wikidata.org/wiki/Q628616"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q628616"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2746420/",
+      "name": "Terneuzen",
+      "latitude": 51.33583,
+      "longitude": 3.82778,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2746420",
+          "url": "https://www.geonames.org/2746420"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2207185",
+          "url": "https://www.wikidata.org/wiki/Q2207185"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2207185"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747373/",
+      "name": "The Hague",
+      "latitude": 52.07667,
+      "longitude": 4.29861,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2747373",
+          "url": "https://www.geonames.org/2747373"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36600",
+          "url": "https://www.wikidata.org/wiki/Q36600"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36600"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2746301/",
+      "name": "Tilburg",
+      "latitude": 51.55551,
+      "longitude": 5.0913,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2746301",
+          "url": "https://www.geonames.org/2746301"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9871",
+          "url": "https://www.wikidata.org/wiki/Q9871"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9871"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745912/",
+      "name": "Utrecht",
+      "latitude": 52.09083,
+      "longitude": 5.12222,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q776"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745912",
+          "url": "https://www.geonames.org/2745912"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39297398",
+          "url": "https://www.wikidata.org/wiki/Q39297398"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q39297398"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745706/",
+      "name": "Veldhoven",
+      "latitude": 51.41833,
+      "longitude": 5.40278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745706",
+          "url": "https://www.geonames.org/2745706"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9875",
+          "url": "https://www.wikidata.org/wiki/Q9875"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9875"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745673/",
+      "name": "Velsen",
+      "latitude": 52.46,
+      "longitude": 4.65,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745673",
+          "url": "https://www.geonames.org/2745673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3330170",
+          "url": "https://www.wikidata.org/wiki/Q3330170"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3330170"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745467/",
+      "name": "Vlaardingen",
+      "latitude": 51.9125,
+      "longitude": 4.34167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745467",
+          "url": "https://www.geonames.org/2745467"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210007",
+          "url": "https://www.wikidata.org/wiki/Q210007"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q210007"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745123/",
+      "name": "Waalwijk",
+      "latitude": 51.6825,
+      "longitude": 5.07083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1101"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745123",
+          "url": "https://www.geonames.org/2745123"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9879",
+          "url": "https://www.wikidata.org/wiki/Q9879"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9879"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745088/",
+      "name": "Wageningen",
+      "latitude": 51.97,
+      "longitude": 5.66667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q775"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745088",
+          "url": "https://www.geonames.org/2745088"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1305",
+          "url": "https://www.wikidata.org/wiki/Q1305"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1305"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2744904/",
+      "name": "Weesp",
+      "latitude": 52.3075,
+      "longitude": 5.04167,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q701"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2744904",
+          "url": "https://www.geonames.org/2744904"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9974",
+          "url": "https://www.wikidata.org/wiki/Q9974"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9974"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2744129/",
+      "name": "Yerseke",
+      "latitude": 51.4925,
+      "longitude": 4.05,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q705"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2744129",
+          "url": "https://www.geonames.org/2744129"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q606807",
+          "url": "https://www.wikidata.org/wiki/Q606807"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q606807"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2743477/",
+      "name": "Zwolle",
+      "latitude": 52.5125,
+      "longitude": 6.09444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q773"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q29999"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2743477",
+          "url": "https://www.geonames.org/2743477"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13189044",
+          "url": "https://www.wikidata.org/wiki/Q13189044"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13189044"
+      }
+    }
+  ]
+}

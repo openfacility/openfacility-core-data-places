@@ -1,0 +1,956 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078610/",
+      "name": "Brno",
+      "latitude": 49.19522,
+      "longitude": 16.60796,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3078610",
+          "url": "https://www.geonames.org/3078610"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q14960",
+          "url": "https://www.wikidata.org/wiki/Q14960"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q14960"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078358/",
+      "name": "Buštěhrad",
+      "latitude": 50.15594,
+      "longitude": 14.18897,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3078358",
+          "url": "https://www.geonames.org/3078358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q158423",
+          "url": "https://www.wikidata.org/wiki/Q158423"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q158423"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3077073/",
+      "name": "Dobřany",
+      "latitude": 49.65482,
+      "longitude": 13.29307,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46070"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3077073",
+          "url": "https://www.geonames.org/3077073"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1019360",
+          "url": "https://www.wikidata.org/wiki/Q1019360"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1019360"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3076915/",
+      "name": "Dolní Břežany",
+      "latitude": 49.96321,
+      "longitude": 14.4585,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3076915",
+          "url": "https://www.geonames.org/3076915"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2697750",
+          "url": "https://www.wikidata.org/wiki/Q2697750"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2697750"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3076470/",
+      "name": "Drásov",
+      "latitude": 49.33183,
+      "longitude": 16.47798,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3076470",
+          "url": "https://www.geonames.org/3076470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1261674",
+          "url": "https://www.wikidata.org/wiki/Q1261674"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1261674"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3074967/",
+      "name": "Hradec Králové",
+      "latitude": 50.20923,
+      "longitude": 15.83277,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193295"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3074967",
+          "url": "https://www.geonames.org/3074967"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q180139",
+          "url": "https://www.wikidata.org/wiki/Q180139"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q180139"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3074685/",
+      "name": "Husinec",
+      "latitude": 50.17374,
+      "longitude": 14.37508,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3074685",
+          "url": "https://www.geonames.org/3074685"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2298363",
+          "url": "https://www.wikidata.org/wiki/Q2298363"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2298363"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3074686/",
+      "name": "Husinec",
+      "latitude": 49.05496,
+      "longitude": 13.98697,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188373"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3074686",
+          "url": "https://www.geonames.org/3074686"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1638949",
+          "url": "https://www.wikidata.org/wiki/Q1638949"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1638949"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3073699/",
+      "name": "Kladno",
+      "latitude": 50.14734,
+      "longitude": 14.10285,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3073699",
+          "url": "https://www.geonames.org/3073699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q155993",
+          "url": "https://www.wikidata.org/wiki/Q155993"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q155993"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3073652/",
+      "name": "Klecany",
+      "latitude": 50.17599,
+      "longitude": 14.41148,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3073652",
+          "url": "https://www.geonames.org/3073652"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q291237",
+          "url": "https://www.wikidata.org/wiki/Q291237"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q291237"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3069493/",
+      "name": "Nové Hrady",
+      "latitude": 48.78963,
+      "longitude": 14.77839,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188373"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3069493",
+          "url": "https://www.geonames.org/3069493"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1019355",
+          "url": "https://www.wikidata.org/wiki/Q1019355"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1019355"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3069467/",
+      "name": "Nové Město",
+      "latitude": 50.07829,
+      "longitude": 14.42089,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1085"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3069467",
+          "url": "https://www.geonames.org/3069467"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q753219",
+          "url": "https://www.wikidata.org/wiki/Q753219"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q753219"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3069247/",
+      "name": "Nusle",
+      "latitude": 50.06458,
+      "longitude": 14.4399,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1085"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3069247",
+          "url": "https://www.geonames.org/3069247"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1969345",
+          "url": "https://www.wikidata.org/wiki/Q1969345"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1969345"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3069082/",
+      "name": "Olbramovice",
+      "latitude": 48.9848,
+      "longitude": 16.40239,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3069082",
+          "url": "https://www.geonames.org/3069082"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q303907",
+          "url": "https://www.wikidata.org/wiki/Q303907"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q303907"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3069011/",
+      "name": "Olomouc",
+      "latitude": 49.59552,
+      "longitude": 17.25175,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193307"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3069011",
+          "url": "https://www.geonames.org/3069011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q81137",
+          "url": "https://www.wikidata.org/wiki/Q81137"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q81137"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068927/",
+      "name": "Opava",
+      "latitude": 49.93866,
+      "longitude": 17.90257,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190550"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3068927",
+          "url": "https://www.geonames.org/3068927"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q156080",
+          "url": "https://www.wikidata.org/wiki/Q156080"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q156080"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068799/",
+      "name": "Ostrava",
+      "latitude": 49.83465,
+      "longitude": 18.28204,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190550"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3068799",
+          "url": "https://www.geonames.org/3068799"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q8385",
+          "url": "https://www.wikidata.org/wiki/Q8385"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q8385"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068582/",
+      "name": "Pardubice",
+      "latitude": 50.04075,
+      "longitude": 15.77659,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193317"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3068582",
+          "url": "https://www.geonames.org/3068582"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36989",
+          "url": "https://www.wikidata.org/wiki/Q36989"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q36989"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068160/",
+      "name": "Pilsen",
+      "latitude": 49.74747,
+      "longitude": 13.37759,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q46070"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3068160",
+          "url": "https://www.geonames.org/3068160"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43453",
+          "url": "https://www.wikidata.org/wiki/Q43453"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q43453"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/",
+      "name": "Prague",
+      "latitude": 50.08804,
+      "longitude": 14.42076,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1085"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3067696",
+          "url": "https://www.geonames.org/3067696"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1085",
+          "url": "https://www.wikidata.org/wiki/Q1085"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1085"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3066651/",
+      "name": "Rožnov pod Radhoštěm",
+      "latitude": 49.45853,
+      "longitude": 18.14302,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192536"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3066651",
+          "url": "https://www.geonames.org/3066651"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1008696",
+          "url": "https://www.wikidata.org/wiki/Q1008696"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1008696"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3064744/",
+      "name": "Suchdol",
+      "latitude": 50.14136,
+      "longitude": 14.38367,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1085"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3064744",
+          "url": "https://www.geonames.org/3064744"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3064316/",
+      "name": "Telč",
+      "latitude": 49.18418,
+      "longitude": 15.45275,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190930"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3064316",
+          "url": "https://www.geonames.org/3064316"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q373804",
+          "url": "https://www.wikidata.org/wiki/Q373804"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q373804"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3063853/",
+      "name": "Turnov",
+      "latitude": 50.58356,
+      "longitude": 15.15186,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q193266"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3063853",
+          "url": "https://www.geonames.org/3063853"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q851419",
+          "url": "https://www.wikidata.org/wiki/Q851419"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q851419"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3064079/",
+      "name": "Třeboň",
+      "latitude": 49.00364,
+      "longitude": 14.77065,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188373"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3064079",
+          "url": "https://www.geonames.org/3064079"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q773312",
+          "url": "https://www.wikidata.org/wiki/Q773312"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q773312"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3063001/",
+      "name": "Vestec",
+      "latitude": 49.9805,
+      "longitude": 14.50487,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3063001",
+          "url": "https://www.geonames.org/3063001"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2183926",
+          "url": "https://www.wikidata.org/wiki/Q2183926"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2183926"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3062642/",
+      "name": "Vodňany",
+      "latitude": 49.14789,
+      "longitude": 14.17513,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188373"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3062642",
+          "url": "https://www.geonames.org/3062642"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1008983",
+          "url": "https://www.wikidata.org/wiki/Q1008983"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1008983"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3063548/",
+      "name": "Ústí nad Labem",
+      "latitude": 50.6607,
+      "longitude": 14.03227,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q192702"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3063548",
+          "url": "https://www.geonames.org/3063548"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q156974",
+          "url": "https://www.wikidata.org/wiki/Q156974"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q156974"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3077916/",
+      "name": "České Budějovice",
+      "latitude": 48.97447,
+      "longitude": 14.47434,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188373"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3077916",
+          "url": "https://www.geonames.org/3077916"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16506",
+          "url": "https://www.wikidata.org/wiki/Q16506"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16506"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3066885/",
+      "name": "Řež",
+      "latitude": 50.17734,
+      "longitude": 14.35733,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q188399"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q213"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3066885",
+          "url": "https://www.geonames.org/3066885"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7349095",
+          "url": "https://www.wikidata.org/wiki/Q7349095"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7349095"
+      }
+    }
+  ]
+}

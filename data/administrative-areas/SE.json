@@ -1,0 +1,672 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q34",
+      "name": "Sweden",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661886",
+          "url": "https://www.geonames.org/2661886"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SWE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "752"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34",
+          "url": "https://www.wikidata.org/wiki/Q34"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2661886/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104231",
+      "name": "Stockholm County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2673722",
+          "url": "https://www.geonames.org/2673722"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104231",
+          "url": "https://www.wikidata.org/wiki/Q104231"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2673722/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104877",
+      "name": "Västerbotten County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2664415",
+          "url": "https://www.geonames.org/2664415"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-AC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104877",
+          "url": "https://www.wikidata.org/wiki/Q104877"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2664415/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103686",
+      "name": "Norrbotten County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:604010",
+          "url": "https://www.geonames.org/604010"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-BD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103686",
+          "url": "https://www.wikidata.org/wiki/Q103686"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/604010/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104926",
+      "name": "Uppsala County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2666218",
+          "url": "https://www.geonames.org/2666218"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104926",
+          "url": "https://www.wikidata.org/wiki/Q104926"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2666218/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q106915",
+      "name": "Södermanland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2676207",
+          "url": "https://www.geonames.org/2676207"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-D"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q106915",
+          "url": "https://www.wikidata.org/wiki/Q106915"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2676207/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104940",
+      "name": "Östergötland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2685867",
+          "url": "https://www.geonames.org/2685867"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-E"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104940",
+          "url": "https://www.wikidata.org/wiki/Q104940"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2685867/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103672",
+      "name": "Jönköping County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2702976",
+          "url": "https://www.geonames.org/2702976"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103672",
+          "url": "https://www.wikidata.org/wiki/Q103672"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2702976/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104746",
+      "name": "Kronoberg County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2699050",
+          "url": "https://www.geonames.org/2699050"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104746",
+          "url": "https://www.wikidata.org/wiki/Q104746"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2699050/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103707",
+      "name": "Kalmar County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2702259",
+          "url": "https://www.geonames.org/2702259"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103707",
+          "url": "https://www.wikidata.org/wiki/Q103707"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2702259/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103738",
+      "name": "Gotland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2711508",
+          "url": "https://www.geonames.org/2711508"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-I"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103738",
+          "url": "https://www.wikidata.org/wiki/Q103738"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2711508/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q102377",
+      "name": "Blekinge County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2721357",
+          "url": "https://www.geonames.org/2721357"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q102377",
+          "url": "https://www.wikidata.org/wiki/Q102377"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2721357/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103659",
+      "name": "Skåne County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337385",
+          "url": "https://www.geonames.org/3337385"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-M"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103659",
+          "url": "https://www.wikidata.org/wiki/Q103659"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337385/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103691",
+      "name": "Halland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2708794",
+          "url": "https://www.geonames.org/2708794"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103691",
+          "url": "https://www.wikidata.org/wiki/Q103691"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2708794/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103093",
+      "name": "Västra Götaland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337386",
+          "url": "https://www.geonames.org/3337386"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-O"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103093",
+          "url": "https://www.wikidata.org/wiki/Q103093"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337386/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q106789",
+      "name": "Värmland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2664870",
+          "url": "https://www.geonames.org/2664870"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q106789",
+          "url": "https://www.wikidata.org/wiki/Q106789"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2664870/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104257",
+      "name": "Örebro County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2686655",
+          "url": "https://www.geonames.org/2686655"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104257",
+          "url": "https://www.wikidata.org/wiki/Q104257"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2686655/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q105075",
+      "name": "Västmanland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2664179",
+          "url": "https://www.geonames.org/2664179"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-U"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q105075",
+          "url": "https://www.wikidata.org/wiki/Q105075"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2664179/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103732",
+      "name": "Dalarna County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2699767",
+          "url": "https://www.geonames.org/2699767"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-W"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103732",
+          "url": "https://www.wikidata.org/wiki/Q103732"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2699767/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103699",
+      "name": "Gävleborg County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2712411",
+          "url": "https://www.geonames.org/2712411"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-X"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103699",
+          "url": "https://www.wikidata.org/wiki/Q103699"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2712411/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q104891",
+      "name": "Västernorrland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2664292",
+          "url": "https://www.geonames.org/2664292"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-Y"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q104891",
+          "url": "https://www.wikidata.org/wiki/Q104891"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2664292/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q103679",
+      "name": "Jämtland County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q34"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2703330",
+          "url": "https://www.geonames.org/2703330"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SE-Z"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q103679",
+          "url": "https://www.wikidata.org/wiki/Q103679"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2703330/"
+      }
+    }
+  ]
+}

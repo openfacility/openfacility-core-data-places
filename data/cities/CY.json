@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/146384/",
+      "name": "Limassol",
+      "latitude": 34.68406,
+      "longitude": 33.03794,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q59150"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q229"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146384",
+          "url": "https://www.geonames.org/146384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185632",
+          "url": "https://www.wikidata.org/wiki/Q185632"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q185632"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/146268/",
+      "name": "Nicosia",
+      "latitude": 35.17284,
+      "longitude": 33.35397,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q59147"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q229"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:146268",
+          "url": "https://www.geonames.org/146268"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3856",
+          "url": "https://www.wikidata.org/wiki/Q3856"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3856"
+      }
+    }
+  ]
+}

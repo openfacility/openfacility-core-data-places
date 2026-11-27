@@ -1,0 +1,312 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1000",
+      "name": "Gabon",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2400553",
+          "url": "https://www.geonames.org/2400553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "GAB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "266"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1000",
+          "url": "https://www.wikidata.org/wiki/Q1000"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2400553/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q281109",
+      "name": "Estuaire Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2400682",
+          "url": "https://www.geonames.org/2400682"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q281109",
+          "url": "https://www.wikidata.org/wiki/Q281109"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2400682/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q654438",
+      "name": "Haut-Ogooué Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2400454",
+          "url": "https://www.geonames.org/2400454"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q654438",
+          "url": "https://www.wikidata.org/wiki/Q654438"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2400454/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q590802",
+      "name": "Moyen-Ogooué Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2397842",
+          "url": "https://www.geonames.org/2397842"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q590802",
+          "url": "https://www.wikidata.org/wiki/Q590802"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2397842/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823774",
+      "name": "Ngounié Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2397466",
+          "url": "https://www.geonames.org/2397466"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823774",
+          "url": "https://www.wikidata.org/wiki/Q823774"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2397466/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q846017",
+      "name": "Nyanga Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2397141",
+          "url": "https://www.geonames.org/2397141"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q846017",
+          "url": "https://www.wikidata.org/wiki/Q846017"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2397141/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823822",
+      "name": "Ogooué-Ivindo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2396926",
+          "url": "https://www.geonames.org/2396926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823822",
+          "url": "https://www.wikidata.org/wiki/Q823822"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2396926/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823762",
+      "name": "Ogooué-Lolo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2396925",
+          "url": "https://www.geonames.org/2396925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823762",
+          "url": "https://www.wikidata.org/wiki/Q823762"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2396925/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823751",
+      "name": "Ogooué-Maritime Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2396924",
+          "url": "https://www.geonames.org/2396924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823751",
+          "url": "https://www.wikidata.org/wiki/Q823751"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2396924/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q823800",
+      "name": "Woleu-Ntem Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1000"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2396076",
+          "url": "https://www.geonames.org/2396076"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "GA-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q823800",
+          "url": "https://www.wikidata.org/wiki/Q823800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2396076/"
+      }
+    }
+  ]
+}

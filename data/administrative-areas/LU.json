@@ -1,0 +1,402 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q32",
+      "name": "Luxembourg",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960313",
+          "url": "https://www.geonames.org/2960313"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "LU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "LUX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "442"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q32",
+          "url": "https://www.wikidata.org/wiki/Q32"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960313/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q397678",
+      "name": "Canton of Capellen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960696",
+          "url": "https://www.geonames.org/2960696"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-CA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q397678",
+          "url": "https://www.wikidata.org/wiki/Q397678"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960696/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q691793",
+      "name": "Canton of Clervaux",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960683",
+          "url": "https://www.geonames.org/2960683"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-CL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q691793",
+          "url": "https://www.wikidata.org/wiki/Q691793"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960683/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q691842",
+      "name": "Canton of Diekirch",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960656",
+          "url": "https://www.geonames.org/2960656"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-DI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q691842",
+          "url": "https://www.wikidata.org/wiki/Q691842"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960656/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q720221",
+      "name": "Canton of Echternach",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960629",
+          "url": "https://www.geonames.org/2960629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-EC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q720221",
+          "url": "https://www.wikidata.org/wiki/Q720221"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960629/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188283",
+      "name": "Canton of Esch-sur-Alzette",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960599",
+          "url": "https://www.geonames.org/2960599"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-ES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188283",
+          "url": "https://www.wikidata.org/wiki/Q188283"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960599/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q836002",
+      "name": "Canton of Grevenmacher",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960514",
+          "url": "https://www.geonames.org/2960514"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q836002",
+          "url": "https://www.wikidata.org/wiki/Q836002"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960514/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q691741",
+      "name": "Canton of Luxembourg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960315",
+          "url": "https://www.geonames.org/2960315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-LU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q691741",
+          "url": "https://www.wikidata.org/wiki/Q691741"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960315/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q753917",
+      "name": "Canton of Mersch",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960275",
+          "url": "https://www.geonames.org/2960275"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-ME"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q753917",
+          "url": "https://www.wikidata.org/wiki/Q753917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960275/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q835980",
+      "name": "Canton of Redange",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960161",
+          "url": "https://www.geonames.org/2960161"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-RD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q835980",
+          "url": "https://www.wikidata.org/wiki/Q835980"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960161/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q691781",
+      "name": "Canton of Remich",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960152",
+          "url": "https://www.geonames.org/2960152"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-RM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q691781",
+          "url": "https://www.wikidata.org/wiki/Q691781"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960152/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q845600",
+      "name": "Canton of Vianden",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2960020",
+          "url": "https://www.geonames.org/2960020"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-VD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q845600",
+          "url": "https://www.wikidata.org/wiki/Q845600"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2960020/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q550021",
+      "name": "Canton of Wiltz",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q32"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2959975",
+          "url": "https://www.geonames.org/2959975"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "LU-WI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q550021",
+          "url": "https://www.wikidata.org/wiki/Q550021"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2959975/"
+      }
+    }
+  ]
+}

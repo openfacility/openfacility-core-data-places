@@ -1,0 +1,1152 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1033",
+      "name": "Nigeria",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2328926",
+          "url": "https://www.geonames.org/2328926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "NG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "NGA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "566"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1033",
+          "url": "https://www.wikidata.org/wiki/Q1033"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2328926/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q320852",
+      "name": "Abia State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2565340",
+          "url": "https://www.geonames.org/2565340"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q320852",
+          "url": "https://www.wikidata.org/wiki/Q320852"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2565340/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q337514",
+      "name": "Adamawa State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2565342",
+          "url": "https://www.geonames.org/2565342"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-AD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q337514",
+          "url": "https://www.wikidata.org/wiki/Q337514"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2565342/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q424388",
+      "name": "Akwa Ibom State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2350813",
+          "url": "https://www.geonames.org/2350813"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-AK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q424388",
+          "url": "https://www.wikidata.org/wiki/Q424388"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2350813/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q117714",
+      "name": "Anambra State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2349961",
+          "url": "https://www.geonames.org/2349961"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-AN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q117714",
+          "url": "https://www.wikidata.org/wiki/Q117714"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2349961/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503936",
+      "name": "Bauchi State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2347468",
+          "url": "https://www.geonames.org/2347468"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-BA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503936",
+          "url": "https://www.wikidata.org/wiki/Q503936"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2347468/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q429908",
+      "name": "Benue State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2347266",
+          "url": "https://www.geonames.org/2347266"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q429908",
+          "url": "https://www.wikidata.org/wiki/Q429908"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2347266/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130626",
+      "name": "Borno State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2346794",
+          "url": "https://www.geonames.org/2346794"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-BO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130626",
+          "url": "https://www.wikidata.org/wiki/Q130626"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2346794/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q532153",
+      "name": "Bayelsa State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2595344",
+          "url": "https://www.geonames.org/2595344"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-BY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q532153",
+          "url": "https://www.wikidata.org/wiki/Q532153"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2595344/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q739676",
+      "name": "Cross River State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2345891",
+          "url": "https://www.geonames.org/2345891"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-CR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q739676",
+          "url": "https://www.wikidata.org/wiki/Q739676"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2345891/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503910",
+      "name": "Delta State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2565341",
+          "url": "https://www.geonames.org/2565341"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-DE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503910",
+          "url": "https://www.wikidata.org/wiki/Q503910"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2565341/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q506808",
+      "name": "Ebonyi State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2595345",
+          "url": "https://www.geonames.org/2595345"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-EB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q506808",
+          "url": "https://www.wikidata.org/wiki/Q506808"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2595345/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q682704",
+      "name": "Edo State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2565343",
+          "url": "https://www.geonames.org/2565343"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-ED"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q682704",
+          "url": "https://www.wikidata.org/wiki/Q682704"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2565343/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q534917",
+      "name": "Ekiti State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2595346",
+          "url": "https://www.geonames.org/2595346"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-EK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q534917",
+          "url": "https://www.wikidata.org/wiki/Q534917"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2595346/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3817714",
+      "name": "Enugu State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2565344",
+          "url": "https://www.geonames.org/2565344"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-EN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3817714",
+          "url": "https://www.wikidata.org/wiki/Q3817714"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2565344/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q509300",
+      "name": "Federal Capital Territory",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2352776",
+          "url": "https://www.geonames.org/2352776"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-FC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q509300",
+          "url": "https://www.wikidata.org/wiki/Q509300"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2352776/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q376241",
+      "name": "Gombe State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2595347",
+          "url": "https://www.geonames.org/2595347"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-GO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q376241",
+          "url": "https://www.wikidata.org/wiki/Q376241"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2595347/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q842939",
+      "name": "Imo State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2337542",
+          "url": "https://www.geonames.org/2337542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-IM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q842939",
+          "url": "https://www.wikidata.org/wiki/Q842939"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2337542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q682691",
+      "name": "Jigawa State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2565345",
+          "url": "https://www.geonames.org/2565345"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-JI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q682691",
+          "url": "https://www.wikidata.org/wiki/Q682691"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2565345/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q878284",
+      "name": "Kaduna State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2335722",
+          "url": "https://www.geonames.org/2335722"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-KD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q878284",
+          "url": "https://www.wikidata.org/wiki/Q878284"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2335722/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q748523",
+      "name": "Kebbi State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597363",
+          "url": "https://www.geonames.org/2597363"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-KE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q748523",
+          "url": "https://www.wikidata.org/wiki/Q748523"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597363/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q682571",
+      "name": "Kano State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2335196",
+          "url": "https://www.geonames.org/2335196"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-KN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q682571",
+          "url": "https://www.wikidata.org/wiki/Q682571"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2335196/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q387745",
+      "name": "Kogi State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597364",
+          "url": "https://www.geonames.org/2597364"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-KO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q387745",
+          "url": "https://www.wikidata.org/wiki/Q387745"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597364/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q657821",
+      "name": "Katsina State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2334797",
+          "url": "https://www.geonames.org/2334797"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-KT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q657821",
+          "url": "https://www.wikidata.org/wiki/Q657821"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2334797/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q464953",
+      "name": "Kwara State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2332785",
+          "url": "https://www.geonames.org/2332785"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-KW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q464953",
+          "url": "https://www.wikidata.org/wiki/Q464953"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2332785/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q815913",
+      "name": "Lagos State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2332453",
+          "url": "https://www.geonames.org/2332453"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-LA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q815913",
+          "url": "https://www.wikidata.org/wiki/Q815913"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2332453/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q836645",
+      "name": "Nasarawa State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2595348",
+          "url": "https://www.geonames.org/2595348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-NA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q836645",
+          "url": "https://www.wikidata.org/wiki/Q836645"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2595348/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503932",
+      "name": "Niger State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2328925",
+          "url": "https://www.geonames.org/2328925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-NI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503932",
+          "url": "https://www.wikidata.org/wiki/Q503932"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2328925/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q836657",
+      "name": "Ogun State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2327546",
+          "url": "https://www.geonames.org/2327546"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-OG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q836657",
+          "url": "https://www.wikidata.org/wiki/Q836657"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2327546/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q836654",
+      "name": "Ondo State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2326168",
+          "url": "https://www.geonames.org/2326168"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-ON"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q836654",
+          "url": "https://www.wikidata.org/wiki/Q836654"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2326168/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q682721",
+      "name": "Osun State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597365",
+          "url": "https://www.geonames.org/2597365"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-OS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q682721",
+          "url": "https://www.wikidata.org/wiki/Q682721"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597365/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503905",
+      "name": "Oyo State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2325190",
+          "url": "https://www.geonames.org/2325190"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-OY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503905",
+          "url": "https://www.wikidata.org/wiki/Q503905"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2325190/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503928",
+      "name": "Plateau State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2324828",
+          "url": "https://www.geonames.org/2324828"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-PL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503928",
+          "url": "https://www.wikidata.org/wiki/Q503928"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2324828/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503923",
+      "name": "Rivers State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2324433",
+          "url": "https://www.geonames.org/2324433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-RI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503923",
+          "url": "https://www.wikidata.org/wiki/Q503923"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2324433/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q503941",
+      "name": "Sokoto State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2322907",
+          "url": "https://www.geonames.org/2322907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-SO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q503941",
+          "url": "https://www.wikidata.org/wiki/Q503941"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2322907/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q463959",
+      "name": "Taraba State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597366",
+          "url": "https://www.geonames.org/2597366"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q463959",
+          "url": "https://www.wikidata.org/wiki/Q463959"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597366/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q682777",
+      "name": "Yobe State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2597367",
+          "url": "https://www.geonames.org/2597367"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-YO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q682777",
+          "url": "https://www.wikidata.org/wiki/Q682777"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2597367/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q145793",
+      "name": "Zamfara State",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1033"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2595349",
+          "url": "https://www.geonames.org/2595349"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NG-ZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q145793",
+          "url": "https://www.wikidata.org/wiki/Q145793"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2595349/"
+      }
+    }
+  ]
+}

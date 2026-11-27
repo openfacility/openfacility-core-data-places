@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2140691/",
+      "name": "Koné",
+      "latitude": -21.05951,
+      "longitude": 164.86582,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q33788"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q142"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2140691",
+          "url": "https://www.geonames.org/2140691"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280636",
+          "url": "https://www.wikidata.org/wiki/Q49280636"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280636"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2139521/",
+      "name": "Nouméa",
+      "latitude": -22.27407,
+      "longitude": 166.44884,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q33788"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q142"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2139521",
+          "url": "https://www.geonames.org/2139521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9733",
+          "url": "https://www.wikidata.org/wiki/Q9733"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9733"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+openfacility-core-data-places
+
+The work of this project (its scripts, docs, catalogue and the structure of its records) is dedicated to the public
+domain under CC0 1.0 Universal (LICENSE).
+
+The City records in data/cities/ (names, coordinates, GeoNames identifiers) come from GeoNames
+(https://www.geonames.org), licensed under the Creative Commons Attribution 4.0 License
+(https://creativecommons.org/licenses/by/4.0/). Their CC BY 4.0 terms apply to that data: credit GeoNames when you
+reuse it. The administrative areas and countries come from Wikidata (CC0) and ISO 3166 codes via Debian iso-codes.

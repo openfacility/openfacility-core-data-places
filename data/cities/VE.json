@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3646738/",
+      "name": "Caracas",
+      "latitude": 10.48801,
+      "longitude": -66.87919,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q492791"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q717"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3646738",
+          "url": "https://www.geonames.org/3646738"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1533",
+          "url": "https://www.wikidata.org/wiki/Q1533"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1533"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3632308/",
+      "name": "Mérida",
+      "latitude": 8.57899,
+      "longitude": -71.16922,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q165582"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q717"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3632308",
+          "url": "https://www.geonames.org/3632308"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q23551",
+          "url": "https://www.wikidata.org/wiki/Q23551"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q23551"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3628550/",
+      "name": "San Antonio de Los Altos",
+      "latitude": 10.38853,
+      "longitude": -66.95179,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191174"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q717"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3628550",
+          "url": "https://www.geonames.org/3628550"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2895437",
+          "url": "https://www.wikidata.org/wiki/Q2895437"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2895437"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3625549/",
+      "name": "Valencia",
+      "latitude": 10.16153,
+      "longitude": -68.00044,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191186"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q717"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3625549",
+          "url": "https://www.geonames.org/3625549"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54880",
+          "url": "https://www.wikidata.org/wiki/Q54880"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q54880"
+      }
+    }
+  ]
+}

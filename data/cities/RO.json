@@ -1,0 +1,389 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/686254/",
+      "name": "Arad",
+      "latitude": 46.18333,
+      "longitude": 21.31667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q179559"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:686254",
+          "url": "https://www.geonames.org/686254"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898082",
+          "url": "https://www.wikidata.org/wiki/Q16898082"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898082"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/683844/",
+      "name": "Braşov",
+      "latitude": 45.64861,
+      "longitude": 25.60613,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q182614"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683844",
+          "url": "https://www.geonames.org/683844"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898139",
+          "url": "https://www.wikidata.org/wiki/Q16898139"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898139"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/683506/",
+      "name": "Bucharest",
+      "latitude": 44.43225,
+      "longitude": 26.10626,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q19660"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683506",
+          "url": "https://www.geonames.org/683506"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19660",
+          "url": "https://www.wikidata.org/wiki/Q19660"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q19660"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/681290/",
+      "name": "Cluj-Napoca",
+      "latitude": 46.76667,
+      "longitude": 23.6,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q182624"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:681290",
+          "url": "https://www.geonames.org/681290"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q100188",
+          "url": "https://www.wikidata.org/wiki/Q100188"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q100188"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/680332/",
+      "name": "Craiova",
+      "latitude": 44.31667,
+      "longitude": 23.8,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191065"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:680332",
+          "url": "https://www.geonames.org/680332"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898248",
+          "url": "https://www.wikidata.org/wiki/Q16898248"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898248"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/678162/",
+      "name": "Fântânele",
+      "latitude": 46.1237,
+      "longitude": 21.3842,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q179559"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:678162",
+          "url": "https://www.geonames.org/678162"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q770159",
+          "url": "https://www.wikidata.org/wiki/Q770159"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q770159"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/675810/",
+      "name": "Iaşi",
+      "latitude": 47.16667,
+      "longitude": 27.6,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q182888"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:675810",
+          "url": "https://www.geonames.org/675810"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46852",
+          "url": "https://www.wikidata.org/wiki/Q46852"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q46852"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/674117/",
+      "name": "Măgurele",
+      "latitude": 44.35,
+      "longitude": 26.03333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191670"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:674117",
+          "url": "https://www.geonames.org/674117"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898366",
+          "url": "https://www.wikidata.org/wiki/Q16898366"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898366"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/671768/",
+      "name": "Oradea",
+      "latitude": 47.0458,
+      "longitude": 21.91833,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q179588"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:671768",
+          "url": "https://www.geonames.org/671768"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898113",
+          "url": "https://www.wikidata.org/wiki/Q16898113"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898113"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/665850/",
+      "name": "Suceava",
+      "latitude": 47.63333,
+      "longitude": 26.25,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q181209"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:665850",
+          "url": "https://www.geonames.org/665850"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898541",
+          "url": "https://www.wikidata.org/wiki/Q16898541"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898541"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/665087/",
+      "name": "Timişoara",
+      "latitude": 45.75372,
+      "longitude": 21.22571,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q185586"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:665087",
+          "url": "https://www.geonames.org/665087"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898582",
+          "url": "https://www.wikidata.org/wiki/Q16898582"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898582"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/662476/",
+      "name": "Voluntari",
+      "latitude": 44.49002,
+      "longitude": 26.17338,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q191670"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q218"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:662476",
+          "url": "https://www.geonames.org/662476"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16898376",
+          "url": "https://www.wikidata.org/wiki/Q16898376"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q16898376"
+      }
+    }
+  ]
+}

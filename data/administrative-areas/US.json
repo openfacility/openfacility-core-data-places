@@ -1,0 +1,1572 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q30",
+      "name": "United States",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6252001",
+          "url": "https://www.geonames.org/6252001"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "US"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "USA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "840"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30",
+          "url": "https://www.wikidata.org/wiki/Q30"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6252001/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q797",
+      "name": "Alaska",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5879092",
+          "url": "https://www.geonames.org/5879092"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-AK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q797",
+          "url": "https://www.wikidata.org/wiki/Q797"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5879092/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q173",
+      "name": "Alabama",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4829764",
+          "url": "https://www.geonames.org/4829764"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-AL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q173",
+          "url": "https://www.wikidata.org/wiki/Q173"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4829764/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1612",
+      "name": "Arkansas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4099753",
+          "url": "https://www.geonames.org/4099753"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1612",
+          "url": "https://www.wikidata.org/wiki/Q1612"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4099753/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q816",
+      "name": "Arizona",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5551752",
+          "url": "https://www.geonames.org/5551752"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-AZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q816",
+          "url": "https://www.wikidata.org/wiki/Q816"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5551752/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q99",
+      "name": "California",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5332921",
+          "url": "https://www.geonames.org/5332921"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-CA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q99",
+          "url": "https://www.wikidata.org/wiki/Q99"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5332921/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1261",
+      "name": "Colorado",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5417618",
+          "url": "https://www.geonames.org/5417618"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-CO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1261",
+          "url": "https://www.wikidata.org/wiki/Q1261"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5417618/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q779",
+      "name": "Connecticut",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4831725",
+          "url": "https://www.geonames.org/4831725"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-CT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q779",
+          "url": "https://www.wikidata.org/wiki/Q779"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4831725/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3551781",
+      "name": "District of Columbia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4138106",
+          "url": "https://www.geonames.org/4138106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-DC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3551781",
+          "url": "https://www.wikidata.org/wiki/Q3551781"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4138106/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1393",
+      "name": "Delaware",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4142224",
+          "url": "https://www.geonames.org/4142224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-DE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1393",
+          "url": "https://www.wikidata.org/wiki/Q1393"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4142224/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q812",
+      "name": "Florida",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4155751",
+          "url": "https://www.geonames.org/4155751"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-FL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q812",
+          "url": "https://www.wikidata.org/wiki/Q812"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4155751/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1428",
+      "name": "Georgia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4197000",
+          "url": "https://www.geonames.org/4197000"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-GA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1428",
+          "url": "https://www.wikidata.org/wiki/Q1428"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4197000/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q782",
+      "name": "Hawaii",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5855797",
+          "url": "https://www.geonames.org/5855797"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-HI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q782",
+          "url": "https://www.wikidata.org/wiki/Q782"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5855797/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1546",
+      "name": "Iowa",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4862182",
+          "url": "https://www.geonames.org/4862182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-IA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1546",
+          "url": "https://www.wikidata.org/wiki/Q1546"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4862182/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1221",
+      "name": "Idaho",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5596512",
+          "url": "https://www.geonames.org/5596512"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-ID"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1221",
+          "url": "https://www.wikidata.org/wiki/Q1221"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5596512/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1204",
+      "name": "Illinois",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4896861",
+          "url": "https://www.geonames.org/4896861"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-IL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1204",
+          "url": "https://www.wikidata.org/wiki/Q1204"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4896861/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1415",
+      "name": "Indiana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4921868",
+          "url": "https://www.geonames.org/4921868"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-IN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1415",
+          "url": "https://www.wikidata.org/wiki/Q1415"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4921868/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1558",
+      "name": "Kansas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4273857",
+          "url": "https://www.geonames.org/4273857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-KS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1558",
+          "url": "https://www.wikidata.org/wiki/Q1558"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4273857/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1603",
+      "name": "Kentucky",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6254925",
+          "url": "https://www.geonames.org/6254925"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-KY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1603",
+          "url": "https://www.wikidata.org/wiki/Q1603"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6254925/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1588",
+      "name": "Louisiana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4331987",
+          "url": "https://www.geonames.org/4331987"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-LA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1588",
+          "url": "https://www.wikidata.org/wiki/Q1588"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4331987/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q771",
+      "name": "Massachusetts",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6254926",
+          "url": "https://www.geonames.org/6254926"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q771",
+          "url": "https://www.wikidata.org/wiki/Q771"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6254926/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1391",
+      "name": "Maryland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4361885",
+          "url": "https://www.geonames.org/4361885"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1391",
+          "url": "https://www.wikidata.org/wiki/Q1391"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4361885/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q724",
+      "name": "Maine",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4971068",
+          "url": "https://www.geonames.org/4971068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-ME"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q724",
+          "url": "https://www.wikidata.org/wiki/Q724"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4971068/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1166",
+      "name": "Michigan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5001836",
+          "url": "https://www.geonames.org/5001836"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1166",
+          "url": "https://www.wikidata.org/wiki/Q1166"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5001836/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1527",
+      "name": "Minnesota",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5037779",
+          "url": "https://www.geonames.org/5037779"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1527",
+          "url": "https://www.wikidata.org/wiki/Q1527"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5037779/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1581",
+      "name": "Missouri",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4398678",
+          "url": "https://www.geonames.org/4398678"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1581",
+          "url": "https://www.wikidata.org/wiki/Q1581"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4398678/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1494",
+      "name": "Mississippi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4436296",
+          "url": "https://www.geonames.org/4436296"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1494",
+          "url": "https://www.wikidata.org/wiki/Q1494"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4436296/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1212",
+      "name": "Montana",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5667009",
+          "url": "https://www.geonames.org/5667009"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-MT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1212",
+          "url": "https://www.wikidata.org/wiki/Q1212"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5667009/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1454",
+      "name": "North Carolina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4482348",
+          "url": "https://www.geonames.org/4482348"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1454",
+          "url": "https://www.wikidata.org/wiki/Q1454"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4482348/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1207",
+      "name": "North Dakota",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5690763",
+          "url": "https://www.geonames.org/5690763"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-ND"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1207",
+          "url": "https://www.wikidata.org/wiki/Q1207"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5690763/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1553",
+      "name": "Nebraska",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5073708",
+          "url": "https://www.geonames.org/5073708"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1553",
+          "url": "https://www.wikidata.org/wiki/Q1553"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5073708/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q759",
+      "name": "New Hampshire",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5090174",
+          "url": "https://www.geonames.org/5090174"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q759",
+          "url": "https://www.wikidata.org/wiki/Q759"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5090174/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1408",
+      "name": "New Jersey",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5101760",
+          "url": "https://www.geonames.org/5101760"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1408",
+          "url": "https://www.wikidata.org/wiki/Q1408"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5101760/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1522",
+      "name": "New Mexico",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5481136",
+          "url": "https://www.geonames.org/5481136"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1522",
+          "url": "https://www.wikidata.org/wiki/Q1522"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5481136/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1227",
+      "name": "Nevada",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5509151",
+          "url": "https://www.geonames.org/5509151"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1227",
+          "url": "https://www.wikidata.org/wiki/Q1227"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5509151/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1384",
+      "name": "New York",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5128638",
+          "url": "https://www.geonames.org/5128638"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-NY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1384",
+          "url": "https://www.wikidata.org/wiki/Q1384"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5128638/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1397",
+      "name": "Ohio",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5165418",
+          "url": "https://www.geonames.org/5165418"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-OH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1397",
+          "url": "https://www.wikidata.org/wiki/Q1397"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5165418/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1649",
+      "name": "Oklahoma",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4544379",
+          "url": "https://www.geonames.org/4544379"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-OK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1649",
+          "url": "https://www.wikidata.org/wiki/Q1649"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4544379/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q824",
+      "name": "Oregon",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5744337",
+          "url": "https://www.geonames.org/5744337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-OR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q824",
+          "url": "https://www.wikidata.org/wiki/Q824"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5744337/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1400",
+      "name": "Pennsylvania",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6254927",
+          "url": "https://www.geonames.org/6254927"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-PA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1400",
+          "url": "https://www.wikidata.org/wiki/Q1400"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6254927/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1387",
+      "name": "Rhode Island",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5224323",
+          "url": "https://www.geonames.org/5224323"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-RI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1387",
+          "url": "https://www.wikidata.org/wiki/Q1387"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5224323/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1456",
+      "name": "South Carolina",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4597040",
+          "url": "https://www.geonames.org/4597040"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-SC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1456",
+          "url": "https://www.wikidata.org/wiki/Q1456"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4597040/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1211",
+      "name": "South Dakota",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5769223",
+          "url": "https://www.geonames.org/5769223"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1211",
+          "url": "https://www.wikidata.org/wiki/Q1211"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5769223/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1509",
+      "name": "Tennessee",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4662168",
+          "url": "https://www.geonames.org/4662168"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-TN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1509",
+          "url": "https://www.wikidata.org/wiki/Q1509"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4662168/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1439",
+      "name": "Texas",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4736286",
+          "url": "https://www.geonames.org/4736286"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-TX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1439",
+          "url": "https://www.wikidata.org/wiki/Q1439"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4736286/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q829",
+      "name": "Utah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5549030",
+          "url": "https://www.geonames.org/5549030"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-UT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q829",
+          "url": "https://www.wikidata.org/wiki/Q829"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5549030/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1370",
+      "name": "Virginia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6254928",
+          "url": "https://www.geonames.org/6254928"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-VA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1370",
+          "url": "https://www.wikidata.org/wiki/Q1370"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/6254928/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16551",
+      "name": "Vermont",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5242283",
+          "url": "https://www.geonames.org/5242283"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-VT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16551",
+          "url": "https://www.wikidata.org/wiki/Q16551"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5242283/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1223",
+      "name": "Washington",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5815135",
+          "url": "https://www.geonames.org/5815135"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-WA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1223",
+          "url": "https://www.wikidata.org/wiki/Q1223"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5815135/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1537",
+      "name": "Wisconsin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5279468",
+          "url": "https://www.geonames.org/5279468"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-WI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1537",
+          "url": "https://www.wikidata.org/wiki/Q1537"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5279468/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1371",
+      "name": "West Virginia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:4826850",
+          "url": "https://www.geonames.org/4826850"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-WV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1371",
+          "url": "https://www.wikidata.org/wiki/Q1371"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/4826850/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1214",
+      "name": "Wyoming",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q30"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:5843591",
+          "url": "https://www.geonames.org/5843591"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "US-WY"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1214",
+          "url": "https://www.wikidata.org/wiki/Q1214"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/5843591/"
+      }
+    }
+  ]
+}

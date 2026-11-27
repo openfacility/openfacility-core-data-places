@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3196066/",
+      "name": "Lukavica",
+      "latitude": 44.76452,
+      "longitude": 18.16887,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11198"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q225"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3196066",
+          "url": "https://www.geonames.org/3196066"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3120593",
+          "url": "https://www.wikidata.org/wiki/Q3120593"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3120593"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3191281/",
+      "name": "Sarajevo",
+      "latitude": 43.84864,
+      "longitude": 18.35644,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11198"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q225"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3191281",
+          "url": "https://www.geonames.org/3191281"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11194",
+          "url": "https://www.wikidata.org/wiki/Q11194"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q11194"
+      }
+    }
+  ]
+}

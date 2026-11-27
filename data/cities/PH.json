@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1726339/",
+      "name": "Batac City",
+      "latitude": 18.0554,
+      "longitude": 120.56489,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12933"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q928"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1726339",
+          "url": "https://www.geonames.org/1726339"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1714865/",
+      "name": "Diliman Primero",
+      "latitude": 15.0247,
+      "longitude": 120.95208,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q13617"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q928"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1714865",
+          "url": "https://www.geonames.org/1714865"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1701668/",
+      "name": "Manila",
+      "latitude": 14.6042,
+      "longitude": 120.9822,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q13580"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q928"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1701668",
+          "url": "https://www.geonames.org/1701668"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1461",
+          "url": "https://www.wikidata.org/wiki/Q1461"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1461"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1700360/",
+      "name": "Mati",
+      "latitude": 6.95508,
+      "longitude": 126.21655,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q13694"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q928"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1700360",
+          "url": "https://www.geonames.org/1700360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q314686",
+          "url": "https://www.wikidata.org/wiki/Q314686"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q314686"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1692192/",
+      "name": "Quezon City",
+      "latitude": 14.6488,
+      "longitude": 121.0509,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q13580"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q928"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1692192",
+          "url": "https://www.geonames.org/1692192"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1475",
+          "url": "https://www.wikidata.org/wiki/Q1475"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1475"
+      }
+    }
+  ]
+}

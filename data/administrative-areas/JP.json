@@ -1,0 +1,1452 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q17",
+      "name": "Japan",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861060",
+          "url": "https://www.geonames.org/1861060"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "JP"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "JPN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "392"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17",
+          "url": "https://www.wikidata.org/wiki/Q17"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1861060/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1037393",
+      "name": "Hokkaido",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2130037",
+          "url": "https://www.geonames.org/2130037"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-01"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1037393",
+          "url": "https://www.wikidata.org/wiki/Q1037393"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2130037/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q71699",
+      "name": "Aomori Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2130656",
+          "url": "https://www.geonames.org/2130656"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71699",
+          "url": "https://www.wikidata.org/wiki/Q71699"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2130656/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q48326",
+      "name": "Iwate Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2112518",
+          "url": "https://www.geonames.org/2112518"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-03"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q48326",
+          "url": "https://www.wikidata.org/wiki/Q48326"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2112518/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q47896",
+      "name": "Miyagi Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2111888",
+          "url": "https://www.geonames.org/2111888"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47896",
+          "url": "https://www.wikidata.org/wiki/Q47896"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2111888/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q81863",
+      "name": "Akita Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2113124",
+          "url": "https://www.geonames.org/2113124"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-05"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q81863",
+          "url": "https://www.wikidata.org/wiki/Q81863"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2113124/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q125863",
+      "name": "Yamagata Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2110554",
+          "url": "https://www.geonames.org/2110554"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q125863",
+          "url": "https://www.wikidata.org/wiki/Q125863"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2110554/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q71707",
+      "name": "Fukushima Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2112922",
+          "url": "https://www.geonames.org/2112922"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-07"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q71707",
+          "url": "https://www.wikidata.org/wiki/Q71707"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2112922/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q83273",
+      "name": "Ibaraki Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2112669",
+          "url": "https://www.geonames.org/2112669"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q83273",
+          "url": "https://www.wikidata.org/wiki/Q83273"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2112669/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q44843",
+      "name": "Tochigi Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850310",
+          "url": "https://www.geonames.org/1850310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-09"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q44843",
+          "url": "https://www.wikidata.org/wiki/Q44843"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1850310/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q129499",
+      "name": "Gunma Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863501",
+          "url": "https://www.geonames.org/1863501"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q129499",
+          "url": "https://www.wikidata.org/wiki/Q129499"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1863501/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q128186",
+      "name": "Saitama Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853226",
+          "url": "https://www.geonames.org/1853226"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q128186",
+          "url": "https://www.wikidata.org/wiki/Q128186"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1853226/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80011",
+      "name": "Chiba Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2113014",
+          "url": "https://www.geonames.org/2113014"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80011",
+          "url": "https://www.wikidata.org/wiki/Q80011"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2113014/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1490",
+      "name": "Tokyo",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850144",
+          "url": "https://www.geonames.org/1850144"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1490",
+          "url": "https://www.wikidata.org/wiki/Q1490"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1850144/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q127513",
+      "name": "Kanagawa Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860291",
+          "url": "https://www.geonames.org/1860291"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127513",
+          "url": "https://www.wikidata.org/wiki/Q127513"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1860291/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132705",
+      "name": "Niigata Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1855429",
+          "url": "https://www.geonames.org/1855429"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132705",
+          "url": "https://www.wikidata.org/wiki/Q132705"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1855429/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132929",
+      "name": "Toyama Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849872",
+          "url": "https://www.geonames.org/1849872"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132929",
+          "url": "https://www.wikidata.org/wiki/Q132929"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1849872/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131281",
+      "name": "Ishikawa Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1861387",
+          "url": "https://www.geonames.org/1861387"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131281",
+          "url": "https://www.wikidata.org/wiki/Q131281"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1861387/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q133879",
+      "name": "Fukui Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863983",
+          "url": "https://www.geonames.org/1863983"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133879",
+          "url": "https://www.wikidata.org/wiki/Q133879"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1863983/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132720",
+      "name": "Yamanashi Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848649",
+          "url": "https://www.geonames.org/1848649"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132720",
+          "url": "https://www.wikidata.org/wiki/Q132720"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1848649/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q127877",
+      "name": "Nagano Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856210",
+          "url": "https://www.geonames.org/1856210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127877",
+          "url": "https://www.wikidata.org/wiki/Q127877"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1856210/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131277",
+      "name": "Gifu Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863640",
+          "url": "https://www.geonames.org/1863640"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131277",
+          "url": "https://www.wikidata.org/wiki/Q131277"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1863640/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131320",
+      "name": "Shizuoka Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1851715",
+          "url": "https://www.geonames.org/1851715"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131320",
+          "url": "https://www.wikidata.org/wiki/Q131320"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1851715/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q80434",
+      "name": "Aichi Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1865694",
+          "url": "https://www.geonames.org/1865694"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q80434",
+          "url": "https://www.wikidata.org/wiki/Q80434"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1865694/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q128196",
+      "name": "Mie Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857352",
+          "url": "https://www.geonames.org/1857352"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q128196",
+          "url": "https://www.wikidata.org/wiki/Q128196"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1857352/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131358",
+      "name": "Shiga Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1852553",
+          "url": "https://www.geonames.org/1852553"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131358",
+          "url": "https://www.wikidata.org/wiki/Q131358"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1852553/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q120730",
+      "name": "Kyoto Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1857907",
+          "url": "https://www.geonames.org/1857907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q120730",
+          "url": "https://www.wikidata.org/wiki/Q120730"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1857907/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q122723",
+      "name": "Osaka Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853904",
+          "url": "https://www.geonames.org/1853904"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-27"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q122723",
+          "url": "https://www.wikidata.org/wiki/Q122723"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1853904/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130290",
+      "name": "Hyōgo Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862047",
+          "url": "https://www.geonames.org/1862047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130290",
+          "url": "https://www.wikidata.org/wiki/Q130290"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1862047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131287",
+      "name": "Nara Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1855608",
+          "url": "https://www.geonames.org/1855608"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131287",
+          "url": "https://www.wikidata.org/wiki/Q131287"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1855608/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q131314",
+      "name": "Wakayama Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848938",
+          "url": "https://www.geonames.org/1848938"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q131314",
+          "url": "https://www.wikidata.org/wiki/Q131314"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1848938/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q133935",
+      "name": "Tottori Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1849890",
+          "url": "https://www.geonames.org/1849890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133935",
+          "url": "https://www.wikidata.org/wiki/Q133935"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1849890/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132751",
+      "name": "Shimane Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1852442",
+          "url": "https://www.geonames.org/1852442"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132751",
+          "url": "https://www.wikidata.org/wiki/Q132751"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1852442/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q132936",
+      "name": "Okayama Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854381",
+          "url": "https://www.geonames.org/1854381"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-33"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q132936",
+          "url": "https://www.wikidata.org/wiki/Q132936"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1854381/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q617375",
+      "name": "Hiroshima Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1862413",
+          "url": "https://www.geonames.org/1862413"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-34"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q617375",
+          "url": "https://www.wikidata.org/wiki/Q617375"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1862413/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q127264",
+      "name": "Yamaguchi Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1848681",
+          "url": "https://www.geonames.org/1848681"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q127264",
+          "url": "https://www.wikidata.org/wiki/Q127264"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1848681/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q160734",
+      "name": "Tokushima Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1850157",
+          "url": "https://www.geonames.org/1850157"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-36"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q160734",
+          "url": "https://www.wikidata.org/wiki/Q160734"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1850157/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q161454",
+      "name": "Kagawa Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860834",
+          "url": "https://www.geonames.org/1860834"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-37"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q161454",
+          "url": "https://www.wikidata.org/wiki/Q161454"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1860834/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q123376",
+      "name": "Ehime Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1864226",
+          "url": "https://www.geonames.org/1864226"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-38"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q123376",
+          "url": "https://www.wikidata.org/wiki/Q123376"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1864226/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q134093",
+      "name": "Kōchi Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1859133",
+          "url": "https://www.geonames.org/1859133"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-39"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q134093",
+          "url": "https://www.wikidata.org/wiki/Q134093"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1859133/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q123258",
+      "name": "Fukuoka Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1863958",
+          "url": "https://www.geonames.org/1863958"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-40"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q123258",
+          "url": "https://www.wikidata.org/wiki/Q123258"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1863958/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q160420",
+      "name": "Saga Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1853299",
+          "url": "https://www.geonames.org/1853299"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q160420",
+          "url": "https://www.wikidata.org/wiki/Q160420"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1853299/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q169376",
+      "name": "Nagasaki Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856156",
+          "url": "https://www.geonames.org/1856156"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q169376",
+          "url": "https://www.wikidata.org/wiki/Q169376"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1856156/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130308",
+      "name": "Kumamoto Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1858419",
+          "url": "https://www.geonames.org/1858419"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-43"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130308",
+          "url": "https://www.wikidata.org/wiki/Q130308"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1858419/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q133924",
+      "name": "Ōita Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854484",
+          "url": "https://www.geonames.org/1854484"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-44"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q133924",
+          "url": "https://www.wikidata.org/wiki/Q133924"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1854484/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q130300",
+      "name": "Miyazaki Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1856710",
+          "url": "https://www.geonames.org/1856710"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-45"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q130300",
+          "url": "https://www.wikidata.org/wiki/Q130300"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1856710/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15701",
+      "name": "Kagoshima Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1860825",
+          "url": "https://www.geonames.org/1860825"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-46"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15701",
+          "url": "https://www.wikidata.org/wiki/Q15701"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1860825/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q766445",
+      "name": "Okinawa Prefecture",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q17"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1854345",
+          "url": "https://www.geonames.org/1854345"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "JP-47"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q766445",
+          "url": "https://www.wikidata.org/wiki/Q766445"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1854345/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q213",
+      "name": "Czech Republic",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3077311",
+          "url": "https://www.geonames.org/3077311"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CZE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "203"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q213",
+          "url": "https://www.wikidata.org/wiki/Q213"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3077311/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1085",
+      "name": "Prague",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3067695",
+          "url": "https://www.geonames.org/3067695"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1085",
+          "url": "https://www.wikidata.org/wiki/Q1085"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3067695/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188399",
+      "name": "Central Bohemian Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339576",
+          "url": "https://www.geonames.org/3339576"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188399",
+          "url": "https://www.wikidata.org/wiki/Q188399"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339576/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188373",
+      "name": "South Bohemian Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339537",
+          "url": "https://www.geonames.org/3339537"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188373",
+          "url": "https://www.wikidata.org/wiki/Q188373"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339537/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46070",
+      "name": "Plzeň Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339575",
+          "url": "https://www.geonames.org/3339575"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46070",
+          "url": "https://www.wikidata.org/wiki/Q46070"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339575/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191091",
+      "name": "Karlovy Vary Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339539",
+          "url": "https://www.geonames.org/3339539"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-41"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191091",
+          "url": "https://www.wikidata.org/wiki/Q191091"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339539/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192702",
+      "name": "Ústí nad Labem Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339577",
+          "url": "https://www.geonames.org/3339577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-42"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192702",
+          "url": "https://www.wikidata.org/wiki/Q192702"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339577/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193266",
+      "name": "Liberec Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339541",
+          "url": "https://www.geonames.org/3339541"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-51"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193266",
+          "url": "https://www.wikidata.org/wiki/Q193266"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339541/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193295",
+      "name": "Hradec Králové Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339540",
+          "url": "https://www.geonames.org/3339540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-52"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193295",
+          "url": "https://www.wikidata.org/wiki/Q193295"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339540/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193317",
+      "name": "Pardubice Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339574",
+          "url": "https://www.geonames.org/3339574"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-53"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193317",
+          "url": "https://www.wikidata.org/wiki/Q193317"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339574/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190930",
+      "name": "Vysočina Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339538",
+          "url": "https://www.geonames.org/3339538"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-63"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190930",
+          "url": "https://www.wikidata.org/wiki/Q190930"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339538/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192697",
+      "name": "South Moravian Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339536",
+          "url": "https://www.geonames.org/3339536"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-64"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192697",
+          "url": "https://www.wikidata.org/wiki/Q192697"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339536/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193307",
+      "name": "Olomouc Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339542",
+          "url": "https://www.geonames.org/3339542"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-71"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193307",
+          "url": "https://www.wikidata.org/wiki/Q193307"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339542/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q192536",
+      "name": "Zlín Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339578",
+          "url": "https://www.geonames.org/3339578"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-72"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q192536",
+          "url": "https://www.wikidata.org/wiki/Q192536"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339578/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190550",
+      "name": "Moravian-Silesian Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q213"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3339573",
+          "url": "https://www.geonames.org/3339573"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CZ-80"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190550",
+          "url": "https://www.wikidata.org/wiki/Q190550"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3339573/"
+      }
+    }
+  ]
+}

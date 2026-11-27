@@ -1,0 +1,972 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q148",
+      "name": "People's Republic of China",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1814991",
+          "url": "https://www.geonames.org/1814991"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CHN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "156"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q148",
+          "url": "https://www.wikidata.org/wiki/Q148"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1814991/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40956",
+      "name": "Anhui",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1818058",
+          "url": "https://www.geonames.org/1818058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-AH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40956",
+          "url": "https://www.wikidata.org/wiki/Q40956"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1818058/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q956",
+      "name": "Beijing",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2038349",
+          "url": "https://www.geonames.org/2038349"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-BJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q956",
+          "url": "https://www.wikidata.org/wiki/Q956"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2038349/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11725",
+      "name": "Chongqing",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1814905",
+          "url": "https://www.geonames.org/1814905"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-CQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11725",
+          "url": "https://www.wikidata.org/wiki/Q11725"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1814905/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41705",
+      "name": "Fujian",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1811017",
+          "url": "https://www.geonames.org/1811017"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-FJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41705",
+          "url": "https://www.wikidata.org/wiki/Q41705"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1811017/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15175",
+      "name": "Guangdong",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809935",
+          "url": "https://www.geonames.org/1809935"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-GD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15175",
+          "url": "https://www.wikidata.org/wiki/Q15175"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1809935/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42392",
+      "name": "Gansu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1810676",
+          "url": "https://www.geonames.org/1810676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-GS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42392",
+          "url": "https://www.wikidata.org/wiki/Q42392"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1810676/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15176",
+      "name": "Guangxi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809867",
+          "url": "https://www.geonames.org/1809867"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-GX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15176",
+          "url": "https://www.wikidata.org/wiki/Q15176"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1809867/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q47097",
+      "name": "Guizhou",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809445",
+          "url": "https://www.geonames.org/1809445"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-GZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47097",
+          "url": "https://www.wikidata.org/wiki/Q47097"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1809445/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43684",
+      "name": "Henan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808520",
+          "url": "https://www.geonames.org/1808520"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-HA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43684",
+          "url": "https://www.wikidata.org/wiki/Q43684"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1808520/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46862",
+      "name": "Hubei",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806949",
+          "url": "https://www.geonames.org/1806949"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-HB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46862",
+          "url": "https://www.wikidata.org/wiki/Q46862"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1806949/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21208",
+      "name": "Hebei",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1808773",
+          "url": "https://www.geonames.org/1808773"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-HE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21208",
+          "url": "https://www.wikidata.org/wiki/Q21208"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1808773/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q42200",
+      "name": "Hainan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1809054",
+          "url": "https://www.geonames.org/1809054"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-HI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42200",
+          "url": "https://www.wikidata.org/wiki/Q42200"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1809054/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19206",
+      "name": "Heilongjiang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036965",
+          "url": "https://www.geonames.org/2036965"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-HL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19206",
+          "url": "https://www.wikidata.org/wiki/Q19206"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2036965/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45761",
+      "name": "Hunan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806691",
+          "url": "https://www.geonames.org/1806691"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-HN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45761",
+          "url": "https://www.wikidata.org/wiki/Q45761"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1806691/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45208",
+      "name": "Jilin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036500",
+          "url": "https://www.geonames.org/2036500"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-JL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45208",
+          "url": "https://www.wikidata.org/wiki/Q45208"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2036500/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16963",
+      "name": "Jiangsu",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806260",
+          "url": "https://www.geonames.org/1806260"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-JS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16963",
+          "url": "https://www.wikidata.org/wiki/Q16963"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1806260/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57052",
+      "name": "Jiangxi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1806222",
+          "url": "https://www.geonames.org/1806222"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-JX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57052",
+          "url": "https://www.wikidata.org/wiki/Q57052"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1806222/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43934",
+      "name": "Liaoning",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2036115",
+          "url": "https://www.geonames.org/2036115"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-LN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43934",
+          "url": "https://www.wikidata.org/wiki/Q43934"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2036115/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q41079",
+      "name": "Inner Mongolia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2035607",
+          "url": "https://www.geonames.org/2035607"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-NM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q41079",
+          "url": "https://www.wikidata.org/wiki/Q41079"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2035607/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q57448",
+      "name": "Ningxia",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1799355",
+          "url": "https://www.geonames.org/1799355"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-NX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q57448",
+          "url": "https://www.wikidata.org/wiki/Q57448"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1799355/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45833",
+      "name": "Qinghai",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1280239",
+          "url": "https://www.geonames.org/1280239"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-QH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45833",
+          "url": "https://www.wikidata.org/wiki/Q45833"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1280239/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19770",
+      "name": "Sichuan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1794299",
+          "url": "https://www.geonames.org/1794299"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-SC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19770",
+          "url": "https://www.wikidata.org/wiki/Q19770"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1794299/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43407",
+      "name": "Shandong",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1796328",
+          "url": "https://www.geonames.org/1796328"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-SD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43407",
+          "url": "https://www.wikidata.org/wiki/Q43407"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1796328/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q8686",
+      "name": "Shanghai",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1796231",
+          "url": "https://www.geonames.org/1796231"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q8686",
+          "url": "https://www.wikidata.org/wiki/Q8686"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1796231/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q47974",
+      "name": "Shaanxi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1796480",
+          "url": "https://www.geonames.org/1796480"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-SN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q47974",
+          "url": "https://www.wikidata.org/wiki/Q47974"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1796480/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q46913",
+      "name": "Shanxi",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1795912",
+          "url": "https://www.geonames.org/1795912"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-SX"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q46913",
+          "url": "https://www.wikidata.org/wiki/Q46913"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1795912/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q11736",
+      "name": "Tianjin",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1792943",
+          "url": "https://www.geonames.org/1792943"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-TJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q11736",
+          "url": "https://www.wikidata.org/wiki/Q11736"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1792943/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q34800",
+      "name": "Xinjiang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1529047",
+          "url": "https://www.geonames.org/1529047"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-XJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q34800",
+          "url": "https://www.wikidata.org/wiki/Q34800"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1529047/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q17269",
+      "name": "Tibet Autonomous Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1279685",
+          "url": "https://www.geonames.org/1279685"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-XZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q17269",
+          "url": "https://www.wikidata.org/wiki/Q17269"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1279685/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q43194",
+      "name": "Yunnan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1785694",
+          "url": "https://www.geonames.org/1785694"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-YN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43194",
+          "url": "https://www.wikidata.org/wiki/Q43194"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1785694/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16967",
+      "name": "Zhejiang",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q148"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1784764",
+          "url": "https://www.geonames.org/1784764"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CN-ZJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16967",
+          "url": "https://www.wikidata.org/wiki/Q16967"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1784764/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13118119/",
+      "name": "Dover",
+      "latitude": 1.30458,
+      "longitude": 103.78031,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q334"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13118119",
+          "url": "https://www.geonames.org/13118119"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1881955/",
+      "name": "Jurong West",
+      "latitude": 1.35028,
+      "longitude": 103.72278,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q334"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1881955",
+          "url": "https://www.geonames.org/1881955"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q6315392",
+          "url": "https://www.wikidata.org/wiki/Q6315392"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q6315392"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880515/",
+      "name": "Kent Ridge",
+      "latitude": 1.29306,
+      "longitude": 103.78444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q334"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1880515",
+          "url": "https://www.geonames.org/1880515"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/",
+      "name": "Singapore",
+      "latitude": 1.28967,
+      "longitude": 103.85007,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q334"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1880252",
+          "url": "https://www.geonames.org/1880252"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49755161",
+          "url": "https://www.wikidata.org/wiki/Q49755161"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49755161"
+      }
+    }
+  ]
+}

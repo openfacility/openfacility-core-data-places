@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1651944/",
+      "name": "Vientiane",
+      "latitude": 17.96667,
+      "longitude": 102.6,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q390377"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q819"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1651944",
+          "url": "https://www.geonames.org/1651944"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9326",
+          "url": "https://www.wikidata.org/wiki/Q9326"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9326"
+      }
+    }
+  ]
+}

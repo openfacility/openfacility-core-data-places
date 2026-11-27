@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q846",
+      "name": "Qatar",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:289688",
+          "url": "https://www.geonames.org/289688"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "QA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "QAT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "634"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q846",
+          "url": "https://www.wikidata.org/wiki/Q846"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/289688/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3861",
+      "name": "Doha",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:389470",
+          "url": "https://www.geonames.org/389470"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-DA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3861",
+          "url": "https://www.wikidata.org/wiki/Q3861"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/389470/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1156471",
+      "name": "Al Khor",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:389465",
+          "url": "https://www.geonames.org/389465"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-KH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1156471",
+          "url": "https://www.wikidata.org/wiki/Q1156471"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/389465/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q310872",
+      "name": "Al Shamal",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:389462",
+          "url": "https://www.geonames.org/389462"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-MS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310872",
+          "url": "https://www.wikidata.org/wiki/Q310872"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/389462/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q311272",
+      "name": "Al Rayyan Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:389469",
+          "url": "https://www.geonames.org/389469"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-RA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q311272",
+          "url": "https://www.wikidata.org/wiki/Q311272"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/389469/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q12188815",
+      "name": "Al-Shahaniya",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11777514",
+          "url": "https://www.geonames.org/11777514"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-SH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q12188815",
+          "url": "https://www.wikidata.org/wiki/Q12188815"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11777514/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q990414",
+      "name": "Umm Salal Municipality",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:389467",
+          "url": "https://www.geonames.org/389467"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-US"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q990414",
+          "url": "https://www.wikidata.org/wiki/Q990414"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/389467/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q310893",
+      "name": "Al Wakrah",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:389472",
+          "url": "https://www.geonames.org/389472"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-WA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310893",
+          "url": "https://www.wikidata.org/wiki/Q310893"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/389472/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q310786",
+      "name": "Al Daayen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q846"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8030540",
+          "url": "https://www.geonames.org/8030540"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "QA-ZA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q310786",
+          "url": "https://www.wikidata.org/wiki/Q310786"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/8030540/"
+      }
+    }
+  ]
+}

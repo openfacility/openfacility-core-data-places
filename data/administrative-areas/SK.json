@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q214",
+      "name": "Slovakia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3057568",
+          "url": "https://www.geonames.org/3057568"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "SK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "SVK"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "703"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q214",
+          "url": "https://www.wikidata.org/wiki/Q214"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3057568/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q183640",
+      "name": "Banská Bystrica Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3343954",
+          "url": "https://www.geonames.org/3343954"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-BC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183640",
+          "url": "https://www.wikidata.org/wiki/Q183640"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3343954/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q183498",
+      "name": "Bratislava Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3343955",
+          "url": "https://www.geonames.org/3343955"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-BL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183498",
+          "url": "https://www.wikidata.org/wiki/Q183498"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3343955/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q186295",
+      "name": "Košice Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865084",
+          "url": "https://www.geonames.org/865084"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-KI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q186295",
+          "url": "https://www.wikidata.org/wiki/Q186295"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865084/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q184548",
+      "name": "Nitra Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3343956",
+          "url": "https://www.geonames.org/3343956"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-NI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184548",
+          "url": "https://www.wikidata.org/wiki/Q184548"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3343956/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q189001",
+      "name": "Prešov Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865085",
+          "url": "https://www.geonames.org/865085"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-PV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189001",
+          "url": "https://www.wikidata.org/wiki/Q189001"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865085/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181342",
+      "name": "Trnava Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3343958",
+          "url": "https://www.geonames.org/3343958"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-TA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181342",
+          "url": "https://www.wikidata.org/wiki/Q181342"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3343958/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q183139",
+      "name": "Trenčín Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3343957",
+          "url": "https://www.geonames.org/3343957"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-TC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q183139",
+          "url": "https://www.wikidata.org/wiki/Q183139"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3343957/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q184228",
+      "name": "Žilina region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q214"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3056506",
+          "url": "https://www.geonames.org/3056506"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "SK-ZI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184228",
+          "url": "https://www.wikidata.org/wiki/Q184228"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3056506/"
+      }
+    }
+  ]
+}

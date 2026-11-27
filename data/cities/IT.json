@@ -1,0 +1,6642 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183587/",
+      "name": "Abano Terme",
+      "latitude": 45.35753,
+      "longitude": 11.78725,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183587",
+          "url": "https://www.geonames.org/3183587"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30021869",
+          "url": "https://www.wikidata.org/wiki/Q30021869"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30021869"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183573/",
+      "name": "Abbiategrasso",
+      "latitude": 45.39821,
+      "longitude": 8.91678,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183573",
+          "url": "https://www.geonames.org/3183573"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30021909",
+          "url": "https://www.wikidata.org/wiki/Q30021909"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30021909"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183417/",
+      "name": "Agrate Brianza",
+      "latitude": 45.57431,
+      "longitude": 9.34793,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183417",
+          "url": "https://www.geonames.org/3183417"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022017",
+          "url": "https://www.wikidata.org/wiki/Q30022017"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022017"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183299/",
+      "name": "Alessandria",
+      "latitude": 44.90924,
+      "longitude": 8.61007,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183299",
+          "url": "https://www.geonames.org/3183299"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280459",
+          "url": "https://www.wikidata.org/wiki/Q49280459"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280459"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183284/",
+      "name": "Alghero",
+      "latitude": 40.55969,
+      "longitude": 8.31953,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183284",
+          "url": "https://www.geonames.org/3183284"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022122",
+          "url": "https://www.wikidata.org/wiki/Q30022122"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022122"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2525729/",
+      "name": "Altofonte",
+      "latitude": 38.04298,
+      "longitude": 13.29434,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2525729",
+          "url": "https://www.geonames.org/2525729"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022173",
+          "url": "https://www.wikidata.org/wiki/Q30022173"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022173"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183089/",
+      "name": "Ancona",
+      "latitude": 43.60717,
+      "longitude": 13.5103,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3183089",
+          "url": "https://www.geonames.org/3183089"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182997/",
+      "name": "Aosta",
+      "latitude": 45.73764,
+      "longitude": 7.31722,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1222"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182997",
+          "url": "https://www.geonames.org/3182997"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295396",
+          "url": "https://www.wikidata.org/wiki/Q49295396"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295396"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8378911/",
+      "name": "Arcavacata",
+      "latitude": 39.35846,
+      "longitude": 16.20844,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8378911",
+          "url": "https://www.geonames.org/8378911"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18429554",
+          "url": "https://www.wikidata.org/wiki/Q18429554"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18429554"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182884/",
+      "name": "Arezzo",
+      "latitude": 43.46276,
+      "longitude": 11.88068,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182884",
+          "url": "https://www.geonames.org/3182884"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9160295",
+          "url": "https://www.wikidata.org/wiki/Q9160295"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9160295"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182854/",
+      "name": "Ariano Irpino-Martiri",
+      "latitude": 41.16024,
+      "longitude": 15.10625,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182854",
+          "url": "https://www.geonames.org/3182854"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49281021",
+          "url": "https://www.wikidata.org/wiki/Q49281021"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49281021"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182822/",
+      "name": "Arnesano",
+      "latitude": 40.33679,
+      "longitude": 18.09145,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182822",
+          "url": "https://www.geonames.org/3182822"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022354",
+          "url": "https://www.wikidata.org/wiki/Q30022354"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022354"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182747/",
+      "name": "Ascoli Satriano",
+      "latitude": 41.20365,
+      "longitude": 15.56646,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182747",
+          "url": "https://www.geonames.org/3182747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022393",
+          "url": "https://www.wikidata.org/wiki/Q30022393"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022393"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182650/",
+      "name": "Avellino",
+      "latitude": 40.91494,
+      "longitude": 14.79103,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182650",
+          "url": "https://www.geonames.org/3182650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280477",
+          "url": "https://www.wikidata.org/wiki/Q49280477"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280477"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182640/",
+      "name": "Aversa",
+      "latitude": 40.97259,
+      "longitude": 14.20745,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182640",
+          "url": "https://www.geonames.org/3182640"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022442",
+          "url": "https://www.wikidata.org/wiki/Q30022442"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022442"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182635/",
+      "name": "Aviano",
+      "latitude": 46.07056,
+      "longitude": 12.59472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1250"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182635",
+          "url": "https://www.geonames.org/3182635"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022446",
+          "url": "https://www.wikidata.org/wiki/Q30022446"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022446"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181599/",
+      "name": "Bacino del Brasimone",
+      "latitude": 44.12401,
+      "longitude": 11.1137,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181599",
+          "url": "https://www.geonames.org/3181599"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3825837",
+          "url": "https://www.wikidata.org/wiki/Q3825837"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3825837"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182358/",
+      "name": "Barga",
+      "latitude": 44.0731,
+      "longitude": 10.47789,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182358",
+          "url": "https://www.geonames.org/3182358"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182351/",
+      "name": "Bari",
+      "latitude": 41.12066,
+      "longitude": 16.86982,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182351",
+          "url": "https://www.geonames.org/3182351"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182337/",
+      "name": "Baronissi",
+      "latitude": 40.74817,
+      "longitude": 14.7738,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182337",
+          "url": "https://www.geonames.org/3182337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022619",
+          "url": "https://www.wikidata.org/wiki/Q30022619"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022619"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182210/",
+      "name": "Belluno",
+      "latitude": 46.14262,
+      "longitude": 12.2156,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182210",
+          "url": "https://www.geonames.org/3182210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280492",
+          "url": "https://www.wikidata.org/wiki/Q49280492"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280492"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182179/",
+      "name": "Benevento",
+      "latitude": 41.1307,
+      "longitude": 14.77816,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182179",
+          "url": "https://www.geonames.org/3182179"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20988114",
+          "url": "https://www.wikidata.org/wiki/Q20988114"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q20988114"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182164/",
+      "name": "Bergamo",
+      "latitude": 45.69601,
+      "longitude": 9.66721,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182164",
+          "url": "https://www.geonames.org/3182164"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182119/",
+      "name": "Besana in Brianza",
+      "latitude": 45.70235,
+      "longitude": 9.2947,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182119",
+          "url": "https://www.geonames.org/3182119"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30022792",
+          "url": "https://www.wikidata.org/wiki/Q30022792"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30022792"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182043/",
+      "name": "Biella",
+      "latitude": 45.56304,
+      "longitude": 8.05796,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3182043",
+          "url": "https://www.geonames.org/3182043"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280497",
+          "url": "https://www.wikidata.org/wiki/Q49280497"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280497"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181928/",
+      "name": "Bologna",
+      "latitude": 44.49381,
+      "longitude": 11.33875,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181928",
+          "url": "https://www.geonames.org/3181928"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295398",
+          "url": "https://www.wikidata.org/wiki/Q49295398"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295398"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181913/",
+      "name": "Bolzano",
+      "latitude": 46.49067,
+      "longitude": 11.33982,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181913",
+          "url": "https://www.geonames.org/3181913"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280504",
+          "url": "https://www.wikidata.org/wiki/Q49280504"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280504"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181554/",
+      "name": "Brescia",
+      "latitude": 45.53558,
+      "longitude": 10.21472,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181554",
+          "url": "https://www.geonames.org/3181554"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280505",
+          "url": "https://www.wikidata.org/wiki/Q49280505"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280505"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181548/",
+      "name": "Bresso",
+      "latitude": 45.53792,
+      "longitude": 9.18921,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181548",
+          "url": "https://www.geonames.org/3181548"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023136",
+          "url": "https://www.wikidata.org/wiki/Q30023136"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023136"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181528/",
+      "name": "Brindisi",
+      "latitude": 40.63215,
+      "longitude": 17.93607,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181528",
+          "url": "https://www.geonames.org/3181528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280507",
+          "url": "https://www.wikidata.org/wiki/Q49280507"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280507"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6534226/",
+      "name": "Buccinasco",
+      "latitude": 45.40703,
+      "longitude": 9.1083,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6534226",
+          "url": "https://www.geonames.org/6534226"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181355/",
+      "name": "Busto Arsizio",
+      "latitude": 45.61128,
+      "longitude": 8.84914,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181355",
+          "url": "https://www.geonames.org/3181355"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023274",
+          "url": "https://www.wikidata.org/wiki/Q30023274"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023274"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2525473/",
+      "name": "Cagliari",
+      "latitude": 39.23054,
+      "longitude": 9.11917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2525473",
+          "url": "https://www.geonames.org/2525473"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181199/",
+      "name": "Calenzano",
+      "latitude": 43.85447,
+      "longitude": 11.16608,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181199",
+          "url": "https://www.geonames.org/3181199"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023363",
+          "url": "https://www.wikidata.org/wiki/Q30023363"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023363"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181094/",
+      "name": "Camerino",
+      "latitude": 43.13866,
+      "longitude": 13.06785,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3181094",
+          "url": "https://www.geonames.org/3181094"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023444",
+          "url": "https://www.wikidata.org/wiki/Q30023444"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023444"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3180991/",
+      "name": "Campobasso",
+      "latitude": 41.55947,
+      "longitude": 14.66737,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1443"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3180991",
+          "url": "https://www.geonames.org/3180991"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3180901/",
+      "name": "Camugnano",
+      "latitude": 44.1711,
+      "longitude": 11.08828,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3180901",
+          "url": "https://www.geonames.org/3180901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023553",
+          "url": "https://www.wikidata.org/wiki/Q30023553"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023553"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3180601/",
+      "name": "Capua",
+      "latitude": 41.10519,
+      "longitude": 14.21269,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3180601",
+          "url": "https://www.geonames.org/3180601"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023700",
+          "url": "https://www.wikidata.org/wiki/Q30023700"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023700"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3180224/",
+      "name": "Casalecchio di Reno",
+      "latitude": 44.47563,
+      "longitude": 11.27495,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3180224",
+          "url": "https://www.geonames.org/3180224"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30023914",
+          "url": "https://www.wikidata.org/wiki/Q30023914"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30023914"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179866/",
+      "name": "Caserta",
+      "latitude": 41.07262,
+      "longitude": 14.33231,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179866",
+          "url": "https://www.geonames.org/3179866"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280520",
+          "url": "https://www.wikidata.org/wiki/Q49280520"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280520"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179781/",
+      "name": "Cassino",
+      "latitude": 41.48581,
+      "longitude": 13.82835,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179781",
+          "url": "https://www.geonames.org/3179781"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179680/",
+      "name": "Castel Gandolfo",
+      "latitude": 41.74875,
+      "longitude": 12.64975,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179680",
+          "url": "https://www.geonames.org/3179680"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024117",
+          "url": "https://www.wikidata.org/wiki/Q30024117"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024117"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179697/",
+      "name": "Castelfidardo",
+      "latitude": 43.45916,
+      "longitude": 13.55044,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179697",
+          "url": "https://www.geonames.org/3179697"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024171",
+          "url": "https://www.wikidata.org/wiki/Q30024171"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024171"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179656/",
+      "name": "Castellana Grotte",
+      "latitude": 40.88643,
+      "longitude": 17.16549,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179656",
+          "url": "https://www.geonames.org/3179656"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024198",
+          "url": "https://www.wikidata.org/wiki/Q30024198"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024198"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179649/",
+      "name": "Castellarano",
+      "latitude": 44.51825,
+      "longitude": 10.73727,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179649",
+          "url": "https://www.geonames.org/3179649"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024206",
+          "url": "https://www.wikidata.org/wiki/Q30024206"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024206"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2525068/",
+      "name": "Catania",
+      "latitude": 37.49223,
+      "longitude": 15.07041,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2525068",
+          "url": "https://www.geonames.org/2525068"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2525059/",
+      "name": "Catanzaro",
+      "latitude": 38.88247,
+      "longitude": 16.60086,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2525059",
+          "url": "https://www.geonames.org/2525059"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295400",
+          "url": "https://www.wikidata.org/wiki/Q49295400"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295400"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13607979/",
+      "name": "Centro",
+      "latitude": 45.07119,
+      "longitude": 7.68376,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13607979",
+          "url": "https://www.geonames.org/13607979"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179066/",
+      "name": "Cernusco sul Naviglio",
+      "latitude": 45.52526,
+      "longitude": 9.33297,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3179066",
+          "url": "https://www.geonames.org/3179066"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024577",
+          "url": "https://www.wikidata.org/wiki/Q30024577"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024577"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178957/",
+      "name": "Cesena",
+      "latitude": 44.1391,
+      "longitude": 12.24315,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178957",
+          "url": "https://www.geonames.org/3178957"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024628",
+          "url": "https://www.wikidata.org/wiki/Q30024628"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024628"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178796/",
+      "name": "Chieti",
+      "latitude": 42.34827,
+      "longitude": 14.16494,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178796",
+          "url": "https://www.geonames.org/3178796"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/13607980/",
+      "name": "Chieti Scalo",
+      "latitude": 42.35904,
+      "longitude": 14.13867,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:13607980",
+          "url": "https://www.geonames.org/13607980"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178676/",
+      "name": "Cineto Romano",
+      "latitude": 42.05014,
+      "longitude": 12.9608,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178676",
+          "url": "https://www.geonames.org/3178676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024759",
+          "url": "https://www.wikidata.org/wiki/Q30024759"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024759"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178671/",
+      "name": "Cinisello Balsamo",
+      "latitude": 45.55823,
+      "longitude": 9.21495,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178671",
+          "url": "https://www.geonames.org/3178671"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024766",
+          "url": "https://www.wikidata.org/wiki/Q30024766"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024766"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178650/",
+      "name": "Ciriè",
+      "latitude": 45.23486,
+      "longitude": 7.60125,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178650",
+          "url": "https://www.geonames.org/3178650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024782",
+          "url": "https://www.wikidata.org/wiki/Q30024782"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024782"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170102/",
+      "name": "Civitanova Marche",
+      "latitude": 43.30491,
+      "longitude": 13.72068,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170102",
+          "url": "https://www.geonames.org/3170102"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024842",
+          "url": "https://www.wikidata.org/wiki/Q30024842"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024842"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535271/",
+      "name": "Colleretto Giacosa",
+      "latitude": 45.43286,
+      "longitude": 7.79852,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535271",
+          "url": "https://www.geonames.org/6535271"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30024948",
+          "url": "https://www.wikidata.org/wiki/Q30024948"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30024948"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178229/",
+      "name": "Como",
+      "latitude": 45.80819,
+      "longitude": 9.0832,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178229",
+          "url": "https://www.geonames.org/3178229"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3178135/",
+      "name": "Coppito",
+      "latitude": 42.3673,
+      "longitude": 13.34358,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3178135",
+          "url": "https://www.geonames.org/3178135"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18426700",
+          "url": "https://www.wikidata.org/wiki/Q18426700"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18426700"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524907/",
+      "name": "Cosenza",
+      "latitude": 39.2989,
+      "longitude": 16.25307,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2524907",
+          "url": "https://www.geonames.org/2524907"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280530",
+          "url": "https://www.wikidata.org/wiki/Q49280530"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280530"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177838/",
+      "name": "Cremona",
+      "latitude": 45.13325,
+      "longitude": 10.02129,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177838",
+          "url": "https://www.geonames.org/3177838"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177650/",
+      "name": "Dalmine",
+      "latitude": 45.64933,
+      "longitude": 9.60617,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177650",
+          "url": "https://www.geonames.org/3177650"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025375",
+          "url": "https://www.wikidata.org/wiki/Q30025375"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025375"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535334/",
+      "name": "Donato",
+      "latitude": 45.52626,
+      "longitude": 7.90962,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535334",
+          "url": "https://www.geonames.org/6535334"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025470",
+          "url": "https://www.wikidata.org/wiki/Q30025470"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025470"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524819/",
+      "name": "Enna",
+      "latitude": 37.5655,
+      "longitude": 14.27433,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2524819",
+          "url": "https://www.geonames.org/2524819"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177337/",
+      "name": "Este",
+      "latitude": 45.22338,
+      "longitude": 11.66379,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177337",
+          "url": "https://www.geonames.org/3177337"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33672460",
+          "url": "https://www.wikidata.org/wiki/Q33672460"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33672460"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177300/",
+      "name": "Faenza",
+      "latitude": 44.29007,
+      "longitude": 11.87948,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177300",
+          "url": "https://www.geonames.org/3177300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025591",
+          "url": "https://www.wikidata.org/wiki/Q30025591"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025591"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177219/",
+      "name": "Fano",
+      "latitude": 43.84052,
+      "longitude": 13.01665,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177219",
+          "url": "https://www.geonames.org/3177219"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025624",
+          "url": "https://www.wikidata.org/wiki/Q30025624"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025624"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177090/",
+      "name": "Ferrara",
+      "latitude": 44.83804,
+      "longitude": 11.62057,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3177090",
+          "url": "https://www.geonames.org/3177090"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280558",
+          "url": "https://www.wikidata.org/wiki/Q49280558"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280558"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6534964/",
+      "name": "Filago",
+      "latitude": 45.63758,
+      "longitude": 9.55635,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6534964",
+          "url": "https://www.geonames.org/6534964"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025716",
+          "url": "https://www.wikidata.org/wiki/Q30025716"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025716"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176949/",
+      "name": "Fisciano",
+      "latitude": 40.77175,
+      "longitude": 14.79454,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176949",
+          "url": "https://www.geonames.org/3176949"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025740",
+          "url": "https://www.wikidata.org/wiki/Q30025740"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025740"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176959/",
+      "name": "Florence",
+      "latitude": 43.77925,
+      "longitude": 11.24626,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176959",
+          "url": "https://www.geonames.org/3176959"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176885/",
+      "name": "Foggia",
+      "latitude": 41.45845,
+      "longitude": 15.55188,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176885",
+          "url": "https://www.geonames.org/3176885"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13464",
+          "url": "https://www.wikidata.org/wiki/Q13464"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13464"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176682/",
+      "name": "Fornovo di Taro",
+      "latitude": 44.69465,
+      "longitude": 10.10178,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176682",
+          "url": "https://www.geonames.org/3176682"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025833",
+          "url": "https://www.wikidata.org/wiki/Q30025833"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025833"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3218993/",
+      "name": "Fossò",
+      "latitude": 45.3858,
+      "longitude": 12.04627,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3218993",
+          "url": "https://www.geonames.org/3218993"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025851",
+          "url": "https://www.wikidata.org/wiki/Q30025851"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025851"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176589/",
+      "name": "Frascati",
+      "latitude": 41.8091,
+      "longitude": 12.67942,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176589",
+          "url": "https://www.geonames.org/3176589"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025877",
+          "url": "https://www.wikidata.org/wiki/Q30025877"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025877"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176515/",
+      "name": "Frosinone",
+      "latitude": 41.63976,
+      "longitude": 13.34109,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176515",
+          "url": "https://www.geonames.org/3176515"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280565",
+          "url": "https://www.wikidata.org/wiki/Q49280565"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280565"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176379/",
+      "name": "Galliate",
+      "latitude": 45.47942,
+      "longitude": 8.69815,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176379",
+          "url": "https://www.geonames.org/3176379"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30025963",
+          "url": "https://www.wikidata.org/wiki/Q30025963"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30025963"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176219/",
+      "name": "Genoa",
+      "latitude": 44.40478,
+      "longitude": 8.94439,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1256"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3176219",
+          "url": "https://www.geonames.org/3176219"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33675638",
+          "url": "https://www.wikidata.org/wiki/Q33675638"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33675638"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175755/",
+      "name": "Grugliasco",
+      "latitude": 45.06516,
+      "longitude": 7.57954,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175755",
+          "url": "https://www.geonames.org/3175755"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30026256",
+          "url": "https://www.wikidata.org/wiki/Q30026256"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30026256"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175445/",
+      "name": "Isernia",
+      "latitude": 41.59603,
+      "longitude": 14.23399,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1443"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175445",
+          "url": "https://www.geonames.org/3175445"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175406/",
+      "name": "Ispra",
+      "latitude": 45.8148,
+      "longitude": 8.61294,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175406",
+          "url": "https://www.geonames.org/3175406"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30026402",
+          "url": "https://www.wikidata.org/wiki/Q30026402"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30026402"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175121/",
+      "name": "L'Aquila",
+      "latitude": 42.35055,
+      "longitude": 13.39954,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175121",
+          "url": "https://www.geonames.org/3175121"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295407",
+          "url": "https://www.wikidata.org/wiki/Q49295407"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295407"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175228/",
+      "name": "La Loggia",
+      "latitude": 44.95495,
+      "longitude": 7.66864,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175228",
+          "url": "https://www.geonames.org/3175228"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30026437",
+          "url": "https://www.wikidata.org/wiki/Q30026437"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30026437"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175238/",
+      "name": "Lainate",
+      "latitude": 45.57176,
+      "longitude": 9.02681,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175238",
+          "url": "https://www.geonames.org/3175238"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30026466",
+          "url": "https://www.wikidata.org/wiki/Q30026466"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30026466"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535126/",
+      "name": "Lambrugo",
+      "latitude": 45.75878,
+      "longitude": 9.23954,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535126",
+          "url": "https://www.geonames.org/6535126"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30026478",
+          "url": "https://www.wikidata.org/wiki/Q30026478"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30026478"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175058/",
+      "name": "Latina",
+      "latitude": 41.46614,
+      "longitude": 12.9043,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175058",
+          "url": "https://www.geonames.org/3175058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280652",
+          "url": "https://www.wikidata.org/wiki/Q49280652"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280652"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174916/",
+      "name": "Le Grazie",
+      "latitude": 44.06699,
+      "longitude": 9.83392,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1256"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174916",
+          "url": "https://www.geonames.org/3174916"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688008",
+          "url": "https://www.wikidata.org/wiki/Q688008"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q688008"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174953/",
+      "name": "Lecce",
+      "latitude": 40.35481,
+      "longitude": 18.17244,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174953",
+          "url": "https://www.geonames.org/3174953"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280654",
+          "url": "https://www.wikidata.org/wiki/Q49280654"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280654"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174945/",
+      "name": "Lecco",
+      "latitude": 45.85589,
+      "longitude": 9.39704,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174945",
+          "url": "https://www.geonames.org/3174945"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174920/",
+      "name": "Legnaro",
+      "latitude": 45.34238,
+      "longitude": 11.96482,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174920",
+          "url": "https://www.geonames.org/3174920"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30026558",
+          "url": "https://www.wikidata.org/wiki/Q30026558"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30026558"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174638/",
+      "name": "Lodi",
+      "latitude": 45.30989,
+      "longitude": 9.50085,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174638",
+          "url": "https://www.geonames.org/3174638"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280662",
+          "url": "https://www.wikidata.org/wiki/Q49280662"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280662"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174380/",
+      "name": "Macerata",
+      "latitude": 43.29789,
+      "longitude": 13.45293,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3174380",
+          "url": "https://www.geonames.org/3174380"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280665",
+          "url": "https://www.wikidata.org/wiki/Q49280665"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280665"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524321/",
+      "name": "Malfa",
+      "latitude": 38.5773,
+      "longitude": 14.83598,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2524321",
+          "url": "https://www.geonames.org/2524321"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027142",
+          "url": "https://www.wikidata.org/wiki/Q30027142"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027142"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173914/",
+      "name": "Marino",
+      "latitude": 41.76984,
+      "longitude": 12.65917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173914",
+          "url": "https://www.geonames.org/3173914"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027266",
+          "url": "https://www.wikidata.org/wiki/Q30027266"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027266"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173577/",
+      "name": "Merano",
+      "latitude": 46.66817,
+      "longitude": 11.15953,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173577",
+          "url": "https://www.geonames.org/3173577"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027458",
+          "url": "https://www.wikidata.org/wiki/Q30027458"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027458"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173576/",
+      "name": "Merate",
+      "latitude": 45.68858,
+      "longitude": 9.4208,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173576",
+          "url": "https://www.geonames.org/3173576"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027459",
+          "url": "https://www.wikidata.org/wiki/Q30027459"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027459"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524170/",
+      "name": "Messina",
+      "latitude": 38.19394,
+      "longitude": 15.55256,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2524170",
+          "url": "https://www.geonames.org/2524170"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173529/",
+      "name": "Mestre",
+      "latitude": 45.49167,
+      "longitude": 12.24538,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173529",
+          "url": "https://www.geonames.org/3173529"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q541405",
+          "url": "https://www.wikidata.org/wiki/Q541405"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q541405"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173480/",
+      "name": "Mezzolombardo",
+      "latitude": 46.20774,
+      "longitude": 11.09636,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173480",
+          "url": "https://www.geonames.org/3173480"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027508",
+          "url": "https://www.wikidata.org/wiki/Q30027508"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027508"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/",
+      "name": "Milan",
+      "latitude": 45.46427,
+      "longitude": 9.18951,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173435",
+          "url": "https://www.geonames.org/3173435"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q490",
+          "url": "https://www.wikidata.org/wiki/Q490"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q490"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524155/",
+      "name": "Milazzo",
+      "latitude": 38.22008,
+      "longitude": 15.24023,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2524155",
+          "url": "https://www.geonames.org/2524155"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027529",
+          "url": "https://www.wikidata.org/wiki/Q30027529"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027529"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173408/",
+      "name": "Minerbe",
+      "latitude": 45.23198,
+      "longitude": 11.35249,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173408",
+          "url": "https://www.geonames.org/3173408"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027544",
+          "url": "https://www.wikidata.org/wiki/Q30027544"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027544"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173331/",
+      "name": "Modena",
+      "latitude": 44.64783,
+      "longitude": 10.92539,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173331",
+          "url": "https://www.geonames.org/3173331"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280683",
+          "url": "https://www.wikidata.org/wiki/Q49280683"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280683"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173180/",
+      "name": "Moncalieri",
+      "latitude": 44.9994,
+      "longitude": 7.68236,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173180",
+          "url": "https://www.geonames.org/3173180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027654",
+          "url": "https://www.wikidata.org/wiki/Q30027654"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027654"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173153/",
+      "name": "Monfalcone",
+      "latitude": 45.80463,
+      "longitude": 13.53292,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1250"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3173153",
+          "url": "https://www.geonames.org/3173153"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027673",
+          "url": "https://www.wikidata.org/wiki/Q30027673"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027673"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524084/",
+      "name": "Monserrato",
+      "latitude": 39.25642,
+      "longitude": 9.1444,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2524084",
+          "url": "https://www.geonames.org/2524084"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027699",
+          "url": "https://www.wikidata.org/wiki/Q30027699"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027699"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172989/",
+      "name": "Montecchio",
+      "latitude": 42.66234,
+      "longitude": 12.28803,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1280"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172989",
+          "url": "https://www.geonames.org/3172989"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027800",
+          "url": "https://www.wikidata.org/wiki/Q30027800"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027800"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172979/",
+      "name": "Montecchio Maggiore-Alte Ceccato",
+      "latitude": 45.50369,
+      "longitude": 11.412,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172979",
+          "url": "https://www.geonames.org/3172979"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49286905",
+          "url": "https://www.wikidata.org/wiki/Q49286905"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49286905"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535046/",
+      "name": "Montelibretti",
+      "latitude": 42.13553,
+      "longitude": 12.73868,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535046",
+          "url": "https://www.geonames.org/6535046"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027882",
+          "url": "https://www.wikidata.org/wiki/Q30027882"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027882"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6543032/",
+      "name": "Montelibretti",
+      "latitude": 42.13553,
+      "longitude": 12.73868,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6543032",
+          "url": "https://www.geonames.org/6543032"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q242990",
+          "url": "https://www.wikidata.org/wiki/Q242990"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q242990"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172768/",
+      "name": "Monterotondo",
+      "latitude": 42.05159,
+      "longitude": 12.61969,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172768",
+          "url": "https://www.geonames.org/3172768"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30027937",
+          "url": "https://www.wikidata.org/wiki/Q30027937"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30027937"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172629/",
+      "name": "Monza",
+      "latitude": 45.58005,
+      "longitude": 9.27246,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172629",
+          "url": "https://www.geonames.org/3172629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280688",
+          "url": "https://www.wikidata.org/wiki/Q49280688"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280688"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172497/",
+      "name": "Mozzagrogna",
+      "latitude": 42.21267,
+      "longitude": 14.44258,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172497",
+          "url": "https://www.geonames.org/3172497"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028092",
+          "url": "https://www.wikidata.org/wiki/Q30028092"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028092"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172456/",
+      "name": "Murano",
+      "latitude": 45.45857,
+      "longitude": 12.35683,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172456",
+          "url": "https://www.geonames.org/3172456"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q52437",
+          "url": "https://www.wikidata.org/wiki/Q52437"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q52437"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172391/",
+      "name": "Naples",
+      "latitude": 40.88333,
+      "longitude": 14.41667,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172391",
+          "url": "https://www.geonames.org/3172391"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15123",
+          "url": "https://www.wikidata.org/wiki/Q15123"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q15123"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172394/",
+      "name": "Naples",
+      "latitude": 40.85216,
+      "longitude": 14.26811,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172394",
+          "url": "https://www.geonames.org/3172394"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295418",
+          "url": "https://www.wikidata.org/wiki/Q49295418"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295418"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172338/",
+      "name": "Negrar",
+      "latitude": 45.52918,
+      "longitude": 10.93899,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172338",
+          "url": "https://www.geonames.org/3172338"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028161",
+          "url": "https://www.wikidata.org/wiki/Q30028161"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028161"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172297/",
+      "name": "Nerviano",
+      "latitude": 45.55343,
+      "longitude": 8.9792,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172297",
+          "url": "https://www.geonames.org/3172297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028175",
+          "url": "https://www.wikidata.org/wiki/Q30028175"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028175"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523998/",
+      "name": "Noto",
+      "latitude": 36.89244,
+      "longitude": 15.06977,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523998",
+          "url": "https://www.geonames.org/2523998"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028246",
+          "url": "https://www.wikidata.org/wiki/Q30028246"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028246"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172189/",
+      "name": "Novara",
+      "latitude": 45.44694,
+      "longitude": 8.62118,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172189",
+          "url": "https://www.geonames.org/3172189"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280701",
+          "url": "https://www.wikidata.org/wiki/Q49280701"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280701"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172184/",
+      "name": "Novate Milanese",
+      "latitude": 45.5305,
+      "longitude": 9.13954,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172184",
+          "url": "https://www.geonames.org/3172184"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028259",
+          "url": "https://www.wikidata.org/wiki/Q30028259"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028259"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6534443/",
+      "name": "Novedrate",
+      "latitude": 45.69808,
+      "longitude": 9.12074,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6534443",
+          "url": "https://www.geonames.org/6534443"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028261",
+          "url": "https://www.wikidata.org/wiki/Q30028261"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028261"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172175/",
+      "name": "Noventa di Piave",
+      "latitude": 45.65981,
+      "longitude": 12.53322,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3172175",
+          "url": "https://www.geonames.org/3172175"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028266",
+          "url": "https://www.wikidata.org/wiki/Q30028266"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028266"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171986/",
+      "name": "Orbassano",
+      "latitude": 45.00547,
+      "longitude": 7.53813,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171986",
+          "url": "https://www.geonames.org/3171986"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028368",
+          "url": "https://www.wikidata.org/wiki/Q30028368"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028368"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6541995/",
+      "name": "Orbassano",
+      "latitude": 45.00384,
+      "longitude": 7.53992,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6541995",
+          "url": "https://www.geonames.org/6541995"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9519",
+          "url": "https://www.wikidata.org/wiki/Q9519"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9519"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171728/",
+      "name": "Padua",
+      "latitude": 45.40797,
+      "longitude": 11.88586,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171728",
+          "url": "https://www.geonames.org/3171728"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18510063",
+          "url": "https://www.wikidata.org/wiki/Q18510063"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18510063"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523920/",
+      "name": "Palermo",
+      "latitude": 38.1166,
+      "longitude": 13.3636,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523920",
+          "url": "https://www.geonames.org/2523920"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2656",
+          "url": "https://www.wikidata.org/wiki/Q2656"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2656"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171457/",
+      "name": "Parma",
+      "latitude": 44.79935,
+      "longitude": 10.32618,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171457",
+          "url": "https://www.geonames.org/3171457"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280715",
+          "url": "https://www.wikidata.org/wiki/Q49280715"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280715"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171370/",
+      "name": "Paullo",
+      "latitude": 45.41834,
+      "longitude": 9.40042,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171370",
+          "url": "https://www.geonames.org/3171370"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028658",
+          "url": "https://www.wikidata.org/wiki/Q30028658"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028658"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171366/",
+      "name": "Pavia",
+      "latitude": 45.19205,
+      "longitude": 9.15917,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171366",
+          "url": "https://www.geonames.org/3171366"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280716",
+          "url": "https://www.wikidata.org/wiki/Q49280716"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280716"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171214/",
+      "name": "Pergine Valsugana",
+      "latitude": 46.06434,
+      "longitude": 11.23758,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171214",
+          "url": "https://www.geonames.org/3171214"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028716",
+          "url": "https://www.wikidata.org/wiki/Q30028716"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028716"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171180/",
+      "name": "Perugia",
+      "latitude": 43.1122,
+      "longitude": 12.38878,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1280"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171180",
+          "url": "https://www.geonames.org/3171180"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295423",
+          "url": "https://www.wikidata.org/wiki/Q49295423"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295423"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171168/",
+      "name": "Pescara",
+      "latitude": 42.4584,
+      "longitude": 14.20283,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171168",
+          "url": "https://www.geonames.org/3171168"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171158/",
+      "name": "Pesche",
+      "latitude": 41.60552,
+      "longitude": 14.2762,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1443"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171158",
+          "url": "https://www.geonames.org/3171158"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30028740",
+          "url": "https://www.wikidata.org/wiki/Q30028740"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30028740"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171058/",
+      "name": "Piacenza",
+      "latitude": 45.05242,
+      "longitude": 9.69342,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3171058",
+          "url": "https://www.geonames.org/3171058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280724",
+          "url": "https://www.wikidata.org/wiki/Q49280724"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280724"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170899/",
+      "name": "Piazza",
+      "latitude": 45.58725,
+      "longitude": 10.15526,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170899",
+          "url": "https://www.geonames.org/3170899"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18475898",
+          "url": "https://www.wikidata.org/wiki/Q18475898"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18475898"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170647/",
+      "name": "Pisa",
+      "latitude": 43.70853,
+      "longitude": 10.4036,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170647",
+          "url": "https://www.geonames.org/3170647"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280727",
+          "url": "https://www.wikidata.org/wiki/Q49280727"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280727"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170621/",
+      "name": "Pistoia",
+      "latitude": 43.93064,
+      "longitude": 10.92365,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170621",
+          "url": "https://www.geonames.org/3170621"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13376",
+          "url": "https://www.wikidata.org/wiki/Q13376"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13376"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170342/",
+      "name": "Pomezia",
+      "latitude": 41.66931,
+      "longitude": 12.50124,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170342",
+          "url": "https://www.geonames.org/3170342"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170335/",
+      "name": "Pompei",
+      "latitude": 40.74574,
+      "longitude": 14.49698,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170335",
+          "url": "https://www.geonames.org/3170335"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029002",
+          "url": "https://www.wikidata.org/wiki/Q30029002"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029002"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170315/",
+      "name": "Ponte",
+      "latitude": 41.21554,
+      "longitude": 14.69826,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170315",
+          "url": "https://www.geonames.org/3170315"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029016",
+          "url": "https://www.wikidata.org/wiki/Q30029016"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029016"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170272/",
+      "name": "Pontedera",
+      "latitude": 43.66141,
+      "longitude": 10.63067,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170272",
+          "url": "https://www.geonames.org/3170272"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029038",
+          "url": "https://www.wikidata.org/wiki/Q30029038"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029038"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6534505/",
+      "name": "Ponteranica",
+      "latitude": 45.73248,
+      "longitude": 9.65175,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6534505",
+          "url": "https://www.geonames.org/6534505"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029043",
+          "url": "https://www.wikidata.org/wiki/Q30029043"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029043"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170116/",
+      "name": "Portici",
+      "latitude": 40.81563,
+      "longitude": 14.33716,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170116",
+          "url": "https://www.geonames.org/3170116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029077",
+          "url": "https://www.wikidata.org/wiki/Q30029077"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029077"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170027/",
+      "name": "Potenza",
+      "latitude": 40.64175,
+      "longitude": 15.80794,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1452"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170027",
+          "url": "https://www.geonames.org/3170027"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295427",
+          "url": "https://www.wikidata.org/wiki/Q49295427"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295427"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6618631/",
+      "name": "Povo",
+      "latitude": 46.06698,
+      "longitude": 11.15503,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6618631",
+          "url": "https://www.geonames.org/6618631"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2785339",
+          "url": "https://www.wikidata.org/wiki/Q2785339"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2785339"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170006/",
+      "name": "Pozzilli",
+      "latitude": 41.51142,
+      "longitude": 14.06252,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1443"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3170006",
+          "url": "https://www.geonames.org/3170006"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029119",
+          "url": "https://www.wikidata.org/wiki/Q30029119"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029119"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169984/",
+      "name": "Pozzuoli",
+      "latitude": 40.84394,
+      "longitude": 14.0952,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169984",
+          "url": "https://www.geonames.org/3169984"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029127",
+          "url": "https://www.wikidata.org/wiki/Q30029127"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029127"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535784/",
+      "name": "Pradalunga",
+      "latitude": 45.74588,
+      "longitude": 9.78225,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535784",
+          "url": "https://www.geonames.org/6535784"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029130",
+          "url": "https://www.wikidata.org/wiki/Q30029130"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029130"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169921/",
+      "name": "Prato",
+      "latitude": 43.8805,
+      "longitude": 11.09699,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169921",
+          "url": "https://www.geonames.org/3169921"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280737",
+          "url": "https://www.wikidata.org/wiki/Q49280737"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280737"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523675/",
+      "name": "Pula",
+      "latitude": 39.00727,
+      "longitude": 9.00223,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523675",
+          "url": "https://www.geonames.org/2523675"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33709168",
+          "url": "https://www.wikidata.org/wiki/Q33709168"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33709168"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169561/",
+      "name": "Ravenna",
+      "latitude": 44.41344,
+      "longitude": 12.20121,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169561",
+          "url": "https://www.geonames.org/3169561"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280740",
+          "url": "https://www.wikidata.org/wiki/Q49280740"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280740"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523630/",
+      "name": "Reggio Calabria",
+      "latitude": 38.11047,
+      "longitude": 15.66129,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523630",
+          "url": "https://www.geonames.org/2523630"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280742",
+          "url": "https://www.wikidata.org/wiki/Q49280742"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280742"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169522/",
+      "name": "Reggio nell'Emilia",
+      "latitude": 44.69825,
+      "longitude": 10.63125,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169522",
+          "url": "https://www.geonames.org/3169522"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280743",
+          "url": "https://www.wikidata.org/wiki/Q49280743"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280743"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523623/",
+      "name": "Rende",
+      "latitude": 39.33154,
+      "longitude": 16.18041,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523623",
+          "url": "https://www.geonames.org/2523623"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029317",
+          "url": "https://www.wikidata.org/wiki/Q30029317"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029317"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169361/",
+      "name": "Rimini",
+      "latitude": 44.05755,
+      "longitude": 12.56528,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169361",
+          "url": "https://www.geonames.org/3169361"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169326/",
+      "name": "Rionero in Vulture",
+      "latitude": 40.92328,
+      "longitude": 15.6711,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1452"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169326",
+          "url": "https://www.geonames.org/3169326"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029374",
+          "url": "https://www.wikidata.org/wiki/Q30029374"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029374"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8714328/",
+      "name": "Roccelletta",
+      "latitude": 38.81126,
+      "longitude": 16.5982,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1458"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8714328",
+          "url": "https://www.geonames.org/8714328"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18429424",
+          "url": "https://www.wikidata.org/wiki/Q18429424"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18429424"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/",
+      "name": "Rome",
+      "latitude": 41.89193,
+      "longitude": 12.51133,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3169070",
+          "url": "https://www.geonames.org/3169070"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220",
+          "url": "https://www.wikidata.org/wiki/Q220"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q220"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8948860/",
+      "name": "Roteglia",
+      "latitude": 44.48417,
+      "longitude": 10.68832,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8948860",
+          "url": "https://www.geonames.org/8948860"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18447346",
+          "url": "https://www.wikidata.org/wiki/Q18447346"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18447346"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168895/",
+      "name": "Rotondella",
+      "latitude": 40.17136,
+      "longitude": 16.52491,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1452"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168895",
+          "url": "https://www.geonames.org/3168895"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029620",
+          "url": "https://www.wikidata.org/wiki/Q30029620"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029620"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168854/",
+      "name": "Rovereto",
+      "latitude": 45.8904,
+      "longitude": 11.04053,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168854",
+          "url": "https://www.geonames.org/3168854"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029639",
+          "url": "https://www.wikidata.org/wiki/Q30029639"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029639"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168843/",
+      "name": "Rovigo",
+      "latitude": 45.06982,
+      "longitude": 11.79022,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168843",
+          "url": "https://www.geonames.org/3168843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280752",
+          "url": "https://www.wikidata.org/wiki/Q49280752"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280752"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168837/",
+      "name": "Rozzano",
+      "latitude": 45.38193,
+      "longitude": 9.1559,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168837",
+          "url": "https://www.geonames.org/3168837"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029645",
+          "url": "https://www.wikidata.org/wiki/Q30029645"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029645"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168673/",
+      "name": "Salerno",
+      "latitude": 40.67545,
+      "longitude": 14.79328,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168673",
+          "url": "https://www.geonames.org/3168673"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280759",
+          "url": "https://www.wikidata.org/wiki/Q49280759"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280759"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168414/",
+      "name": "San Donato Milanese",
+      "latitude": 45.41047,
+      "longitude": 9.26838,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168414",
+          "url": "https://www.geonames.org/3168414"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029861",
+          "url": "https://www.wikidata.org/wiki/Q30029861"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029861"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6537131/",
+      "name": "San Donato Milanese",
+      "latitude": 45.41807,
+      "longitude": 9.27165,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6537131",
+          "url": "https://www.geonames.org/6537131"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q42192",
+          "url": "https://www.wikidata.org/wiki/Q42192"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q42192"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168234/",
+      "name": "San Giovanni Rotondo",
+      "latitude": 41.70643,
+      "longitude": 15.7277,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3168234",
+          "url": "https://www.geonames.org/3168234"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30029959",
+          "url": "https://www.wikidata.org/wiki/Q30029959"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30029959"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3167963/",
+      "name": "San Michele All'Adige",
+      "latitude": 46.18967,
+      "longitude": 11.13212,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3167963",
+          "url": "https://www.geonames.org/3167963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49289061",
+          "url": "https://www.wikidata.org/wiki/Q49289061"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49289061"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6534511/",
+      "name": "San Paolo d'Argon",
+      "latitude": 45.68838,
+      "longitude": 9.80226,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6534511",
+          "url": "https://www.geonames.org/6534511"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030082",
+          "url": "https://www.wikidata.org/wiki/Q30030082"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030082"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3167736/",
+      "name": "Sansepolcro",
+      "latitude": 43.57258,
+      "longitude": 12.13858,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3167736",
+          "url": "https://www.geonames.org/3167736"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030220",
+          "url": "https://www.wikidata.org/wiki/Q30030220"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030220"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523347/",
+      "name": "Sant'Agata di Militello",
+      "latitude": 38.06838,
+      "longitude": 14.636,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2523347",
+          "url": "https://www.geonames.org/2523347"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030297",
+          "url": "https://www.wikidata.org/wiki/Q30030297"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030297"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3167629/",
+      "name": "Sant'Agostino",
+      "latitude": 44.79218,
+      "longitude": 11.38522,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3167629",
+          "url": "https://www.geonames.org/3167629"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q95139",
+          "url": "https://www.wikidata.org/wiki/Q95139"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q95139"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3167096/",
+      "name": "Sassari",
+      "latitude": 40.72586,
+      "longitude": 8.55552,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1462"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3167096",
+          "url": "https://www.geonames.org/3167096"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166989/",
+      "name": "Scandiano",
+      "latitude": 44.5983,
+      "longitude": 10.69558,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166989",
+          "url": "https://www.geonames.org/3166989"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030481",
+          "url": "https://www.wikidata.org/wiki/Q30030481"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030481"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166808/",
+      "name": "Segrate",
+      "latitude": 45.49185,
+      "longitude": 9.29812,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166808",
+          "url": "https://www.geonames.org/3166808"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030553",
+          "url": "https://www.wikidata.org/wiki/Q30030553"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030553"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166606/",
+      "name": "Sesto",
+      "latitude": 46.70216,
+      "longitude": 12.34962,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166606",
+          "url": "https://www.geonames.org/3166606"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030660",
+          "url": "https://www.wikidata.org/wiki/Q30030660"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030660"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166601/",
+      "name": "Sesto Fiorentino",
+      "latitude": 43.83193,
+      "longitude": 11.19924,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166601",
+          "url": "https://www.geonames.org/3166601"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030667",
+          "url": "https://www.wikidata.org/wiki/Q30030667"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030667"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166548/",
+      "name": "Siena",
+      "latitude": 43.31822,
+      "longitude": 11.33064,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166548",
+          "url": "https://www.geonames.org/3166548"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280771",
+          "url": "https://www.wikidata.org/wiki/Q49280771"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280771"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535360/",
+      "name": "Sirtori",
+      "latitude": 45.73658,
+      "longitude": 9.33085,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535360",
+          "url": "https://www.geonames.org/6535360"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030745",
+          "url": "https://www.wikidata.org/wiki/Q30030745"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030745"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166318/",
+      "name": "Sovicille",
+      "latitude": 43.28033,
+      "longitude": 11.22828,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3166318",
+          "url": "https://www.geonames.org/3166318"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030847",
+          "url": "https://www.wikidata.org/wiki/Q30030847"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030847"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535303/",
+      "name": "Sperone",
+      "latitude": 40.95251,
+      "longitude": 14.60524,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1438"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535303",
+          "url": "https://www.geonames.org/6535303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030867",
+          "url": "https://www.wikidata.org/wiki/Q30030867"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030867"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8948924/",
+      "name": "Stazione",
+      "latitude": 43.50046,
+      "longitude": 13.15149,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8948924",
+          "url": "https://www.geonames.org/8948924"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18496212",
+          "url": "https://www.wikidata.org/wiki/Q18496212"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18496212"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8949127/",
+      "name": "Strada",
+      "latitude": 43.40337,
+      "longitude": 13.22077,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:8949127",
+          "url": "https://www.geonames.org/8949127"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18497912",
+          "url": "https://www.wikidata.org/wiki/Q18497912"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18497912"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165975/",
+      "name": "Taino",
+      "latitude": 45.76249,
+      "longitude": 8.61654,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165975",
+          "url": "https://www.geonames.org/3165975"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30030990",
+          "url": "https://www.wikidata.org/wiki/Q30030990"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30030990"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165803/",
+      "name": "Teramo",
+      "latitude": 42.66123,
+      "longitude": 13.69901,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1284"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165803",
+          "url": "https://www.geonames.org/3165803"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280797",
+          "url": "https://www.wikidata.org/wiki/Q49280797"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280797"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165771/",
+      "name": "Terni",
+      "latitude": 42.56335,
+      "longitude": 12.64329,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1280"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165771",
+          "url": "https://www.geonames.org/3165771"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165627/",
+      "name": "Tito",
+      "latitude": 40.5837,
+      "longitude": 15.67621,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1452"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165627",
+          "url": "https://www.geonames.org/3165627"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031127",
+          "url": "https://www.wikidata.org/wiki/Q30031127"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031127"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165624/",
+      "name": "Tivoli",
+      "latitude": 41.95952,
+      "longitude": 12.8016,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165624",
+          "url": "https://www.geonames.org/3165624"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33721330",
+          "url": "https://www.wikidata.org/wiki/Q33721330"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33721330"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12188857/",
+      "name": "Tor Vergata",
+      "latitude": 41.84749,
+      "longitude": 12.61946,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12188857",
+          "url": "https://www.geonames.org/12188857"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2522876/",
+      "name": "Trapani",
+      "latitude": 38.0176,
+      "longitude": 12.53617,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1460"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2522876",
+          "url": "https://www.geonames.org/2522876"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280805",
+          "url": "https://www.wikidata.org/wiki/Q49280805"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280805"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165243/",
+      "name": "Trento",
+      "latitude": 46.06787,
+      "longitude": 11.12108,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1237"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165243",
+          "url": "https://www.geonames.org/3165243"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33721822",
+          "url": "https://www.wikidata.org/wiki/Q33721822"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33721822"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165201/",
+      "name": "Treviso",
+      "latitude": 45.66673,
+      "longitude": 12.2416,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165201",
+          "url": "https://www.geonames.org/3165201"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280808",
+          "url": "https://www.wikidata.org/wiki/Q49280808"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280808"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3219557/",
+      "name": "Trichiana",
+      "latitude": 46.0813,
+      "longitude": 12.14091,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3219557",
+          "url": "https://www.geonames.org/3219557"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031329",
+          "url": "https://www.wikidata.org/wiki/Q30031329"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031329"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165185/",
+      "name": "Trieste",
+      "latitude": 45.64953,
+      "longitude": 13.77678,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1250"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165185",
+          "url": "https://www.geonames.org/3165185"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49295431",
+          "url": "https://www.wikidata.org/wiki/Q49295431"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49295431"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165524/",
+      "name": "Turin",
+      "latitude": 45.07049,
+      "longitude": 7.68682,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165524",
+          "url": "https://www.geonames.org/3165524"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33721642",
+          "url": "https://www.wikidata.org/wiki/Q33721642"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33721642"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165072/",
+      "name": "Udine",
+      "latitude": 46.0693,
+      "longitude": 13.23715,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1250"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165072",
+          "url": "https://www.geonames.org/3165072"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280815",
+          "url": "https://www.wikidata.org/wiki/Q49280815"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280815"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165035/",
+      "name": "Urbino",
+      "latitude": 43.72621,
+      "longitude": 12.63633,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1279"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3165035",
+          "url": "https://www.geonames.org/3165035"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164919/",
+      "name": "Valenzano",
+      "latitude": 41.04376,
+      "longitude": 16.88491,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1447"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164919",
+          "url": "https://www.geonames.org/3164919"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031466",
+          "url": "https://www.wikidata.org/wiki/Q30031466"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031466"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164699/",
+      "name": "Varese",
+      "latitude": 45.82058,
+      "longitude": 8.82511,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164699",
+          "url": "https://www.geonames.org/3164699"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280818",
+          "url": "https://www.wikidata.org/wiki/Q49280818"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280818"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535153/",
+      "name": "Vedano al Lambro",
+      "latitude": 45.60878,
+      "longitude": 9.26785,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535153",
+          "url": "https://www.geonames.org/6535153"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031576",
+          "url": "https://www.wikidata.org/wiki/Q30031576"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031576"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175005/",
+      "name": "Venezia",
+      "latitude": 44.42329,
+      "longitude": 11.17365,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1263"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3175005",
+          "url": "https://www.geonames.org/3175005"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18438778",
+          "url": "https://www.wikidata.org/wiki/Q18438778"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18438778"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164603/",
+      "name": "Venice",
+      "latitude": 45.43713,
+      "longitude": 12.33265,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164603",
+          "url": "https://www.geonames.org/3164603"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33723961",
+          "url": "https://www.wikidata.org/wiki/Q33723961"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33723961"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164565/",
+      "name": "Vercelli",
+      "latitude": 45.32163,
+      "longitude": 8.41989,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164565",
+          "url": "https://www.geonames.org/3164565"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q49280822",
+          "url": "https://www.wikidata.org/wiki/Q49280822"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q49280822"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164527/",
+      "name": "Verona",
+      "latitude": 45.43854,
+      "longitude": 10.9938,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164527",
+          "url": "https://www.geonames.org/3164527"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6535526/",
+      "name": "Viale",
+      "latitude": 45.00015,
+      "longitude": 8.04993,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6535526",
+          "url": "https://www.geonames.org/6535526"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18503827",
+          "url": "https://www.wikidata.org/wiki/Q18503827"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18503827"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164433/",
+      "name": "Viareggio",
+      "latitude": 43.86693,
+      "longitude": 10.2502,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164433",
+          "url": "https://www.geonames.org/3164433"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031688",
+          "url": "https://www.wikidata.org/wiki/Q30031688"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031688"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164419/",
+      "name": "Vicenza",
+      "latitude": 45.54672,
+      "longitude": 11.5475,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164419",
+          "url": "https://www.geonames.org/3164419"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q33724120",
+          "url": "https://www.wikidata.org/wiki/Q33724120"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q33724120"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164417/",
+      "name": "Viciomaggio",
+      "latitude": 43.43218,
+      "longitude": 11.77323,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164417",
+          "url": "https://www.geonames.org/3164417"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4011190",
+          "url": "https://www.wikidata.org/wiki/Q4011190"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4011190"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164318/",
+      "name": "Vigonza",
+      "latitude": 45.43484,
+      "longitude": 11.97465,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1243"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164318",
+          "url": "https://www.geonames.org/3164318"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031748",
+          "url": "https://www.wikidata.org/wiki/Q30031748"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031748"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164256/",
+      "name": "Villa",
+      "latitude": 46.2039,
+      "longitude": 10.13385,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164256",
+          "url": "https://www.geonames.org/3164256"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q18494845",
+          "url": "https://www.wikidata.org/wiki/Q18494845"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q18494845"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164253/",
+      "name": "Villadossola",
+      "latitude": 46.0708,
+      "longitude": 8.26709,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1216"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164253",
+          "url": "https://www.geonames.org/3164253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031804",
+          "url": "https://www.wikidata.org/wiki/Q30031804"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031804"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164083/",
+      "name": "Vimercate",
+      "latitude": 45.61545,
+      "longitude": 9.36801,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1210"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164083",
+          "url": "https://www.geonames.org/3164083"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031891",
+          "url": "https://www.wikidata.org/wiki/Q30031891"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031891"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164074/",
+      "name": "Vinci",
+      "latitude": 43.78133,
+      "longitude": 10.92365,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1273"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164074",
+          "url": "https://www.geonames.org/3164074"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30031896",
+          "url": "https://www.wikidata.org/wiki/Q30031896"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30031896"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164039/",
+      "name": "Viterbo",
+      "latitude": 42.41937,
+      "longitude": 12.1056,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1282"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q38"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3164039",
+          "url": "https://www.geonames.org/3164039"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q13395",
+          "url": "https://www.wikidata.org/wiki/Q13395"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q13395"
+      }
+    }
+  ]
+}

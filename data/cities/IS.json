@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3413829/",
+      "name": "Reykjavík",
+      "latitude": 64.13548,
+      "longitude": -21.89541,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q203304"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q189"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3413829",
+          "url": "https://www.geonames.org/3413829"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1764",
+          "url": "https://www.wikidata.org/wiki/Q1764"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1764"
+      }
+    }
+  ]
+}

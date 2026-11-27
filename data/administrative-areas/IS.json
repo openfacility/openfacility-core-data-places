@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q189",
+      "name": "Iceland",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2629691",
+          "url": "https://www.geonames.org/2629691"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "IS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ISL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "352"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q189",
+          "url": "https://www.wikidata.org/wiki/Q189"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2629691/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q203304",
+      "name": "Capital Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3426182",
+          "url": "https://www.geonames.org/3426182"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203304",
+          "url": "https://www.wikidata.org/wiki/Q203304"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3426182/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q212768",
+      "name": "Southern Peninsula Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3426183",
+          "url": "https://www.geonames.org/3426183"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q212768",
+          "url": "https://www.wikidata.org/wiki/Q212768"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3426183/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q221791",
+      "name": "Western Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3426184",
+          "url": "https://www.geonames.org/3426184"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q221791",
+          "url": "https://www.wikidata.org/wiki/Q221791"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3426184/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q727267",
+      "name": "Westfjords",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3426185",
+          "url": "https://www.geonames.org/3426185"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q727267",
+          "url": "https://www.wikidata.org/wiki/Q727267"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3426185/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q210866",
+      "name": "Northwestern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337403",
+          "url": "https://www.geonames.org/3337403"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q210866",
+          "url": "https://www.wikidata.org/wiki/Q210866"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337403/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q241551",
+      "name": "Northeastern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337404",
+          "url": "https://www.geonames.org/3337404"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q241551",
+          "url": "https://www.wikidata.org/wiki/Q241551"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337404/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q220663",
+      "name": "Eastern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337405",
+          "url": "https://www.geonames.org/3337405"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220663",
+          "url": "https://www.wikidata.org/wiki/Q220663"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337405/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q204796",
+      "name": "Southern Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q189"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337406",
+          "url": "https://www.geonames.org/3337406"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "IS-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q204796",
+          "url": "https://www.wikidata.org/wiki/Q204796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337406/"
+      }
+    }
+  ]
+}

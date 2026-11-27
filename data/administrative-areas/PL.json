@@ -1,0 +1,522 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q36",
+      "name": "Poland",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:798544",
+          "url": "https://www.geonames.org/798544"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "PL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "POL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "616"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q36",
+          "url": "https://www.wikidata.org/wiki/Q36"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/798544/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54150",
+      "name": "Lower Silesian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337492",
+          "url": "https://www.geonames.org/3337492"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-02"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54150",
+          "url": "https://www.wikidata.org/wiki/Q54150"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337492/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54153",
+      "name": "Kuyavian-Pomeranian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337500",
+          "url": "https://www.geonames.org/3337500"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-04"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54153",
+          "url": "https://www.wikidata.org/wiki/Q54153"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337500/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54155",
+      "name": "Lublin Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858785",
+          "url": "https://www.geonames.org/858785"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-06"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54155",
+          "url": "https://www.wikidata.org/wiki/Q54155"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858785/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54157",
+      "name": "Lubusz Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337494",
+          "url": "https://www.geonames.org/3337494"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-08"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54157",
+          "url": "https://www.wikidata.org/wiki/Q54157"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337494/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54158",
+      "name": "Łódź Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337493",
+          "url": "https://www.geonames.org/3337493"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54158",
+          "url": "https://www.wikidata.org/wiki/Q54158"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337493/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54159",
+      "name": "Lesser Poland Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858786",
+          "url": "https://www.geonames.org/858786"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54159",
+          "url": "https://www.wikidata.org/wiki/Q54159"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858786/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54169",
+      "name": "Masovian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858787",
+          "url": "https://www.geonames.org/858787"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54169",
+          "url": "https://www.wikidata.org/wiki/Q54169"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858787/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54171",
+      "name": "Opole Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337495",
+          "url": "https://www.geonames.org/3337495"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54171",
+          "url": "https://www.wikidata.org/wiki/Q54171"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337495/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54175",
+      "name": "Podkarpackie Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858788",
+          "url": "https://www.geonames.org/858788"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54175",
+          "url": "https://www.wikidata.org/wiki/Q54175"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858788/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54177",
+      "name": "Podlaskie Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858789",
+          "url": "https://www.geonames.org/858789"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54177",
+          "url": "https://www.wikidata.org/wiki/Q54177"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858789/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54180",
+      "name": "Pomeranian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337496",
+          "url": "https://www.geonames.org/3337496"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54180",
+          "url": "https://www.wikidata.org/wiki/Q54180"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337496/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54181",
+      "name": "Silesian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337497",
+          "url": "https://www.geonames.org/3337497"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54181",
+          "url": "https://www.wikidata.org/wiki/Q54181"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337497/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54183",
+      "name": "Świętokrzyskie Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858790",
+          "url": "https://www.geonames.org/858790"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-26"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54183",
+          "url": "https://www.wikidata.org/wiki/Q54183"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858790/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54184",
+      "name": "Warmian-Masurian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:858791",
+          "url": "https://www.geonames.org/858791"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-28"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54184",
+          "url": "https://www.wikidata.org/wiki/Q54184"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/858791/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54187",
+      "name": "Greater Poland Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337498",
+          "url": "https://www.geonames.org/3337498"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-30"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54187",
+          "url": "https://www.wikidata.org/wiki/Q54187"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337498/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q54188",
+      "name": "West Pomeranian Voivodeship",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q36"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3337499",
+          "url": "https://www.geonames.org/3337499"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "PL-32"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q54188",
+          "url": "https://www.wikidata.org/wiki/Q54188"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3337499/"
+      }
+    }
+  ]
+}

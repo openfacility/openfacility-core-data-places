@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819729/",
+      "name": "Hong Kong",
+      "latitude": 22.27832,
+      "longitude": 114.17469,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1819729",
+          "url": "https://www.geonames.org/1819729"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819718/",
+      "name": "Hung Hom",
+      "latitude": 22.30715,
+      "longitude": 114.18532,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1819718",
+          "url": "https://www.geonames.org/1819718"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3043091",
+          "url": "https://www.wikidata.org/wiki/Q3043091"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q3043091"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819609/",
+      "name": "Kowloon",
+      "latitude": 22.31667,
+      "longitude": 114.18333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1819609",
+          "url": "https://www.geonames.org/1819609"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q239143",
+          "url": "https://www.wikidata.org/wiki/Q239143"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q239143"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819602/",
+      "name": "Kowloon Tong",
+      "latitude": 22.33312,
+      "longitude": 114.17969,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1819602",
+          "url": "https://www.geonames.org/1819602"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12747063/",
+      "name": "New Territories",
+      "latitude": 22.42441,
+      "longitude": 114.11095,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:12747063",
+          "url": "https://www.geonames.org/12747063"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819091/",
+      "name": "Pok Fu Lam",
+      "latitude": 22.26861,
+      "longitude": 114.12924,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1819091",
+          "url": "https://www.geonames.org/1819091"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q837080",
+          "url": "https://www.wikidata.org/wiki/Q837080"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q837080"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1818920/",
+      "name": "Sha Tin",
+      "latitude": 22.38333,
+      "longitude": 114.18333,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q8646"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1818920",
+          "url": "https://www.geonames.org/1818920"
+        }
+      ]
+    }
+  ]
+}

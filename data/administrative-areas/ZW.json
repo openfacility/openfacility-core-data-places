@@ -1,0 +1,342 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q954",
+      "name": "Zimbabwe",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:878675",
+          "url": "https://www.geonames.org/878675"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "ZW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ZWE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "716"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q954",
+          "url": "https://www.wikidata.org/wiki/Q954"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/878675/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q24045859",
+      "name": "Bulawayo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1105843",
+          "url": "https://www.geonames.org/1105843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-BU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q24045859",
+          "url": "https://www.wikidata.org/wiki/Q24045859"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1105843/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16928358",
+      "name": "Harare Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1105844",
+          "url": "https://www.geonames.org/1105844"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-HA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16928358",
+          "url": "https://www.wikidata.org/wiki/Q16928358"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1105844/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q465847",
+      "name": "Manicaland Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:887358",
+          "url": "https://www.geonames.org/887358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q465847",
+          "url": "https://www.wikidata.org/wiki/Q465847"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/887358/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q596156",
+      "name": "Mashonaland Central Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886843",
+          "url": "https://www.geonames.org/886843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q596156",
+          "url": "https://www.wikidata.org/wiki/Q596156"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886843/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q465853",
+      "name": "Mashonaland East Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886842",
+          "url": "https://www.geonames.org/886842"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-ME"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q465853",
+          "url": "https://www.wikidata.org/wiki/Q465853"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886842/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q456556",
+      "name": "Midlands Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886119",
+          "url": "https://www.geonames.org/886119"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q456556",
+          "url": "https://www.wikidata.org/wiki/Q456556"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886119/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q456562",
+      "name": "Matabeleland North Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886748",
+          "url": "https://www.geonames.org/886748"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q456562",
+          "url": "https://www.wikidata.org/wiki/Q456562"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886748/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q498355",
+      "name": "Matabeleland South Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886747",
+          "url": "https://www.geonames.org/886747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498355",
+          "url": "https://www.wikidata.org/wiki/Q498355"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886747/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q498351",
+      "name": "Masvingo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886761",
+          "url": "https://www.geonames.org/886761"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q498351",
+          "url": "https://www.wikidata.org/wiki/Q498351"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886761/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q457189",
+      "name": "Mashonaland West Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q954"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:886841",
+          "url": "https://www.geonames.org/886841"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "ZW-MW"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q457189",
+          "url": "https://www.wikidata.org/wiki/Q457189"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/886841/"
+      }
+    }
+  ]
+}

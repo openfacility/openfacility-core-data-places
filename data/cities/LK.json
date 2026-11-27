@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1250161/",
+      "name": "Batticaloa",
+      "latitude": 7.7102,
+      "longitude": 81.6924,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1046126"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q854"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1250161",
+          "url": "https://www.geonames.org/1250161"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q810963",
+          "url": "https://www.wikidata.org/wiki/Q810963"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q810963"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1248991/",
+      "name": "Colombo",
+      "latitude": 6.93548,
+      "longitude": 79.84868,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q856686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q854"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1248991",
+          "url": "https://www.geonames.org/1248991"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q35381",
+          "url": "https://www.wikidata.org/wiki/Q35381"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q35381"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1241964/",
+      "name": "Kalutara",
+      "latitude": 6.5831,
+      "longitude": 79.9593,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q856686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q854"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1241964",
+          "url": "https://www.geonames.org/1241964"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1295530",
+          "url": "https://www.wikidata.org/wiki/Q1295530"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q1295530"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1241622/",
+      "name": "Kandy",
+      "latitude": 7.2906,
+      "longitude": 80.6336,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q190716"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q854"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1241622",
+          "url": "https://www.geonames.org/1241622"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q203197",
+          "url": "https://www.wikidata.org/wiki/Q203197"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q203197"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1234633/",
+      "name": "Moratuwa",
+      "latitude": 6.773,
+      "longitude": 79.8816,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q856686"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q854"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1234633",
+          "url": "https://www.geonames.org/1234633"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q867213",
+          "url": "https://www.wikidata.org/wiki/Q867213"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q867213"
+      }
+    }
+  ]
+}

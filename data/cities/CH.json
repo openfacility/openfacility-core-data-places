@@ -1,0 +1,2801 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661842/",
+      "name": "Affoltern am Albis",
+      "latitude": 47.27743,
+      "longitude": 8.45128,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661842",
+          "url": "https://www.geonames.org/2661842"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68290",
+          "url": "https://www.wikidata.org/wiki/Q68290"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68290"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661810/",
+      "name": "Allschwil",
+      "latitude": 47.55074,
+      "longitude": 7.53599,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12146"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661810",
+          "url": "https://www.geonames.org/2661810"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22394150",
+          "url": "https://www.wikidata.org/wiki/Q22394150"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22394150"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661687/",
+      "name": "Aubonne",
+      "latitude": 46.49514,
+      "longitude": 6.39155,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661687",
+          "url": "https://www.geonames.org/2661687"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q43232",
+          "url": "https://www.wikidata.org/wiki/Q43232"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q43232"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661646/",
+      "name": "Baden",
+      "latitude": 47.47333,
+      "longitude": 8.30592,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661646",
+          "url": "https://www.geonames.org/2661646"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22472048",
+          "url": "https://www.wikidata.org/wiki/Q22472048"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22472048"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661604/",
+      "name": "Basel",
+      "latitude": 47.55839,
+      "longitude": 7.57327,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12172"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661604",
+          "url": "https://www.geonames.org/2661604"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56447734",
+          "url": "https://www.wikidata.org/wiki/Q56447734"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q56447734"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7285161/",
+      "name": "Basel",
+      "latitude": 47.55773,
+      "longitude": 7.59361,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12172"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7285161",
+          "url": "https://www.geonames.org/7285161"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q78",
+          "url": "https://www.wikidata.org/wiki/Q78"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q78"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661567/",
+      "name": "Bellinzona",
+      "latitude": 46.19278,
+      "longitude": 9.01703,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12724"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661567",
+          "url": "https://www.geonames.org/2661567"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q64044",
+          "url": "https://www.wikidata.org/wiki/Q64044"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q64044"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661563/",
+      "name": "Belp",
+      "latitude": 46.89129,
+      "longitude": 7.49825,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661563",
+          "url": "https://www.geonames.org/2661563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22382662",
+          "url": "https://www.wikidata.org/wiki/Q22382662"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22382662"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661552/",
+      "name": "Bern",
+      "latitude": 46.94809,
+      "longitude": 7.44744,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661552",
+          "url": "https://www.geonames.org/2661552"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q70",
+          "url": "https://www.wikidata.org/wiki/Q70"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q70"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661533/",
+      "name": "Bettlach",
+      "latitude": 47.20062,
+      "longitude": 7.42405,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661533",
+          "url": "https://www.geonames.org/2661533"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22404580",
+          "url": "https://www.wikidata.org/wiki/Q22404580"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22404580"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661513/",
+      "name": "Biel/Bienne",
+      "latitude": 47.13713,
+      "longitude": 7.24608,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661513",
+          "url": "https://www.geonames.org/2661513"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56448968",
+          "url": "https://www.wikidata.org/wiki/Q56448968"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q56448968"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661496/",
+      "name": "Birmensdorf",
+      "latitude": 47.35515,
+      "longitude": 8.44256,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661496",
+          "url": "https://www.geonames.org/2661496"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22550856",
+          "url": "https://www.wikidata.org/wiki/Q22550856"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22550856"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661495/",
+      "name": "Birmenstorf",
+      "latitude": 47.46152,
+      "longitude": 8.24816,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661495",
+          "url": "https://www.geonames.org/2661495"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22551003",
+          "url": "https://www.wikidata.org/wiki/Q22551003"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22551003"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661463/",
+      "name": "Bodio",
+      "latitude": 46.37808,
+      "longitude": 8.90991,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12724"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661463",
+          "url": "https://www.geonames.org/2661463"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22579332",
+          "url": "https://www.wikidata.org/wiki/Q22579332"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22579332"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661374/",
+      "name": "Brugg",
+      "latitude": 47.48096,
+      "longitude": 8.20869,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661374",
+          "url": "https://www.geonames.org/2661374"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q64099",
+          "url": "https://www.wikidata.org/wiki/Q64099"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q64099"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661349/",
+      "name": "Buchs",
+      "latitude": 47.16743,
+      "longitude": 9.47794,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12746"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661349",
+          "url": "https://www.geonames.org/2661349"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22603260",
+          "url": "https://www.wikidata.org/wiki/Q22603260"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22603260"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661039/",
+      "name": "Davos",
+      "latitude": 46.80429,
+      "longitude": 9.83723,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11925"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661039",
+          "url": "https://www.geonames.org/2661039"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q56528928",
+          "url": "https://www.wikidata.org/wiki/Q56528928"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q56528928"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661035/",
+      "name": "Delémont",
+      "latitude": 47.36493,
+      "longitude": 7.34453,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12755"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661035",
+          "url": "https://www.geonames.org/2661035"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q63896",
+          "url": "https://www.wikidata.org/wiki/Q63896"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q63896"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661043/",
+      "name": "Dättwil",
+      "latitude": 47.45506,
+      "longitude": 8.28474,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2661043",
+          "url": "https://www.geonames.org/2661043"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165802",
+          "url": "https://www.wikidata.org/wiki/Q165802"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q165802"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660971/",
+      "name": "Dübendorf",
+      "latitude": 47.39724,
+      "longitude": 8.61872,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660971",
+          "url": "https://www.geonames.org/2660971"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22608376",
+          "url": "https://www.wikidata.org/wiki/Q22608376"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22608376"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660884/",
+      "name": "Epalinges",
+      "latitude": 46.54896,
+      "longitude": 6.66831,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660884",
+          "url": "https://www.geonames.org/2660884"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22415728",
+          "url": "https://www.wikidata.org/wiki/Q22415728"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22415728"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660747/",
+      "name": "Flums",
+      "latitude": 47.09058,
+      "longitude": 9.34301,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12746"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660747",
+          "url": "https://www.geonames.org/2660747"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q69954",
+          "url": "https://www.wikidata.org/wiki/Q69954"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q69954"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660721/",
+      "name": "Freienbach",
+      "latitude": 47.20534,
+      "longitude": 8.75842,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12433"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660721",
+          "url": "https://www.geonames.org/2660721"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22509889",
+          "url": "https://www.wikidata.org/wiki/Q22509889"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22509889"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660718/",
+      "name": "Fribourg",
+      "latitude": 46.80237,
+      "longitude": 7.15128,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12640"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660718",
+          "url": "https://www.geonames.org/2660718"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22578688",
+          "url": "https://www.wikidata.org/wiki/Q22578688"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22578688"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660826/",
+      "name": "Fällanden",
+      "latitude": 47.37169,
+      "longitude": 8.63869,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660826",
+          "url": "https://www.geonames.org/2660826"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q64869",
+          "url": "https://www.wikidata.org/wiki/Q64869"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q64869"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660701/",
+      "name": "Füllinsdorf",
+      "latitude": 47.50688,
+      "longitude": 7.73129,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12146"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660701",
+          "url": "https://www.geonames.org/2660701"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22619754",
+          "url": "https://www.wikidata.org/wiki/Q22619754"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22619754"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660659/",
+      "name": "Gebenstorf",
+      "latitude": 47.48136,
+      "longitude": 8.23949,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660659",
+          "url": "https://www.geonames.org/2660659"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22633025",
+          "url": "https://www.wikidata.org/wiki/Q22633025"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22633025"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660646/",
+      "name": "Geneva",
+      "latitude": 46.20222,
+      "longitude": 6.14569,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660646",
+          "url": "https://www.geonames.org/2660646"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q30343751",
+          "url": "https://www.wikidata.org/wiki/Q30343751"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q30343751"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660590/",
+      "name": "Glattbrugg",
+      "latitude": 47.4313,
+      "longitude": 8.56272,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660590",
+          "url": "https://www.geonames.org/2660590"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22702084",
+          "url": "https://www.wikidata.org/wiki/Q22702084"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22702084"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660515/",
+      "name": "Greifensee",
+      "latitude": 47.36717,
+      "longitude": 8.68115,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660515",
+          "url": "https://www.geonames.org/2660515"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22439567",
+          "url": "https://www.wikidata.org/wiki/Q22439567"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22439567"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660367/",
+      "name": "Hergiswil",
+      "latitude": 46.98429,
+      "longitude": 8.30944,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12592"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660367",
+          "url": "https://www.geonames.org/2660367"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22617966",
+          "url": "https://www.wikidata.org/wiki/Q22617966"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22617966"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660338/",
+      "name": "Hinwil",
+      "latitude": 47.29426,
+      "longitude": 8.84393,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660338",
+          "url": "https://www.geonames.org/2660338"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q69383",
+          "url": "https://www.wikidata.org/wiki/Q69383"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q69383"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660298/",
+      "name": "Horw",
+      "latitude": 47.01692,
+      "longitude": 8.30956,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12121"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660298",
+          "url": "https://www.geonames.org/2660298"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22644684",
+          "url": "https://www.wikidata.org/wiki/Q22644684"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22644684"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660426/",
+      "name": "Hägendorf",
+      "latitude": 47.33497,
+      "longitude": 7.84133,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660426",
+          "url": "https://www.geonames.org/2660426"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22652857",
+          "url": "https://www.wikidata.org/wiki/Q22652857"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22652857"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660292/",
+      "name": "Hünenberg",
+      "latitude": 47.17536,
+      "longitude": 8.42497,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11933"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660292",
+          "url": "https://www.geonames.org/2660292"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22652584",
+          "url": "https://www.wikidata.org/wiki/Q22652584"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22652584"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660135/",
+      "name": "Klingnau",
+      "latitude": 47.58361,
+      "longitude": 8.2488,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660135",
+          "url": "https://www.geonames.org/2660135"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22543965",
+          "url": "https://www.wikidata.org/wiki/Q22543965"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22543965"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660108/",
+      "name": "Kreuzlingen",
+      "latitude": 47.65051,
+      "longitude": 9.17504,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12713"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660108",
+          "url": "https://www.geonames.org/2660108"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22557867",
+          "url": "https://www.wikidata.org/wiki/Q22557867"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22557867"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660076/",
+      "name": "La Chaux-de-Fonds",
+      "latitude": 47.09993,
+      "longitude": 6.82586,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12738"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660076",
+          "url": "https://www.geonames.org/2660076"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68124",
+          "url": "https://www.wikidata.org/wiki/Q68124"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68124"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660016/",
+      "name": "La Roche",
+      "latitude": 46.6962,
+      "longitude": 7.13721,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12640"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660016",
+          "url": "https://www.geonames.org/2660016"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22584432",
+          "url": "https://www.wikidata.org/wiki/Q22584432"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22584432"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660034/",
+      "name": "Langenthal",
+      "latitude": 47.21526,
+      "longitude": 7.79607,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2660034",
+          "url": "https://www.geonames.org/2660034"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22362464",
+          "url": "https://www.wikidata.org/wiki/Q22362464"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22362464"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659994/",
+      "name": "Lausanne",
+      "latitude": 46.516,
+      "longitude": 6.63282,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659994",
+          "url": "https://www.geonames.org/2659994"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q807",
+          "url": "https://www.wikidata.org/wiki/Q807"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q807"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659967/",
+      "name": "Leibstadt",
+      "latitude": 47.5879,
+      "longitude": 8.17611,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659967",
+          "url": "https://www.geonames.org/2659967"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22401542",
+          "url": "https://www.wikidata.org/wiki/Q22401542"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22401542"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659891/",
+      "name": "Liestal",
+      "latitude": 47.48455,
+      "longitude": 7.73446,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12146"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659891",
+          "url": "https://www.geonames.org/2659891"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659836/",
+      "name": "Lugano",
+      "latitude": 46.01008,
+      "longitude": 8.96004,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12724"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659836",
+          "url": "https://www.geonames.org/2659836"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q7024",
+          "url": "https://www.wikidata.org/wiki/Q7024"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q7024"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659811/",
+      "name": "Luzern",
+      "latitude": 47.05048,
+      "longitude": 8.30635,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12121"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659811",
+          "url": "https://www.geonames.org/2659811"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q4191",
+          "url": "https://www.wikidata.org/wiki/Q4191"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q4191"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659758/",
+      "name": "Marly",
+      "latitude": 46.77611,
+      "longitude": 7.16459,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12640"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659758",
+          "url": "https://www.geonames.org/2659758"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22434746",
+          "url": "https://www.wikidata.org/wiki/Q22434746"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22434746"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659667/",
+      "name": "Meyrin",
+      "latitude": 46.23424,
+      "longitude": 6.08025,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659667",
+          "url": "https://www.geonames.org/2659667"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22500194",
+          "url": "https://www.wikidata.org/wiki/Q22500194"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22500194"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7670303/",
+      "name": "Mittelhäusern",
+      "latitude": 46.87778,
+      "longitude": 7.36905,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7670303",
+          "url": "https://www.geonames.org/7670303"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659522/",
+      "name": "Muttenz",
+      "latitude": 47.52271,
+      "longitude": 7.64511,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12146"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659522",
+          "url": "https://www.geonames.org/2659522"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22640384",
+          "url": "https://www.wikidata.org/wiki/Q22640384"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22640384"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659496/",
+      "name": "Neuchâtel",
+      "latitude": 46.99179,
+      "longitude": 6.931,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12738"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659496",
+          "url": "https://www.geonames.org/2659496"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q69345",
+          "url": "https://www.wikidata.org/wiki/Q69345"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q69345"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659422/",
+      "name": "Nyon",
+      "latitude": 46.38318,
+      "longitude": 6.23955,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659422",
+          "url": "https://www.geonames.org/2659422"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q2984231",
+          "url": "https://www.wikidata.org/wiki/Q2984231"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q2984231"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659515/",
+      "name": "Nänikon",
+      "latitude": 47.36975,
+      "longitude": 8.68894,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659515",
+          "url": "https://www.geonames.org/2659515"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22701850",
+          "url": "https://www.wikidata.org/wiki/Q22701850"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22701850"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659399/",
+      "name": "Oberdorf",
+      "latitude": 47.39353,
+      "longitude": 7.75169,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12146"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659399",
+          "url": "https://www.geonames.org/2659399"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22419678",
+          "url": "https://www.wikidata.org/wiki/Q22419678"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22419678"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659303/",
+      "name": "Oftringen",
+      "latitude": 47.31382,
+      "longitude": 7.92533,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659303",
+          "url": "https://www.geonames.org/2659303"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22430133",
+          "url": "https://www.wikidata.org/wiki/Q22430133"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22430133"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659297/",
+      "name": "Olten",
+      "latitude": 47.34999,
+      "longitude": 7.90329,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11929"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659297",
+          "url": "https://www.geonames.org/2659297"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68129",
+          "url": "https://www.wikidata.org/wiki/Q68129"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68129"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659269/",
+      "name": "Otelfingen",
+      "latitude": 47.46053,
+      "longitude": 8.39141,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659269",
+          "url": "https://www.geonames.org/2659269"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22452476",
+          "url": "https://www.wikidata.org/wiki/Q22452476"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22452476"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659212/",
+      "name": "Pfungen",
+      "latitude": 47.51394,
+      "longitude": 8.6423,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659212",
+          "url": "https://www.geonames.org/2659212"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22535357",
+          "url": "https://www.wikidata.org/wiki/Q22535357"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22535357"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659219/",
+      "name": "Pfäffikon",
+      "latitude": 47.36453,
+      "longitude": 8.79202,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659219",
+          "url": "https://www.geonames.org/2659219"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q671010",
+          "url": "https://www.wikidata.org/wiki/Q671010"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q671010"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659190/",
+      "name": "Plan-les-Ouates",
+      "latitude": 46.16789,
+      "longitude": 6.11664,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659190",
+          "url": "https://www.geonames.org/2659190"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q65273",
+          "url": "https://www.wikidata.org/wiki/Q65273"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q65273"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659171/",
+      "name": "Porrentruy",
+      "latitude": 47.41728,
+      "longitude": 7.07573,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12755"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659171",
+          "url": "https://www.geonames.org/2659171"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6639664/",
+      "name": "Préverenges",
+      "latitude": 46.51854,
+      "longitude": 6.52682,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:6639664",
+          "url": "https://www.geonames.org/6639664"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22565783",
+          "url": "https://www.wikidata.org/wiki/Q22565783"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22565783"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659099/",
+      "name": "Rapperswil",
+      "latitude": 47.22557,
+      "longitude": 8.82228,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12746"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2659099",
+          "url": "https://www.geonames.org/2659099"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q688539",
+          "url": "https://www.wikidata.org/wiki/Q688539"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q688539"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658950/",
+      "name": "Rotkreuz",
+      "latitude": 47.14283,
+      "longitude": 8.4314,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11933"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658950",
+          "url": "https://www.geonames.org/2658950"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658936/",
+      "name": "Rue",
+      "latitude": 46.61916,
+      "longitude": 6.82225,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12640"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658936",
+          "url": "https://www.geonames.org/2658936"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22475030",
+          "url": "https://www.wikidata.org/wiki/Q22475030"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22475030"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658919/",
+      "name": "Rüschlikon",
+      "latitude": 47.30688,
+      "longitude": 8.55135,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658919",
+          "url": "https://www.geonames.org/2658919"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q66819",
+          "url": "https://www.wikidata.org/wiki/Q66819"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q66819"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658892/",
+      "name": "Safenwil",
+      "latitude": 47.32163,
+      "longitude": 7.98254,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658892",
+          "url": "https://www.geonames.org/2658892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22376909",
+          "url": "https://www.wikidata.org/wiki/Q22376909"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22376909"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658822/",
+      "name": "Sankt Gallen",
+      "latitude": 47.42391,
+      "longitude": 9.37477,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12746"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658822",
+          "url": "https://www.geonames.org/2658822"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658782/",
+      "name": "Satigny",
+      "latitude": 46.21462,
+      "longitude": 6.03553,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658782",
+          "url": "https://www.geonames.org/2658782"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22429026",
+          "url": "https://www.wikidata.org/wiki/Q22429026"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22429026"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658761/",
+      "name": "Schaffhausen",
+      "latitude": 47.69732,
+      "longitude": 8.63493,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12697"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658761",
+          "url": "https://www.geonames.org/2658761"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9009",
+          "url": "https://www.wikidata.org/wiki/Q9009"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9009"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658724/",
+      "name": "Schlieren",
+      "latitude": 47.39668,
+      "longitude": 8.44763,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658724",
+          "url": "https://www.geonames.org/2658724"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22544939",
+          "url": "https://www.wikidata.org/wiki/Q22544939"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22544939"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658623/",
+      "name": "Seon",
+      "latitude": 47.34848,
+      "longitude": 8.16072,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658623",
+          "url": "https://www.geonames.org/2658623"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22563067",
+          "url": "https://www.wikidata.org/wiki/Q22563067"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22563067"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658576/",
+      "name": "Sitten",
+      "latitude": 46.22739,
+      "longitude": 7.35559,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q834"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658576",
+          "url": "https://www.geonames.org/2658576"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658536/",
+      "name": "Spiez",
+      "latitude": 46.68473,
+      "longitude": 7.69111,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658536",
+          "url": "https://www.geonames.org/2658536"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q69484",
+          "url": "https://www.wikidata.org/wiki/Q69484"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q69484"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658490/",
+      "name": "Stein",
+      "latitude": 47.54403,
+      "longitude": 7.95256,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658490",
+          "url": "https://www.geonames.org/2658490"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22389665",
+          "url": "https://www.wikidata.org/wiki/Q22389665"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22389665"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658434/",
+      "name": "Switzerland",
+      "latitude": 47.00016,
+      "longitude": 8.01427,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658434",
+          "url": "https://www.geonames.org/2658434"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q39",
+          "url": "https://www.wikidata.org/wiki/Q39"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q39"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658397/",
+      "name": "Teufen",
+      "latitude": 47.3908,
+      "longitude": 9.38644,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12079"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658397",
+          "url": "https://www.geonames.org/2658397"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22479398",
+          "url": "https://www.wikidata.org/wiki/Q22479398"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22479398"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658377/",
+      "name": "Thun",
+      "latitude": 46.75118,
+      "longitude": 7.62166,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11911"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658377",
+          "url": "https://www.geonames.org/2658377"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q68978",
+          "url": "https://www.wikidata.org/wiki/Q68978"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q68978"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658237/",
+      "name": "Untersiggenthal",
+      "latitude": 47.50213,
+      "longitude": 8.25554,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658237",
+          "url": "https://www.geonames.org/2658237"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22388730",
+          "url": "https://www.wikidata.org/wiki/Q22388730"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22388730"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658154/",
+      "name": "Vernier",
+      "latitude": 46.21702,
+      "longitude": 6.08497,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658154",
+          "url": "https://www.geonames.org/2658154"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22417077",
+          "url": "https://www.wikidata.org/wiki/Q22417077"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22417077"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658151/",
+      "name": "Versoix",
+      "latitude": 46.28382,
+      "longitude": 6.16214,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11917"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658151",
+          "url": "https://www.geonames.org/2658151"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22417887",
+          "url": "https://www.wikidata.org/wiki/Q22417887"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22417887"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658145/",
+      "name": "Vevey",
+      "latitude": 46.46299,
+      "longitude": 6.84345,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658145",
+          "url": "https://www.geonames.org/2658145"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22418860",
+          "url": "https://www.wikidata.org/wiki/Q22418860"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22418860"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658120/",
+      "name": "Villigen",
+      "latitude": 47.52682,
+      "longitude": 8.21486,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658120",
+          "url": "https://www.geonames.org/2658120"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22423944",
+          "url": "https://www.wikidata.org/wiki/Q22423944"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22423944"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658011/",
+      "name": "Wettingen",
+      "latitude": 47.46606,
+      "longitude": 8.32663,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658011",
+          "url": "https://www.geonames.org/2658011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22601617",
+          "url": "https://www.wikidata.org/wiki/Q22601617"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22601617"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657976/",
+      "name": "Windisch",
+      "latitude": 47.47899,
+      "longitude": 8.21842,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657976",
+          "url": "https://www.geonames.org/2657976"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22624981",
+          "url": "https://www.wikidata.org/wiki/Q22624981"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22624981"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657970/",
+      "name": "Winterthur",
+      "latitude": 47.50564,
+      "longitude": 8.72413,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657970",
+          "url": "https://www.geonames.org/2657970"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q9125",
+          "url": "https://www.wikidata.org/wiki/Q9125"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q9125"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657963/",
+      "name": "Wohlen",
+      "latitude": 47.35066,
+      "longitude": 8.27517,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11972"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657963",
+          "url": "https://www.geonames.org/2657963"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22630188",
+          "url": "https://www.wikidata.org/wiki/Q22630188"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22630188"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658082/",
+      "name": "Wädenswil",
+      "latitude": 47.22683,
+      "longitude": 8.6687,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2658082",
+          "url": "https://www.geonames.org/2658082"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q22641605",
+          "url": "https://www.wikidata.org/wiki/Q22641605"
+        }
+      ],
+      "sameAs": {
+        "@id": "http://www.wikidata.org/entity/Q22641605"
+      }
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657941/",
+      "name": "Yverdon-les-Bains",
+      "latitude": 46.77852,
+      "longitude": 6.64115,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q12771"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657941",
+          "url": "https://www.geonames.org/2657941"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657908/",
+      "name": "Zug",
+      "latitude": 47.17242,
+      "longitude": 8.51745,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11933"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657908",
+          "url": "https://www.geonames.org/2657908"
+        }
+      ]
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657896/",
+      "name": "Zürich",
+      "latitude": 47.36667,
+      "longitude": 8.55,
+      "containedInPlace": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11943"
+        },
+        {
+          "@id": "http://www.wikidata.org/entity/Q39"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2657896",
+          "url": "https://www.geonames.org/2657896"
+        }
+      ]
+    }
+  ]
+}

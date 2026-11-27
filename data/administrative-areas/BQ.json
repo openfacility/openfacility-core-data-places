@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q27561",
+      "name": "Caribbean Netherlands",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7626844",
+          "url": "https://www.geonames.org/7626844"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BQ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BES"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "535"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q27561",
+          "url": "https://www.wikidata.org/wiki/Q27561"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7626844/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25396",
+      "name": "Bonaire",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27561"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7609816",
+          "url": "https://www.geonames.org/7609816"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BQ-BO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25396",
+          "url": "https://www.wikidata.org/wiki/Q25396"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7609816/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q25528",
+      "name": "Saba",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27561"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7610358",
+          "url": "https://www.geonames.org/7610358"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BQ-SA"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q25528",
+          "url": "https://www.wikidata.org/wiki/Q25528"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7610358/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q26180",
+      "name": "Sint Eustatius",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q27561"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7610359",
+          "url": "https://www.geonames.org/7610359"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BQ-SE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q26180",
+          "url": "https://www.wikidata.org/wiki/Q26180"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7610359/"
+      }
+    }
+  ]
+}

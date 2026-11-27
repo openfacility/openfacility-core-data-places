@@ -1,0 +1,444 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q1008",
+      "name": "Ivory Coast",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2287781",
+          "url": "https://www.geonames.org/2287781"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "CI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "CIV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1008",
+          "url": "https://www.wikidata.org/wiki/Q1008"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2287781/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1515",
+      "name": "Abidjan",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153151",
+          "url": "https://www.geonames.org/11153151"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1515",
+          "url": "https://www.wikidata.org/wiki/Q1515"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153151/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20980352",
+      "name": "Bas-Sassandra District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153052",
+          "url": "https://www.geonames.org/11153052"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-BS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20980352",
+          "url": "https://www.wikidata.org/wiki/Q20980352"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153052/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q16629374",
+      "name": "Comoé District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153053",
+          "url": "https://www.geonames.org/11153053"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-CM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q16629374",
+          "url": "https://www.wikidata.org/wiki/Q16629374"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153053/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20980374",
+      "name": "Denguélé District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153054",
+          "url": "https://www.geonames.org/11153054"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-DN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20980374",
+          "url": "https://www.wikidata.org/wiki/Q20980374"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153054/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21003640",
+      "name": "Gôh-Djiboua District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153055",
+          "url": "https://www.geonames.org/11153055"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-GD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21003640",
+          "url": "https://www.wikidata.org/wiki/Q21003640"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153055/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20980363",
+      "name": "Lacs District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153056",
+          "url": "https://www.geonames.org/11153056"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-LC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20980363",
+          "url": "https://www.wikidata.org/wiki/Q20980363"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153056/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20980365",
+      "name": "Lagunes District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153057",
+          "url": "https://www.geonames.org/11153057"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-LG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20980365",
+          "url": "https://www.wikidata.org/wiki/Q20980365"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153057/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20980366",
+      "name": "Montagnes District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153058",
+          "url": "https://www.geonames.org/11153058"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-MG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20980366",
+          "url": "https://www.wikidata.org/wiki/Q20980366"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153058/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20365127",
+      "name": "Sassandra-Marahoué District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153059",
+          "url": "https://www.geonames.org/11153059"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-SM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20365127",
+          "url": "https://www.wikidata.org/wiki/Q20365127"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153059/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21002161",
+      "name": "Savanes District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153060",
+          "url": "https://www.geonames.org/11153060"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-SV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21002161",
+          "url": "https://www.wikidata.org/wiki/Q21002161"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153060/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q21002356",
+      "name": "Vallée du Bandama District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153061",
+          "url": "https://www.geonames.org/11153061"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-VB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q21002356",
+          "url": "https://www.wikidata.org/wiki/Q21002356"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153061/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q20980371",
+      "name": "Woroba District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:11153062",
+          "url": "https://www.geonames.org/11153062"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-WR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q20980371",
+          "url": "https://www.wikidata.org/wiki/Q20980371"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/11153062/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3768",
+      "name": "Yamoussoukro",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-YM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3768",
+          "url": "https://www.wikidata.org/wiki/Q3768"
+        }
+      ]
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q147081",
+      "name": "Zanzan Region",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q1008"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "CI-ZZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q147081",
+          "url": "https://www.wikidata.org/wiki/Q147081"
+        }
+      ]
+    }
+  ]
+}

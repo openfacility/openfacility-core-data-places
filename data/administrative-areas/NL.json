@@ -1,0 +1,402 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q29999",
+      "name": "Kingdom of the Netherlands",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2750405",
+          "url": "https://www.geonames.org/2750405"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "NL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "NLD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "528"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q29999",
+          "url": "https://www.wikidata.org/wiki/Q29999"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2750405/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q772",
+      "name": "Drenthe",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2756631",
+          "url": "https://www.geonames.org/2756631"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-DR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q772",
+          "url": "https://www.wikidata.org/wiki/Q772"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2756631/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q707",
+      "name": "Flevoland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:3319179",
+          "url": "https://www.geonames.org/3319179"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-FL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q707",
+          "url": "https://www.wikidata.org/wiki/Q707"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/3319179/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q770",
+      "name": "Friesland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755812",
+          "url": "https://www.geonames.org/2755812"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-FR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q770",
+          "url": "https://www.wikidata.org/wiki/Q770"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2755812/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q775",
+      "name": "Gelderland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755634",
+          "url": "https://www.geonames.org/2755634"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-GE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q775",
+          "url": "https://www.wikidata.org/wiki/Q775"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2755634/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q752",
+      "name": "Groningen",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2755249",
+          "url": "https://www.geonames.org/2755249"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q752",
+          "url": "https://www.wikidata.org/wiki/Q752"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2755249/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1093",
+      "name": "Limburg",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2751596",
+          "url": "https://www.geonames.org/2751596"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-LI"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1093",
+          "url": "https://www.wikidata.org/wiki/Q1093"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2751596/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1101",
+      "name": "North Brabant",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2749990",
+          "url": "https://www.geonames.org/2749990"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-NB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1101",
+          "url": "https://www.wikidata.org/wiki/Q1101"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2749990/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q701",
+      "name": "North Holland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2749879",
+          "url": "https://www.geonames.org/2749879"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-NH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q701",
+          "url": "https://www.wikidata.org/wiki/Q701"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2749879/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q773",
+      "name": "Overijssel",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2748838",
+          "url": "https://www.geonames.org/2748838"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-OV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q773",
+          "url": "https://www.wikidata.org/wiki/Q773"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2748838/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q776",
+      "name": "Utrecht",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2745909",
+          "url": "https://www.geonames.org/2745909"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-UT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q776",
+          "url": "https://www.wikidata.org/wiki/Q776"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2745909/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q705",
+      "name": "Zeeland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2744011",
+          "url": "https://www.geonames.org/2744011"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-ZE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q705",
+          "url": "https://www.wikidata.org/wiki/Q705"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2744011/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q694",
+      "name": "South Holland",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q29999"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:2743698",
+          "url": "https://www.geonames.org/2743698"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "NL-ZH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q694",
+          "url": "https://www.wikidata.org/wiki/Q694"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/2743698/"
+      }
+    }
+  ]
+}

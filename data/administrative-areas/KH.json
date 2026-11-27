@@ -1,0 +1,792 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q424",
+      "name": "Cambodia",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831722",
+          "url": "https://www.geonames.org/1831722"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "KH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "KHM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q424",
+          "url": "https://www.wikidata.org/wiki/Q424"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831722/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q3817",
+      "name": "Banteay Meanchey Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1899273",
+          "url": "https://www.geonames.org/1899273"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-1"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q3817",
+          "url": "https://www.wikidata.org/wiki/Q3817"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1899273/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q785896",
+      "name": "Kratié Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1830563",
+          "url": "https://www.geonames.org/1830563"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-10"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q785896",
+          "url": "https://www.wikidata.org/wiki/Q785896"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1830563/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q652830",
+      "name": "Mondulkiri Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1830306",
+          "url": "https://www.geonames.org/1830306"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-11"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q652830",
+          "url": "https://www.wikidata.org/wiki/Q652830"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1830306/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q1850",
+      "name": "Phnom Penh",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1830103",
+          "url": "https://www.geonames.org/1830103"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-12"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q1850",
+          "url": "https://www.wikidata.org/wiki/Q1850"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1830103/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502151",
+      "name": "Preah Vihear Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1822676",
+          "url": "https://www.geonames.org/1822676"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-13"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502151",
+          "url": "https://www.wikidata.org/wiki/Q502151"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1822676/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q856788",
+      "name": "Prey Veng Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1822609",
+          "url": "https://www.geonames.org/1822609"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-14"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q856788",
+          "url": "https://www.wikidata.org/wiki/Q856788"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1822609/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q834464",
+      "name": "Pursat Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821301",
+          "url": "https://www.geonames.org/1821301"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-15"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q834464",
+          "url": "https://www.wikidata.org/wiki/Q834464"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1821301/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q747846",
+      "name": "Ratanakiri Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1822449",
+          "url": "https://www.geonames.org/1822449"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-16"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q747846",
+          "url": "https://www.wikidata.org/wiki/Q747846"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1822449/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q652818",
+      "name": "Siem Reap Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1822213",
+          "url": "https://www.geonames.org/1822213"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-17"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q652818",
+          "url": "https://www.wikidata.org/wiki/Q652818"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1822213/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q220966",
+      "name": "Sihanoukville Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1899262",
+          "url": "https://www.geonames.org/1899262"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-18"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q220966",
+          "url": "https://www.wikidata.org/wiki/Q220966"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1899262/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q837889",
+      "name": "Stung Treng Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1822028",
+          "url": "https://www.geonames.org/1822028"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-19"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q837889",
+          "url": "https://www.wikidata.org/wiki/Q837889"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1822028/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q810923",
+      "name": "Battambang Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821310",
+          "url": "https://www.geonames.org/1821310"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-2"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q810923",
+          "url": "https://www.wikidata.org/wiki/Q810923"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1821310/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q751864",
+      "name": "Svay Rieng Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821992",
+          "url": "https://www.geonames.org/1821992"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-20"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q751864",
+          "url": "https://www.wikidata.org/wiki/Q751864"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1821992/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q613345",
+      "name": "Takéo Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1821939",
+          "url": "https://www.geonames.org/1821939"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-21"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q613345",
+          "url": "https://www.wikidata.org/wiki/Q613345"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1821939/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q629538",
+      "name": "Oddar Meanchey Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1822210",
+          "url": "https://www.geonames.org/1822210"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-22"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q629538",
+          "url": "https://www.wikidata.org/wiki/Q629538"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1822210/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q852089",
+      "name": "Kep Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1830937",
+          "url": "https://www.geonames.org/1830937"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-23"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q852089",
+          "url": "https://www.wikidata.org/wiki/Q852089"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1830937/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q506646",
+      "name": "Pailin Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1830206",
+          "url": "https://www.geonames.org/1830206"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-24"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q506646",
+          "url": "https://www.wikidata.org/wiki/Q506646"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1830206/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q15623578",
+      "name": "Tbong Khmum Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:7647525",
+          "url": "https://www.geonames.org/7647525"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-25"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q15623578",
+          "url": "https://www.wikidata.org/wiki/Q15623578"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/7647525/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q142258",
+      "name": "Kampong Cham Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831172",
+          "url": "https://www.geonames.org/1831172"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q142258",
+          "url": "https://www.wikidata.org/wiki/Q142258"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831172/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q877468",
+      "name": "Kampong Chhnang Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831166",
+          "url": "https://www.geonames.org/1831166"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-4"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q877468",
+          "url": "https://www.wikidata.org/wiki/Q877468"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831166/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q652867",
+      "name": "Kampong Speu Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831132",
+          "url": "https://www.geonames.org/1831132"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q652867",
+          "url": "https://www.wikidata.org/wiki/Q652867"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831132/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q502148",
+      "name": "Kampong Thom Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831124",
+          "url": "https://www.geonames.org/1831124"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-6"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q502148",
+          "url": "https://www.wikidata.org/wiki/Q502148"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831124/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q748470",
+      "name": "Kampot Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831111",
+          "url": "https://www.geonames.org/1831111"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-7"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q748470",
+          "url": "https://www.wikidata.org/wiki/Q748470"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831111/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466031",
+      "name": "Kandal Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831095",
+          "url": "https://www.geonames.org/1831095"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-8"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466031",
+          "url": "https://www.wikidata.org/wiki/Q466031"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831095/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q466000",
+      "name": "Koh Kong Province",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q424"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1831037",
+          "url": "https://www.geonames.org/1831037"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "KH-9"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q466000",
+          "url": "https://www.wikidata.org/wiki/Q466000"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1831037/"
+      }
+    }
+  ]
+}

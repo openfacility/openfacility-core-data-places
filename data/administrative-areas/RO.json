@@ -1,0 +1,1302 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q218",
+      "name": "Romania",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:798549",
+          "url": "https://www.geonames.org/798549"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "RO"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "ROU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "642"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q218",
+          "url": "https://www.wikidata.org/wiki/Q218"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/798549/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q45868",
+      "name": "Alba County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:686581",
+          "url": "https://www.geonames.org/686581"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-AB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q45868",
+          "url": "https://www.wikidata.org/wiki/Q45868"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/686581/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179567",
+      "name": "Argeș County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:686192",
+          "url": "https://www.geonames.org/686192"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-AG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179567",
+          "url": "https://www.wikidata.org/wiki/Q179567"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/686192/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179559",
+      "name": "Arad County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:686253",
+          "url": "https://www.geonames.org/686253"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-AR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179559",
+          "url": "https://www.wikidata.org/wiki/Q179559"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/686253/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q19660",
+      "name": "Bucharest",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683504",
+          "url": "https://www.geonames.org/683504"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q19660",
+          "url": "https://www.wikidata.org/wiki/Q19660"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/683504/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179779",
+      "name": "Bacău County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:685947",
+          "url": "https://www.geonames.org/685947"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BC"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179779",
+          "url": "https://www.wikidata.org/wiki/Q179779"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/685947/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q179588",
+      "name": "Bihor County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:684878",
+          "url": "https://www.geonames.org/684878"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q179588",
+          "url": "https://www.wikidata.org/wiki/Q179588"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/684878/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181513",
+      "name": "Bistrița-Năsăud County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:684647",
+          "url": "https://www.geonames.org/684647"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181513",
+          "url": "https://www.wikidata.org/wiki/Q181513"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/684647/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188503",
+      "name": "Brăila County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683901",
+          "url": "https://www.geonames.org/683901"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188503",
+          "url": "https://www.wikidata.org/wiki/Q188503"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/683901/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q178861",
+      "name": "Botoșani County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:684038",
+          "url": "https://www.geonames.org/684038"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q178861",
+          "url": "https://www.wikidata.org/wiki/Q178861"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/684038/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q182614",
+      "name": "Brașov County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683843",
+          "url": "https://www.geonames.org/683843"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182614",
+          "url": "https://www.wikidata.org/wiki/Q182614"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/683843/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185309",
+      "name": "Buzău County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683121",
+          "url": "https://www.geonames.org/683121"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-BZ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185309",
+          "url": "https://www.wikidata.org/wiki/Q185309"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/683121/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q182624",
+      "name": "Cluj County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:681291",
+          "url": "https://www.geonames.org/681291"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-CJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182624",
+          "url": "https://www.wikidata.org/wiki/Q182624"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/681291/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188948",
+      "name": "Călărași County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:683016",
+          "url": "https://www.geonames.org/683016"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-CL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188948",
+          "url": "https://www.wikidata.org/wiki/Q188948"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/683016/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q187925",
+      "name": "Caraș-Severin County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:682714",
+          "url": "https://www.geonames.org/682714"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-CS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q187925",
+          "url": "https://www.wikidata.org/wiki/Q187925"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/682714/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188505",
+      "name": "Constanța County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:680962",
+          "url": "https://www.geonames.org/680962"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-CT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188505",
+          "url": "https://www.wikidata.org/wiki/Q188505"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/680962/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188959",
+      "name": "Covasna County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:680428",
+          "url": "https://www.geonames.org/680428"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-CV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188959",
+          "url": "https://www.wikidata.org/wiki/Q188959"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/680428/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188797",
+      "name": "Dâmbovița County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:679385",
+          "url": "https://www.geonames.org/679385"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-DB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188797",
+          "url": "https://www.wikidata.org/wiki/Q188797"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/679385/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191065",
+      "name": "Dolj County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:679134",
+          "url": "https://www.geonames.org/679134"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-DJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191065",
+          "url": "https://www.wikidata.org/wiki/Q191065"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/679134/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190406",
+      "name": "Gorj County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:676898",
+          "url": "https://www.geonames.org/676898"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-GJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190406",
+          "url": "https://www.wikidata.org/wiki/Q190406"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/676898/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188796",
+      "name": "Galați County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:677692",
+          "url": "https://www.geonames.org/677692"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-GL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188796",
+          "url": "https://www.wikidata.org/wiki/Q188796"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/677692/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193055",
+      "name": "Giurgiu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:677104",
+          "url": "https://www.geonames.org/677104"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-GR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193055",
+          "url": "https://www.wikidata.org/wiki/Q193055"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/677104/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191071",
+      "name": "Hunedoara County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:675917",
+          "url": "https://www.geonames.org/675917"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-HD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191071",
+          "url": "https://www.wikidata.org/wiki/Q191071"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/675917/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190702",
+      "name": "Harghita County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:676309",
+          "url": "https://www.geonames.org/676309"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-HR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190702",
+          "url": "https://www.wikidata.org/wiki/Q190702"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/676309/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191670",
+      "name": "Ilfov County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:865518",
+          "url": "https://www.geonames.org/865518"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-IF"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191670",
+          "url": "https://www.wikidata.org/wiki/Q191670"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/865518/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q193044",
+      "name": "Ialomița County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:675848",
+          "url": "https://www.geonames.org/675848"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-IL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q193044",
+          "url": "https://www.wikidata.org/wiki/Q193044"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/675848/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q182888",
+      "name": "Iași County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:675809",
+          "url": "https://www.geonames.org/675809"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-IS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182888",
+          "url": "https://www.wikidata.org/wiki/Q182888"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/675809/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191717",
+      "name": "Mehedinți County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:673612",
+          "url": "https://www.geonames.org/673612"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-MH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191717",
+          "url": "https://www.wikidata.org/wiki/Q191717"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/673612/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188813",
+      "name": "Maramureș County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:673887",
+          "url": "https://www.geonames.org/673887"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-MM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188813",
+          "url": "https://www.wikidata.org/wiki/Q188813"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/673887/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190711",
+      "name": "Mureș County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:672628",
+          "url": "https://www.geonames.org/672628"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-MS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190711",
+          "url": "https://www.wikidata.org/wiki/Q190711"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/672628/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188661",
+      "name": "Neamț County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:672460",
+          "url": "https://www.geonames.org/672460"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-NT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188661",
+          "url": "https://www.wikidata.org/wiki/Q188661"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/672460/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188945",
+      "name": "Olt County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:671857",
+          "url": "https://www.geonames.org/671857"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-OT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188945",
+          "url": "https://www.wikidata.org/wiki/Q188945"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/671857/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q188665",
+      "name": "Prahova County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:669737",
+          "url": "https://www.geonames.org/669737"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-PH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q188665",
+          "url": "https://www.wikidata.org/wiki/Q188665"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/669737/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q184797",
+      "name": "Sibiu County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:667267",
+          "url": "https://www.geonames.org/667267"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-SB"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q184797",
+          "url": "https://www.wikidata.org/wiki/Q184797"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/667267/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q190690",
+      "name": "Sălaj County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:668248",
+          "url": "https://www.geonames.org/668248"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-SJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q190690",
+          "url": "https://www.wikidata.org/wiki/Q190690"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/668248/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q165459",
+      "name": "Satu Mare County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:667869",
+          "url": "https://www.geonames.org/667869"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-SM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q165459",
+          "url": "https://www.wikidata.org/wiki/Q165459"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/667869/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q181209",
+      "name": "Suceava County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:665849",
+          "url": "https://www.geonames.org/665849"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-SV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q181209",
+          "url": "https://www.wikidata.org/wiki/Q181209"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/665849/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191078",
+      "name": "Tulcea County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:664517",
+          "url": "https://www.geonames.org/664517"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-TL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191078",
+          "url": "https://www.wikidata.org/wiki/Q191078"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/664517/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q185586",
+      "name": "Timiș County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:665091",
+          "url": "https://www.geonames.org/665091"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-TM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q185586",
+          "url": "https://www.wikidata.org/wiki/Q185586"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/665091/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q191653",
+      "name": "Teleorman County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:665283",
+          "url": "https://www.geonames.org/665283"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-TR"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q191653",
+          "url": "https://www.wikidata.org/wiki/Q191653"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/665283/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q186838",
+      "name": "Vâlcea County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:662892",
+          "url": "https://www.geonames.org/662892"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-VL"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q186838",
+          "url": "https://www.wikidata.org/wiki/Q186838"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/662892/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q182778",
+      "name": "Vrancea County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:662447",
+          "url": "https://www.geonames.org/662447"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-VN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q182778",
+          "url": "https://www.wikidata.org/wiki/Q182778"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/662447/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q167199",
+      "name": "Vaslui County",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q218"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:663116",
+          "url": "https://www.geonames.org/663116"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "RO-VS"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q167199",
+          "url": "https://www.wikidata.org/wiki/Q167199"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/663116/"
+      }
+    }
+  ]
+}

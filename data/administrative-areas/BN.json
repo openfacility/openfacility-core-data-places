@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Country",
+      "@id": "http://www.wikidata.org/entity/Q921",
+      "name": "Brunei",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1820814",
+          "url": "https://www.geonames.org/1820814"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P297",
+          "value": "BN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P298",
+          "value": "BRN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P299",
+          "value": "096"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q921",
+          "url": "https://www.wikidata.org/wiki/Q921"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1820814/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40395",
+      "name": "Belait District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q921"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1820869",
+          "url": "https://www.geonames.org/1820869"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BN-BE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40395",
+          "url": "https://www.wikidata.org/wiki/Q40395"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1820869/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q153009",
+      "name": "Brunei-Muara District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q921"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1820818",
+          "url": "https://www.geonames.org/1820818"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BN-BM"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q153009",
+          "url": "https://www.wikidata.org/wiki/Q153009"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1820818/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q263285",
+      "name": "Temburong District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q921"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1820106",
+          "url": "https://www.geonames.org/1820106"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BN-TE"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q263285",
+          "url": "https://www.wikidata.org/wiki/Q263285"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1820106/"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "http://www.wikidata.org/entity/Q40398",
+      "name": "Tutong District",
+      "containedInPlace": {
+        "@id": "http://www.wikidata.org/entity/Q921"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://bioregistry.io/registry/geonames",
+          "value": "geonames:1820068",
+          "url": "https://www.geonames.org/1820068"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "http://www.wikidata.org/entity/P300",
+          "value": "BN-TU"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "https://registry.identifiers.org/registry/wikidata",
+          "value": "wikidata:Q40398",
+          "url": "https://www.wikidata.org/wiki/Q40398"
+        }
+      ],
+      "sameAs": {
+        "@id": "https://sws.geonames.org/1820068/"
+      }
+    }
+  ]
+}
