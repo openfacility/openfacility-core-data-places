@@ -1,6 +1,6 @@
 # Rules for agents
 
-This project is the OpenFacility shared source `places` (`data/`: cities, administrative areas, countries, and their catalogue), its harvesters, and the store operator (`store.json`). It is one of the OpenFacility projects, checked out side by side in one workspace folder (openfacility-core, openfacility-core-alignment, openfacility-core-data-places, openfacility-core-data-organizations, the skill and tool projects, and the domain and facility projects); commands below run from this project's root, with the siblings next to it.
+This project is the OpenFacility shared source `places` (`data/`: cities, administrative areas, countries, and their catalogue), its harvesters, and the store operator (`store.json`). It is one of the OpenFacility projects, checked out side by side in one workspace folder (openfacility-core, openfacility-core-alignment, openfacility-core-data-places, openfacility-core-data-organizations, the skill and tool projects, and the profile and facility projects); commands below run from this project's root, with the siblings next to it.
 
 The rules of the model are in [patterns.md](https://github.com/openfacility/openfacility-core/blob/HEAD/mapping/patterns.md) (openfacility-core). Read that file before you write or change any JSON-LD, mapping doc or generator script. The rules below are the ones most often broken.
 
@@ -23,6 +23,6 @@ The rules of the model are in [patterns.md](https://github.com/openfacility/open
 
 ## Layers
 
-* The OpenFacility core projects (openfacility-core, openfacility-core-alignment, the skill core, the shared data projects) name no scientific domain and no facility, and never link to a domain or facility project. A domain names no facility. Check with `check_layout.py` (usage in openfacility-core `scripts/README.md`).
+* The OpenFacility core projects (openfacility-core, openfacility-core-alignment, the skill core, the shared data projects) name no scientific domain and no facility, and never link to a profile or facility project. A profile names no facility. Check with `check_layout.py` (usage in openfacility-core `scripts/README.md`).
 * Each project has one responsibility: change a file in the project that owns it, never a copy of it in another.
 * This project is public (GitHub `openfacility`, CC0): no personal data, no internal host names, no facility records.
